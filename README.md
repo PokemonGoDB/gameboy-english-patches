@@ -1,8 +1,8 @@
 # Game Boy English patches
 
-English translation patches for Japanese-only Game Boy and Game Boy Color games.
+English translation patches for Japanese Game Boy and Game Boy Color games and Waixing's Chinese adaptation of Final Fantasy VIII.
 
-> **Please read:** these translations were made **with AI** (Claude), as a hobby project. A person (me) decided every
+> **Please read:** the translations from Japanese were made **with AI** (Claude), as a hobby project. A person (me) decided every
 > judgement call (names, sensitive terms, departures from the literal text) before release.
 > Nobody on the project is a professional translator. Please **don't upload these patches to romhacking sites**
 > (romhacking.net and the like).
@@ -17,6 +17,7 @@ English translation patches for Japanese-only Game Boy and Game Boy Color games.
 | [Nettou Garou Densetsu 2: Aratanaru Tatakai](games/nettou-garou-2/README.md) (the Game Boy version of Fatal Fury 2, a one-on-one fighting game) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) | BPS | `AA98687F` | `DCFCEC31` |
 | [Nettou Samurai Spirits: Zankurou Musouken](games/nettou-samurai-zankurou/README.md) (the Game Boy version of Samurai Shodown III, a one-on-one weapons fighting game) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) | BPS | `995D0838` | `0CFF5F29` |
 | [Pocket Hanafuda](games/pocket-hanafuda/README.md) (Hana-Awase and Koi-Koi against 13 opponents) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) | BPS | `AF0C51B8` | `BC4A428F` |
+| [Special Forces Plan A (Final Fantasy VIII)](games/tezhong-budui/README.md) (Waixing’s unlicensed Chinese RPG) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.0) | BPS | `C13653C5` | `5061E641` |
 | [Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody](games/tokimeki-culture/README.md) (Heartthrob Memorial Pocket: Culture Chapter, a three-year high-school dating sim) | Game Boy Color | [1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.1) | BPS | `4BE4A8ED` | `BA678010` |
 | [Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph](games/tokimeki-sport/README.md) (Heartthrob Memorial Pocket: Sport Chapter, a three-year high-school dating sim) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.0) | BPS | `78E14FA9` | `341D0438` |
 | [Yakouchuu GB](games/yakouchuu/README.md) (a murder-mystery sound novel aboard a cargo ship, with many endings) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) | BPS | `AA05DAF1` | `DD135CF5` |
@@ -26,7 +27,7 @@ the [Releases](https://github.com/PokemonGoDB/gameboy-english-patches/releases) 
 
 ## How to patch
 
-1. Get your own copy of the original Japanese ROM. Check its CRC32 against the table: a different revision won't work.
+1. Get your own copy of the original ROM listed on the game page. Check its CRC32 against the table: a different revision won't work.
 2. Apply the patch with [Floating IPS](https://www.smwcentral.net/?p=section&a=details&id=11474), beat, or
    [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). BPS patches check the source ROM and refuse the
    wrong one.
