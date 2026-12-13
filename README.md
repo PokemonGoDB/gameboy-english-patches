@@ -11,6 +11,7 @@ English translation patches for Japanese-only Game Boy and Game Boy Color games.
 
 | Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
 | --- | --- | --- | --- | --- | --- |
+| [Ganbare Goemon: Tengutou no Gyakushuu](games/goemon-tengu/README.md) (Goemon and friends against the returning Tengu Gang, a turn-based RPG) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) | BPS | `D829EB2F` | `078E378D` |
 | [Lodoss-tou Senki: Eiyuu Kishiden GB](games/lodoss/README.md) (Record of Lodoss War: Chronicles of the Heroic Knight, a strategy adventure in five stages) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) | BPS | `66E166BB` | `63FD16D6` |
 | [Pocket Hanafuda](games/pocket-hanafuda/README.md) (Hana-Awase and Koi-Koi against 13 opponents) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) | BPS | `AF0C51B8` | `BC4A428F` |
 | [Yakouchuu GB](games/yakouchuu/README.md) (a murder-mystery sound novel aboard a cargo ship, with many endings) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) | BPS | `AA05DAF1` | `DD135CF5` |
