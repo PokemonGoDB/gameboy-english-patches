@@ -1,0 +1,21 @@
+# Tell swanrevival.com to pull the Game Boy patches (its scripts/sync_gb_patches.py) after every push and release,
+# so a new version is on the site within minutes. Needs the SITE_DISPATCH_TOKEN secret: a fine-grained token for
+# PokemonGoDB/swanrevival-site with Contents: read and write (the same one wonderswan-english-patches uses). Without
+# it this does nothing, and the site's hourly check picks the change up instead.
+name: Notify site
+
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          if [ -z "$GH_TOKEN" ]; then echo "SITE_DISPATCH_TOKEN isn't set; the site's hourly sync will pick this up."; exit 0; fi
+          gh api repos/PokemonGoDB/swanrevival-site/dispatches -f event_type=patches-updated
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
