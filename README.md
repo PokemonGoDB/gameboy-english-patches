@@ -1,0 +1,37 @@
+# Game Boy English patches
+
+English translation patches for Japanese-only Game Boy and Game Boy Color games.
+
+> **Please read:** these translations were made **with AI** (Claude), as a hobby project. A person (me) decided every
+> judgement call (names, sensitive terms, departures from the literal text) before release.
+> Nobody on the project is a professional translator. Please **don't upload these patches to romhacking sites**
+> (romhacking.net and the like).
+
+## Patches
+
+| Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
+| --- | --- | --- | --- | --- | --- |
+| [Pocket Hanafuda](games/pocket-hanafuda/README.md) (Hana-Awase and Koi-Koi against 13 opponents) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) | BPS | `AF0C51B8` | `BC4A428F` |
+
+Each game's page lists what's translated, how it was made, known issues and technical notes. The patch files are on
+the [Releases](https://github.com/PokemonGoDB/gameboy-english-patches/releases) page.
+
+## How to patch
+
+1. Get your own copy of the original Japanese ROM. Check its CRC32 against the table: a different revision won't work.
+2. Apply the patch with [Floating IPS](https://www.smwcentral.net/?p=section&a=details&id=11474), beat, or
+   [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). BPS patches check the source ROM and refuse the
+   wrong one.
+3. Keep the file extension: `.gbc` for Game Boy Color games, `.gb` for Game Boy games.
+
+No ROMs are distributed here.
+
+## Bug reports
+
+If you find leftover Japanese, cut-off text or a crash, open an issue that names the game, the version and where it
+happened. A save state or screenshot helps.
+
+## See also
+
+The [WonderSwan English patches](https://github.com/PokemonGoDB/wonderswan-english-patches) made the same way, and
+[swanrevival.com/gameboy](https://swanrevival.com/gameboy), which lists who is translating which Game Boy game.
