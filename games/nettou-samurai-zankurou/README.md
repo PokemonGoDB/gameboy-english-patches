@@ -1,0 +1,127 @@
+# Nettou Samurai Spirits: Zankurou Musouken (Game Boy) - AI English translation patch v1.0
+
+**Nettou Samurai Spirits: Zankurou Musouken** (熱闘サムライスピリッツ 斬紅郎無双剣) is Takara's 1996 Game Boy version of SNK's **Samurai Shodown III**, released only in Japan. You pick one of ten swordsmen, fight a string of one-on-one duels, and finally face Jubei Yagyu and the demon Zankuro Minazuki. This is the first English patch for it. (The first Nettou Samurai Spirits was released in English as Samurai Shodown, so it needs no patch.)
+
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+**What's translated**
+
+* **Story:** all 12 openings, the scenes before Zankuro ("Fools who seek to destroy me!"), the 12 endings including Jubei and Zankuro, the Zankuro scenes, Kuroko's lines, and the CONTINUE / GAME OVER screen.
+* **Secret tricks corner:** the Nakoruru and Rimururu pages with Jubei's and Zankuro's move lists and the three cheat codes.
+* **Graphics:** the intro poem, the character select labels (SLASH / BUST and NOVICE / ADEPT / MASTER), the VS screen with its bout numbers, the READY / FIGHT! banners, the round result banners (IPPON!!, VICTORY!, PERFECT, DRAW, TIME UP), and the HUD readouts (N HIT, DMG).
+* **OPTION menu:** every item and value.
+* Left as it was: the title logo, which stays in Japanese.
+
+**Names**
+
+SNK's official English Samurai Shodown III names: Haohmaru, Shizumaru Hisame, Nakoruru, Rimururu, Genjuro Kibagami, Ukyo Tachibana, Basara, Galford, Hanzo Hattori, Amakusa, Jubei Yagyu, Zankuro Minazuki, Poppy, Mamahaha, Kuroko, and so on.
+
+**Secrets**
+
+Enter these on the TAKARA logo screen. Only one code works per visit to the logo, and it has to be the first thing you press there.
+
+* **All Fighters Mode:** press SELECT three times. Jubei and Zankuro become selectable.
+* **Demo Check Mode:** A, Up, B, Left, A, Down, B, Right. Pick a fighter and the game plays that fighter's opening and ending with no fights in between.
+* **Super Game Boost Mode:** Up, Up, Up, A, Down, Down, Down, B. It only works on a Super Game Boy and switches to a faster speed.
+* **Script viewer (unused debug screen):** the game has a leftover message-test screen that nothing can reach. In a copy of the patched ROM, change the byte at file offset 0x13DA from 00 to 0B. After the logo you get a list of script numbers: Down goes to the next, Up to the previous, A plays it, START goes back to the logo.
+
+**How it was made: AI translation, independent checks, human decisions**
+
+* Claude did the reverse engineering and the hacking. The game's font and graphics are compressed with its own scheme; the patch decodes them, adds a variable-width English font, expands the ROM to 2 MB and relocates the scripts and the re-drawn graphics into the new space.
+* The translation was drafted, then reviewed by separate Claude passes, and an independent Claude reviewer checked the text against the Japanese. Its findings were fixed.
+* On screen: the openings, endings, Zankuro scenes, secret corner and CONTINUE page were captured in the emulator (PyBoy), along with the poem, select screens, VS screen, fight banners, HUD and the OPTION menu.
+* The judgement calls were decided by hand: the level names (NOVICE / ADEPT / MASTER), the banners (READY / 1ST / FIGHT!, IPPON!! and the rest), the wording of the poem, the mode names, and the spelling of the move names (long vowels, "Weapon Flip move", "Shikuru").
+
+**Changelog**
+
+* **v1.0**: first release.
+
+**Images** (original on the left, English on the right)
+
+1. Intro poem
+
+   ![Intro poem](images/01-intro-poem.png)
+
+2. Character select
+
+   ![Character select](images/02-select.png)
+
+3. Select screen with the level label
+
+   ![Select screen with the level label](images/03-select-level.png)
+
+4. VS screen, 1ST BOUT
+
+   ![VS screen](images/04-vs-screen.png)
+
+5. Fight start: READY
+
+   ![READY](images/05-fight-ready.png)
+
+6. Fight start: FIGHT!
+
+   ![FIGHT!](images/06-fight-start.png)
+
+7. Hit counter (different fights, so the scenes differ)
+
+   ![Hit counter](images/07-hit-counter.png)
+
+8. Round result: IPPON!!
+
+   ![IPPON!!](images/08-result-ippon.png)
+
+9. Round result: PERFECT
+
+   ![PERFECT](images/09-result-perfect.png)
+
+10. Haohmaru's opening
+
+    ![Haohmaru's opening](images/10-opening-haohmaru.png)
+
+11. A scene before Zankuro
+
+    ![A scene before Zankuro](images/11-before-zankuro.png)
+
+12. Haohmaru's ending
+
+    ![Haohmaru's ending](images/12-ending-haohmaru.png)
+
+13. OPTION menu
+
+    ![OPTION menu](images/13-option.png)
+
+14. CONTINUE
+
+    ![CONTINUE](images/14-continue.png)
+
+15. Secret tricks corner with the Demo Check code
+
+    ![Secret tricks corner](images/15-secret-corner.png)
+
+**How to patch**
+
+Apply the BPS file to the Japanese ROM "Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)" (CRC32 995D0838, SHA-1 0ba93965808f7a96c92a85289678e16b41cb09ec) with Floating IPS, beat or ROM Patcher JS: `nettou-samurai-zankurou-en-1.0.bps`. The result should be CRC32 0CFF5F29 (SHA-1 4eec4fb2cae159c935b8bd21988e631d40443227).
+
+The ROM grows from 1 MB to 2 MB. It's a Game Boy game (Super Game Boy enhanced), so keep the .gb extension.
+
+You must provide your own copy of the original Japanese game to apply it.
+
+**Download:** `nettou-samurai-zankurou-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0).
+
+**Known issues**
+
+* It hasn't been played start to finish by a person. The text and graphics were captured in the emulator, and many scenes were reached by swapping scripts in. If you find leftover Japanese or anything broken, please tell me where it happened.
+* The VS link mode and the staff roll weren't checked.
+* Super Game Boost needs a real Super Game Boy (or an accurate emulator); I couldn't test the speed mode itself.
+* The 3RD and FINAL bout banners, the 3RD to 12TH bout numerals and the VS GAME select labels weren't seen on screen.
+* The unused 修業大会出場武者 graphic was left as it is.
+* The title logo is still in Japanese.
+
+**Technical notes (for the curious)**
+
+* The English font is variable-width, about 28 to 34 characters a line. 3 of the 372 text pages are split into extra boxes to fit.
+* The ROM is expanded to 2 MB (MBC1). The scripts are relocated to banks 42h-43h and the re-stored graphics go in banks 48h-49h.
+* The game's own LZ-style compression was decoded and re-encoded.
+* The title's "- options -" top rows are hidden, so the OPTION page uses a lowercase title.
+* The patched ROM's header and global checksums are updated.
+* The first two codes are also listed on Cheat Happens.
