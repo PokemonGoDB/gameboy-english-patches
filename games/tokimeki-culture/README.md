@@ -1,4 +1,4 @@
-# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0
+# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0.1
 
 **Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody** (ときめきメモリアルPocket カルチャー編 木漏れ日のメロディ, here titled "Heartthrob Memorial Pocket: Culture Chapter - Melody of Sunlight Through the Leaves") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This "Culture" half of the Pocket pair centres on the arts, literature and brass-band crowd: Shiori Fujisaki, Mio Kisaragi, Yuina Himoo, Ayako Katagiri, Mira Kagami and the rest.
 
@@ -11,14 +11,14 @@ Each picture shows the original game on the left and the patched game on the rig
 ![Prologue](images/01-prologue-girls.png) ![Speaker labels](images/02-prologue-yoshio.png)
 ![Status panel and date bar](images/03-status-and-date.png) ![Phone list](images/04-phone-list.png)
 ![Stat guide](images/05-stat-guide.png) ![Credits logo](images/06-credits-logo.png)
-![Cast credits](images/07-credits-cast.png)
+![Cast credits](images/07-credits-cast.png) ![Info magazine](images/08-info-magazine.png)
 
 **What's translated**
 
 * The whole script: 8,349 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, all nine confession endings and the bad ending) and 668 menu and system strings (name entry, birthday entry, the weekly command menu, System menu, Stat Guide, save and load, phone and gift lists, the calendar and the staff and cast credits).
 * Speaker labels: each line shows who is talking ("Shiori: ...") where the original showed a name and a bracket.
 * Name entry takes Latin letters. The random default names are English too.
-* Graphics: the title logo, the title menu (START / OPTIONS), the logo in the ending credits, the 15 command-bar labels and the date bar ("SUN, NOV 2, '97").
+* Graphics: the title logo, the title menu (START / OPTIONS), the logo in the ending credits, the 15 command-bar labels, the date bar ("SUN, NOV 2, '97"), the Info magazine (all 143 picture panels and its logo) and the battle command box (Attack / Defend / Secret).
 
 Names follow the Heartthrob Memorial fan translation of the Super Famicom game, with given name first ("Shiori Fujisaki"). Honorifics are dropped. Names and terms with no earlier English were chosen for this patch and approved by hand, among them "Boss" for 番長, Gargy, Stumble Cat, Totem and the Rising Dragon firework.
 
@@ -33,10 +33,10 @@ Names follow the Heartthrob Memorial fan translation of the Super Famicom game, 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody (Japan), CRC32 `4BE4A8ED`, SHA-1 `0f64c4afe74b6cfd693b6c65f0168dcb26224443`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB, with CRC32 `797CFF2B` and SHA-1 `9b6f5e723a8a9399c2f3160feb1160299c2b2d87`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB, with CRC32 `BA678010` and SHA-1 `aed640c52e9ddb73cba4a56244ab1d0d4c3b5c7f`.
 3. Keep the `.gbc` extension.
 
-**Download:** `tokimeki-culture-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0).
+**Download:** `tokimeki-culture-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.1).
 
 **Known issues**
 
@@ -52,6 +52,7 @@ Names follow the Heartthrob Memorial fan translation of the Super Famicom game, 
 
 **Changelog**
 
+* **v1.0.1**: fixes a rare crash (about once in many hours of play) in the text reader; the Info magazine and the battle command box are now in English; two list names that stayed Japanese are fixed.
 * **v1.0**: first release.
 
 **Sources consulted**
