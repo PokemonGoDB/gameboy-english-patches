@@ -1,0 +1,63 @@
+# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.0
+
+**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled "Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This "Sport" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.
+
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+Each picture shows the original game on the left and the patched game on the right.
+
+![Title screen](images/title.png)
+
+![Prologue](images/01-prologue-speaker-label.png) ![Player label](images/02-dialogue-player-label.png)
+![Status panel and date bar](images/03-status-date.png) ![Info magazine](images/04-info-magazine.png)
+![Stat guide](images/05-stat-guide.png) ![Battle message](images/06-battle-line.png)
+![Battle command box](images/07-battle-command-box.png) ![Credits logo](images/08-credits-logo.png)
+![Cast credits](images/09-credits-cast.png)
+
+**What's translated**
+
+* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name entry, birthday entry, the weekly command menu, System menu, Stat Guide, save and load, phone and gift lists, the calendar, battle messages and the staff and cast credits).
+* Speaker labels: each line shows who is talking ("Shiori: ...") where the original showed a name and a bracket.
+* Name entry takes Latin letters, with room for 6-letter family and given names and an 8-letter nickname. The default names are English too.
+* Graphics: the title logo and title menu, the logo in the ending credits, the command-bar labels, the date bar ("SUN, NOV 2, '97"), the girls' profile labels, the Info magazine (all 143 picture panels and its logo) and the battle command box (Attack / Defend / Secret).
+
+Names follow the Heartthrob Memorial fan translation of the Super Famicom game, with given name first ("Shiori Fujisaki"). Honorifics are dropped. Terms shared with the Culture Chapter patch match it ("Boss" for 番長, the Rising Dragon firework, Koshien). Pat's sudden slips into Kansai dialect are rendered as Brooklyn-style tough talk, and the game's 1999 parody names stay parodies (Philosopher Chef, Kapcon High).
+
+**How it was made: AI translation, independent checks, human decisions**
+
+* Claude translated the script directly from the Japanese in the ROM and did the hacking: a variable-width English font, an 8 MB ROM with room for the English, and the redrawn graphics.
+* Each line was translated, then revised by a second, independent Claude pass, and harmonised so repeated lines read the same.
+* An independent Claude reviewer read a wide sample of the script and all system text against the Japanese, and its fixes were applied. A final short review checked for leftover Japanese, text in pictures, the endings and credits, and the patch file.
+* Automatic checks cover every line's width in pixels, including the space the speaker label takes, along with control codes and the agreed terms. Random-input runs in an emulator covered about two in-game years (around 18 hours of play) looking for leftover Japanese and crashes. The prologue, menus, name entry, the Info magazine, a battle, two confession endings, the bad ending and the full credits were checked in an emulator against the original.
+* The game was searched for debug menus and other secrets: it has a developer "GAME TYPE SELECT" menu reachable only with a cheat device, and its text is already in English.
+* The judgement calls were put on a decision page with screenshots, the Japanese and options, and I decided each one by hand.
+
+**How to patch**
+
+1. Get your own copy of the original Japanese ROM: Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph (Japan), CRC32 `78E14FA9`, SHA-1 `ce39fcf903bb3b0529205cab4a412bfa0e8a2ebf`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB, with CRC32 `341D0438` and SHA-1 `3d9b0cafc5ed5b7887d1f61688701cd0902da1c6`.
+3. Keep the `.gbc` extension.
+
+**Download:** `tokimeki-sport-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.0).
+
+**Known issues**
+
+* The endings were checked by jumping to graduation day from a late save, not by playing three full years. Only Shiori's and Saki's confessions and the bad ending were seen on screen; the other confessions use the same display.
+* Only one battle (the Great Deer) was played on screen; the other enemies' name boxes were checked by width.
+* A few pictures keep their original Japanese-style art, such as the "NEW DATE SPOT" tag and the file screen.
+
+**Technical notes (for the curious)**
+
+* The original draws 12x12 kanji and kana. The patch adds a variable-width English font and moves all English text into a new upper 4 MB, reached through far jumps from the original text positions. A per-scene table redirects each message part the scene engine selects.
+* Speaker labels are drawn as "Name: " by the game's own label routine. The first line of each box was re-flowed to fit the space left after the label.
+* The longer player names need a moved glyph buffer and new name-entry code; the save format is unchanged.
+* The command-bar labels, date bar, title menu, magazine panels and both logos are new tile data loaded through the game's own VRAM request lists. The title logo uses the unused second VRAM bank.
+
+**Changelog**
+
+* **v1.0**: first release.
+
+**Sources consulted**
+
+* Japanese text: the Game Boy Color ROM itself.
+* Names: the Heartthrob Memorial fan translation of the Super Famicom Tokimeki Memorial.
