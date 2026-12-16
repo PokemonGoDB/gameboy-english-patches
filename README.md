@@ -11,7 +11,7 @@ English translation patches for Japanese Game Boy and Game Boy Color games and W
 
 | Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
 | --- | --- | --- | --- | --- | --- |
-| [DT: Lords of Genomes](games/dt-lords-of-genomes/README.md) (a near-future card battle game with a story mode, Battle Five and a 1,800-entry encyclopedia) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0) | BPS | `42CEB854` | `65067FDB` |
+| [DT: Lords of Genomes](games/dt-lords-of-genomes/README.md) (a near-future card battle game with a story mode, Battle Five and a 1,800-entry encyclopedia) | Game Boy Color | [1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) | BPS | `42CEB854` | `1398D0CF` |
 | [Ganbare Goemon: Tengutou no Gyakushuu](games/goemon-tengu/README.md) (Goemon and friends against the returning Tengu Gang, a turn-based RPG) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) | BPS | `D829EB2F` | `078E378D` |
 | [Hiryuu no Ken Retsuden GB](games/hiryuu-no-ken-retsuden/README.md) (Culture Brain's Flying Dragon action game and one-on-one fighter) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) | BPS | `BDAE91E8` | `A58A6450` |
 | [Jibaku-kun: Zero no Ki no Kajitsu](games/jibakukun/README.md) (an action RPG prototype based on the anime Bucky: The Incredible Kid) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0) | BPS | `73250DD4` | `EC1AB27C` |

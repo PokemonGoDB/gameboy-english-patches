@@ -1,4 +1,4 @@
-# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0
+# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0.1
 
 **DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called "DT" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and "DT masters" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short "card novel".
 
@@ -74,10 +74,10 @@ Each picture shows the original game on the left and the patched game on the rig
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: DT - Lords of Genomes (Japan), CRC32 `42CEB854`, SHA-1 `66988a201f77cd4c33fb0a9b3981ff5831206c9d`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 4 MB, with CRC32 `65067FDB` and SHA-1 `b87e0d529d91bc8f5e566a397dc82bc6b409ad16`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 4 MB, with CRC32 `1398D0CF` and SHA-1 `ceb52a433965c1f8c3d7dcdd4bc2249b2d7811ca`.
 3. Keep the `.gbc` extension.
 
-**Download:** `dt-lords-of-genomes-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0).
+**Download:** `dt-lords-of-genomes-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1). Apply it to the original Japanese ROM, not to a v1.0-patched one.
 
 **Known issues**
 
@@ -95,6 +95,7 @@ Each picture shows the original game on the left and the patched game on the rig
 
 **Changelog**
 
+* **v1.0.1**: bug fix. In the card view (press START on a card in the Workshop lists), the first line of many card descriptions scrolled past before it could be read. Every description page now fits the 3-line window and waits for A, as in the Japanese. Thanks to the player who reported it.
 * **v1.0**: first release.
 
 **Sources consulted**
