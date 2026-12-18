@@ -23,6 +23,7 @@ SNK's official English Fatal Fury 2 names: Terry Bogard, Andy Bogard, Joe Higash
 * **Sound test:** on the main menu, highlight STORY MODE or VS MODE, hold SELECT and press START.
 * **Debug menu:** Game Genie `00D-83A-D5A`, then hold any D-pad button while resetting. It offers a CPU meter, an infinite timer, invincibility, a pause on every hit and CPU vs CPU.
 * **Unfinished extras:** Game Genie `F5D-3BA-A2D` adds a BATTLE ROYAL mode; `3F2-B3D-A2F` shows an unused BEST PLAYERS ranking; `452-B3D-A2F` shows an unused NAME ENTRY screen. These were already in English.
+* **Unused content:** an extra Jubei CHALLENGER line that the game never shows (translated anyway), and a second, Japanese title screen in bank 10 that no code loads (left as is).
 * The Game Genie codes work on the patched ROM too. Credit to [TCRF](https://tcrf.net/Nettou_Garou_Densetsu_2) for documenting them.
 
 **How it was made: AI translation, independent checks, human decisions**
