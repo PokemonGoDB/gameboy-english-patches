@@ -1,4 +1,4 @@
-# Ganbare Goemon: Tengutou no Gyakushuu (Game Boy Color) - AI English translation patch v1.1
+# Ganbare Goemon: Tengutou no Gyakushuu (Game Boy Color) - AI English translation patch v1.2
 
 **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, "The Tengu Gang Strikes Back") is Konami's 1998 Game Boy Color RPG, released only in Japan. A boy staying at his grandparents' house in the countryside, a big fan of the Goemon TV show, visits the great tree in the Shrine Woods and is drawn into the Tengu Gang's schemes alongside Goemon, Ebisumaru, Yae and Sasuke. Explore towns, woods, mountains and mines, and fight turn-based battles with jutsu and specials.
 
@@ -30,10 +30,14 @@ Names use Konami's official English Goemon names (Goemon, Ebisumaru, Yae, Sasuke
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`, SHA-1 `337cbcbd185a74c6fd5b10823fda3dcf8dca30e4`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `FEF872CD`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `CDB7EAC5`.
 3. Keep the `.gbc` extension.
 
-**Download:** `goemon-tengu-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.1).
+**Download:** `goemon-tengu-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.2).
+
+**Debug leftovers and secrets**
+
+The ROM holds an unused debug editor for story flags, treasure and money, plus two sets of test messages. No way to open the editor in normal play was found, and no cheat code or sound test turned up.
 
 **Known issues**
 
@@ -48,6 +52,12 @@ Names use Konami's official English Goemon names (Goemon, Ebisumaru, Yae, Sasuke
 
 **Changelog**
 
+* **v1.2**: fixes from a second round of checks.
+  * "Ebisumaru" is now readable in the narrow name boxes.
+  * The NP cost, EX and Special headers on the menu screens no longer break their frames.
+  * Some move, item and teahouse lines now fit their boxes without an extra button press.
+  * A few lines reworded, including plural enemy names in battle.
+  * Saves carry over; patch a clean original ROM again. Emulator save states from v1.1 may not load correctly.
 * **v1.1**: fixes from playtesting.
   * Text that ran out of menus and battle boxes now fits, including with Ebisumaru or another long name in front.
   * The shop (Buy / Sell / Exit), teahouse (Dine / Leave), yes/no and prayer choices are now in English.
