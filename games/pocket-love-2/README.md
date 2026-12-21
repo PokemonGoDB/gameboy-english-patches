@@ -1,4 +1,4 @@
-# Pocket Love 2 (Game Boy) - AI English translation patch v1.0
+# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.1
 
 **Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.
 
@@ -37,14 +37,14 @@ There was no earlier English release, so the spellings of the girls' names were 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Pocket Love 2 (Japan), CRC32 `9F8440B5`, SHA-1 `b35c25ae2a621748abb68a7c2fc7a3c7927467e8` (1 MB, Super Game Boy enhanced).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `EE7F86E8` and SHA-1 `c6798e4e0b649d4e30f12058d30dcc0a9754963d`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `489BD5D2` and SHA-1 `501f8bb3cdf8423d22a8f4741998bd2c39fcf38b`.
 3. Keep the `.gb` extension.
 
-**Download:** `pocket-love-2-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0).
+**Download:** `pocket-love-2-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1).
 
 **Known issues**
 
-* The automated playthrough reached one ending. The other endings use the same text display but were not watched on screen.
+* The endings were checked by jumping to each one in an emulator, not by playing a full year for every girl.
 * The names on the relationship chart use a very small font so that each fits under its portrait.
 * A few menu and phone-call labels are spaced out more widely than the rest of the text.
 * The game can link to a CD for voice tracks. The text for this is translated, but the link itself was not tested.
@@ -58,6 +58,7 @@ There was no earlier English release, so the spellings of the girls' names were 
 
 **Changelog**
 
+* **v1.0.1**: fixed a rare fault that could garble a word of the English text while it was being drawn. Saves from v1.0 work.
 * **v1.0**: first release.
 
 **Sources consulted**
