@@ -1,0 +1,77 @@
+# Aretha II (Game Boy) - AI English translation patch v1.0
+
+**Aretha II** (アレサII) is a 1991 Game Boy RPG by Japan Art Media and Yanoman, released only in Japan and the sequel to Aretha. Peace has returned to the Kingdom of Aretha after King Howard's defeat, and Materia is back with old Floyd, who raised her. Then word comes that the Aretha-Gi has been found, and Warwick is sent to bring back her head.
+
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+![Opening, original and English](images/01-opening.png)
+
+![Dialogue, original and English](images/02-dialogue.png)
+
+![Main menu, original and English](images/03-menu.png)
+
+![Shop, original and English](images/04-shop.png)
+
+![Battle menu, original and English](images/05-battle.png)
+
+![Magic list, original and English](images/06-magic.png)
+
+**What's translated**
+
+* The opening, all story dialogue, the endings and the staff roll.
+* Menus, shops, status screens, party change, name entry and save/load.
+* Battle messages, and the names of every character, monster, item and spell.
+
+Character and place names follow the Hardcore Gaming 101 article on the Aretha series. The title screen is already in English and is unchanged.
+
+**How it was made: AI translation, independent checks, human decisions**
+
+* Claude translated the text from the Japanese ROM and rebuilt the text tables, with a new lowercase alphabet drawn to match the game's own capitals. The game's slanted capital A and its Y, which read like a 4, were redrawn.
+* An independent reviewer checked the English against the Japanese and the screens against the originals. Its fixes were applied.
+* Every story script and both answers to every yes/no question were run on screen in the emulator and compared with the Japanese game.
+* The judgement calls (names) were put on a decision page with screenshots, and I decided each one by hand.
+
+**How to patch**
+
+1. Get your own copy of the original Japanese ROM: Aretha II (Japan), CRC32 `086E4FC5`, SHA-1 `5634a05ea8e93af3dd0e41823576bf6295f8df1f`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `0924D996`.
+3. Keep the `.gb` extension. The patched ROM is 512 KB and uses the MBC1 mapper with battery save (the original uses MBC2).
+
+A save from the Japanese game loads, but names stored in it stay in Japanese characters until you change them (System, then Rename).
+
+**Download:** `aretha-2-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0).
+
+**Secrets**
+
+No debug menu and no button code was found. These are in the game already:
+
+* **Title bubbles:** wait on the title menu until the screen with rising bubbles appears, then hold Left or Right to push them.
+* **Music player:** buy CD/Aretha (2800 PERA) at the Apple Mart counter that also sells the Secret Box, use it and answer YES. It plays 34 tracks with their names.
+* **Fortune teller:** Aretha Fortune, sold at the same counter for 17800 PERA, gives one of seven fortunes.
+
+**Hidden opponents** (found in the game's scripts and run in the emulator by jumping to them; spoilers):
+
+| Talk to | When | You fight | Prize |
+| --- | --- | --- | --- |
+| Goddess's Light | after speaking with the Queen Ant | DeathDarter and Meganeura | Testament A |
+| The soldier who asks where you are going | after beating the Red Dragon, before using the Amulet | three monsters called Game Boy | Millennium B |
+| The wizard who says it is too early for you | after the battle in the Barbara scene, until the Lux scene | ??? | PentaDrgn C |
+
+**Known issues**
+
+* Later story scenes, battles and menus were checked in the emulator by jumping to them, not by playing the game through.
+* The patch has not been tried on real hardware.
+
+**Technical notes (for the curious)**
+
+* The ROM is expanded from 256 KB to 512 KB to hold the English text.
+* A few windows, boxes and list columns are wider or moved so that English names fit.
+
+**Changelog**
+
+* **v1.0**: first release.
+
+**Sources consulted**
+
+* Japanese text: the Game Boy ROM itself.
+* Names: the Hardcore Gaming 101 article on the Aretha series.
