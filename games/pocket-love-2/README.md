@@ -36,7 +36,7 @@ There was no earlier English release, so the spellings of the girls' names were 
 
 **How to patch**
 
-1. Get your own copy of the original Japanese ROM: Pocket Love 2 (Japan) (SGB Enhanced), 1 MB, CRC32 `9F8440B5`, SHA-1 `b35c25ae2a621748abb68a7c2fc7a3c7927467e8`.
+1. Get your own copy of the original Japanese ROM: Pocket Love 2 (Japan), CRC32 `9F8440B5`, SHA-1 `b35c25ae2a621748abb68a7c2fc7a3c7927467e8` (1 MB, Super Game Boy enhanced).
 2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `EE7F86E8` and SHA-1 `c6798e4e0b649d4e30f12058d30dcc0a9754963d`.
 3. Keep the `.gb` extension.
 
