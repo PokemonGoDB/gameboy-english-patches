@@ -1,4 +1,4 @@
-# Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color) - AI English translation patch v1.0
+# Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color) - AI English translation patch v1.1
 
 **Martian Successor Nadesico: Ruri Ruri Mahjong** (機動戦艦ナデシコ ルリルリ麻雀, *Kidou Senkan Nadesico - Ruri Ruri Mahjong*) is King Records' 1999 Game Boy Color mahjong game based on the anime, released only in Japan. A New Captain Contest turns into a shipwide mahjong tournament, and Captain Yurika Misumaru has to tour the Nadesico, chat with the crew and win enough stars to keep her seat. It also has free and link play, a trading card corner and the Naze Nani Nadesico mahjong lessons.
 
@@ -46,12 +46,12 @@ The whole ROM was searched for debug menus, cheat codes, sound tests and cut con
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Kidou Senkan Nadesico - Ruri Ruri Mahjong (Japan), CRC32 `6427CD7A`, SHA-1 `7f3f408f3835bc8aa9312ba76374436bfbe136fe`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `A6D79898` and SHA-1 `cb47bacb0ea4d237e45f79ffce601797fbac8604`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `AC7C5E38` and SHA-1 `dd82837737ad7ec37bf3bea0d6f6f863ec4a4c3e`.
 3. Keep the `.gbc` extension. The game only runs on a Game Boy Color.
 
-The optional Debug Edition is the same English game with the developers' menus and match skipper switched on. Apply it to the original Japanese ROM instead of the main patch, not on top of it. Its patched ROM has CRC32 `F49A2C81` and SHA-1 `7982716431dbcd0bb6c5160fae4980f74e017d44`.
+The optional Debug Edition is the same English game with the developers' menus and match skipper switched on. Apply it to the original Japanese ROM instead of the main patch, not on top of it. Its patched ROM has CRC32 `2A0B2EC7` and SHA-1 `4306265403ed5f6f360e615bd6a89892734d0b70`.
 
-**Download:** `nadesico-en-1.0.bps` and the optional Debug Edition `nadesico-en-debug-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0).
+**Download:** `nadesico-en-1.1.bps` and the optional Debug Edition `nadesico-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1).
 
 **Known issues**
 
@@ -62,6 +62,13 @@ The optional Debug Edition is the same English game with the developers' menus a
 
 **Changelog**
 
+* **v1.1**: both editions.
+  * The row of red "T"s along the bottom of every winning-hand panel is gone.
+  * Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou,
+    Chuuren) now appear.
+  * Hand names and ship place names are easier to read ("Yakuhai" no longer looks like "Takuhai", "Tsumo" and "Room" have a real "m").
+  * The third Sound setting reads "SFX" instead of "Sound".
+  * The "tomato" and "newspaper" quips, said when a wait reads the same both ways, are now "racecar" and "kayak".
 * **v1.0**: first release.
 
 **Sources consulted**
