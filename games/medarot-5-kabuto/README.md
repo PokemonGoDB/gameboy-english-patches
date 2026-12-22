@@ -1,0 +1,79 @@
+# Medarot 5: Kabuto Version (Game Boy Color) - AI English translation patch v1.0
+
+**Medarot 5: Susutake Mura no Tenkousei** (メダロット5 すすたけ村の転校生, Kabuto version) is a 2001 *Medarot* (*Medabots*) RPG for the Game Boy Color, released only in Japan. You move to Susutake Village, rebuild the school's failing Medabot club, build your own Medabots from Parts and Medals, and Robattle your way through the school tournament while someone in town is stealing Medals. The Kuwagata version is patched separately ([Kuwagata page](../medarot-5-kuwagata/README.md)).
+
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+![Title screen: original, Medabots edition and Medarot names edition](images/title.png)
+
+![Field menu, original and English](images/02-menu.png)
+
+![Medawatch menu, original and English](images/03-watch.png)
+
+![Part details, original and English](images/04-part.png)
+
+![Parts list, original and English](images/05-parts.png)
+
+![Shop, original and English](images/06-shop.png)
+
+![Robattle, original and English](images/07-battle.png)
+
+![Parts library, original and English](images/08-library.png)
+
+![Combo Viewer, original and English](images/09-combo.png)
+
+**Two editions**
+
+* **Standard** uses the English *Medabots* names: Medabot, Robattle, Henry and so on. The title logo reads MEDABOTS 5.
+* **Medarot names** uses the Japanese series names: Medarot, Robottle, Hikaru and so on. The title logo reads MEDAROT 5.
+
+The two are otherwise the same translation. Pick one and apply it to the original Japanese ROM.
+
+**What's translated**
+
+* A new English title logo for each edition, redrawn from the Japanese one.
+* The whole script: every conversation, battle message and item message.
+* Medabot, part, move, medal, item and character names.
+* Menus, status screens, shops, battle lettering and other signs drawn as pictures, and the link menus.
+* English name entry, and default nicknames for your Medabots.
+* The hidden test mode and the developer menus left in the ROM.
+* Text uses a new proportional font.
+
+**How it was made: AI translation, independent checks, human decisions**
+
+* Claude wrote the script from the Japanese in the ROM. The title logos were redrawn with OpenAI's Codex.
+* An independent AI reviewer checked the English against the Japanese, and its fixes were applied.
+* The judgement calls were put on a decision page with screenshots, and I decided each one.
+
+**How to patch**
+
+1. Get your own copy of the original game. Japanese ROM: Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 `A3C1756E`, SHA-1 `7f52ecb2a057d99b0448d82e3b5263eb92c2396c`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `B4DADC12`. The Medarot names edition's has CRC32 `E050C57D`.
+3. Keep the `.gbc` extension. The patched ROM is the same 4 MB size as the original.
+
+**Download:** `medarot-5-kabuto-en-1.0.bps` (Medabots names) or `medarot-5-kabuto-en-medarot-names-1.0.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0).
+
+**If your copy has CRC32 `F8A6FEE2`:** some dumps in circulation differ from the ROM above only in the title bytes of the cartridge header. The release page also has `medarot-5-kabuto-en-1.0-for-F8A6FEE2.bps` and `medarot-5-kabuto-en-medarot-names-1.0-for-F8A6FEE2.bps` for that copy. They give the same patched ROMs.
+
+**Secrets and unused content**
+
+* **Test mode.** On the title screen, press A or START while holding SELECT, and keep SELECT held until the screen changes (about three seconds). It has a music test, a sound effect test and Erase Save Data.
+* **Developer menus.** The ROM holds a map warp panel and a tool menu (items, parts, medals, portraits, sprites, sound, enemies, messages) that nothing in the game opens. Their Japanese text is translated.
+* **Unused content.** Eight empty item slots, placeholder names and test battle lines for a dummy opponent.
+* **Soft reset:** A + B + SELECT + START. We found no cheat code.
+
+**Known issues**
+
+* The patch has not been tried on a real Game Boy. It was checked in emulators.
+* The story was not played from start to finish. Menus, shops, battles and other screens were checked in the emulator.
+* Start a new game. A save made on the Japanese game stores names in Japanese, and they can show up scrambled in English.
+* Link play was tested between two emulators, both running the patched game: friendly and serious Robattles, part trades and handing over a Medal.
+
+**Changelog**
+
+* **v1.0**: first release.
+
+**Sources consulted**
+
+* Japanese text: the ROM itself.
+* Medabot, part and character names follow existing English fan and official naming, including Medapedia.
