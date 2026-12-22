@@ -1,4 +1,4 @@
-# Dejiko no Mahjong Party (Game Boy Color) - AI English translation patch v1.0
+# Dejiko no Mahjong Party (Game Boy Color) - AI English translation patch v1.1
 
 **Dejiko no Mahjong Party** (でじこの麻雀パーティ) is a 2000 Game Boy Color mahjong game starring Dejiko and friends from *Di Gi Charat*, released only in Japan. You play matches against the cast and a few Akihabara regulars, learn the rules in Dejiko's lessons, and spend your winnings at the Gamers shop and its cafe. I know of no earlier English patch.
 
@@ -33,6 +33,7 @@ Characters use their usual English *Di Gi Charat* names (Dejiko, Puchiko, Usada 
 
 **Changelog**
 
+* **v1.1**: in the Gamers shop, buying another girl's goods or cards no longer shows a stray "Could you be". The item count in Item Mode reads properly. The hand cursor no longer covers "Back to Menu". Three shouts are now in English.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -68,10 +69,10 @@ Characters use their usual English *Di Gi Charat* names (Dejiko, Puchiko, Usada 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Dejiko no Mahjong Party (Japan), CRC32 `C5501FCE`, SHA-1 `d9dd4196a85bceee6e77a317a357e9e0b14d26eb`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `D33B15E5` (SHA-1 `6ed31f8ab025b8e5250aec0c13542c1835d7799a`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `8AB86CBF` (SHA-1 `a5e881f7839c1444edcb0ef80ae15b4e83038bbc`). To update from v1.0, apply v1.1 to the original ROM, not to the v1.0 ROM. Your save carries over.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB (the original is 2 MB).
 
-**Download:** `dejiko-mahjong-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.0).
+**Download:** `dejiko-mahjong-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1).
 
 **Known issues**
 
