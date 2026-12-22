@@ -1,4 +1,4 @@
-# Robopon: Star Version (Game Boy Color) - AI English translation patch v1.0
+# Robopon: Star Version (Game Boy Color) - AI English translation patch v1.0.1
 
 **Robopon: Star Version** (ロボットポンコッツ スターバージョン) is a 1998 robot-collecting RPG by Red and Hudson Soft. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is the sister game of **Sun Version**, which was released in the US as *Robopon Sun Version*. Star Version itself stayed in Japan.
 
@@ -39,18 +39,17 @@ The retail game has a button code for the developers' debug menu. On the title s
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Robot Ponkottsu - Star Version (Japan), CRC32 `B28F32AC`, SHA-1 `27a96410b38e695d9b80ae861af3b472f0e84c60` (1 MB).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `E7530EF3` and SHA-1 `773b99230f2e7374e3c9e99b69d60411e073acaa`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `63159ACF` and SHA-1 `87d4b61da0970f9f163dc9f540815dc639f4996a`.
 3. Keep the `.gbc` extension.
 
 The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emulator that supports HuC3, such as mGBA.
 
-**Download:** `robopon-star-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0).
+**Download:** `robopon-star-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1).
 
 **Known issues**
 
 * The story messages were checked one by one, not by playing the whole game from start to finish.
 * GB KISS transfers, infrared and link battles need a second device and were not tested.
-* The robot data pages were not viewed on screen in this version.
 * Tested in mGBA only, not on real hardware.
 
 **Technical notes (for the curious)**
@@ -60,6 +59,7 @@ The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emula
 
 **Changelog**
 
+* **v1.0.1**: on the robot data pages, the height and weight labels (now "Ht." and "Wt.") no longer touch their values. On the battle record screen, the W and L headings sit over their numbers. Three robot descriptions reworded.
 * **v1.0**: first release.
 
 **Sources consulted**
