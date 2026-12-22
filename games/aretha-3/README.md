@@ -1,4 +1,4 @@
-# Aretha III (Game Boy) - AI English translation patch v1.0
+# Aretha III (Game Boy) - AI English translation patch v1.1
 
 **Aretha III** (アレサIII) is a 1992 Game Boy RPG by Japan Art Media and Yanoman, released only in Japan and the third of the Game Boy Aretha games. Two years after Materia defeated Howard, she and Doll are sent twenty years into the past, where they meet King Leparton and Familsa as young people.
 
@@ -34,12 +34,14 @@ Names match the Aretha II patch. The title screen is already in English and is u
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Aretha III (Japan), CRC32 `430D3D6B`, SHA-1 `f57ff26d31283c88cc4c414b18ef6f182d07da9d`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `22854865`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `24D360CA`.
 3. Keep the `.gb` extension. The patched ROM is 512 KB (the original is 256 KB) and uses the same MBC1 mapper with battery save.
 
 Start a new game if you can. A save from the Japanese game keeps its stored names, which show as garbled letters until you change them (System, then Name Change).
 
-**Download:** `aretha-3-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.0).
+**Download:** `aretha-3-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1).
+
+**Coming from v1.0?** Apply v1.1 to the original Japanese ROM again. Your save works, but if you won a story fight on v1.0, the rest of that scene could freeze or be skipped: load a save from before the fight if you have one.
 
 **Secrets**
 
@@ -61,6 +63,7 @@ Start a new game if you can. A save from the Japanese game keeps its stored name
 
 **Changelog**
 
+* **v1.1**: using a MachoVite healing drug no longer freezes the game. After a story fight, the rest of the scene now plays (in v1.0 it could freeze or be skipped, with its rewards). The character in the first room is no longer a black shape. Long monster names now fit the Capsule message, and long item names fit the battle messages. MegaFlash and MachoVite are spelled the same way in the combination notes as in the item list.
 * **v1.0**: first release.
 
 **Sources consulted**
