@@ -1,4 +1,4 @@
-# Ganbare Goemon: Tengutou no Gyakushuu (Game Boy Color) - AI English translation patch v1.2
+# Ganbare Goemon: Tengutou no Gyakushuu (Game Boy Color) - AI English translation patch v1.3
 
 **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, "The Tengu Gang Strikes Back") is Konami's 1998 Game Boy Color RPG, released only in Japan. A boy staying at his grandparents' house in the countryside, a big fan of the Goemon TV show, visits the great tree in the Shrine Woods and is drawn into the Tengu Gang's schemes alongside Goemon, Ebisumaru, Yae and Sasuke. Explore towns, woods, mountains and mines, and fight turn-based battles with jutsu and specials.
 
@@ -10,13 +10,15 @@
 
 ![Opening captions, original and English](images/06-opening-captions.png)
 
+![Town signs, original and English](images/07-signs.png)
+
 **What's translated**
 
 * The whole script: all 1,088 messages, story, shops, battles, items, jutsu and equipment descriptions.
 * Shop, teahouse, shrine and yes/no choices.
 * File select, name entry (a Latin A-Z chart; the default name is Haji, since the game stores 4 letters), the status bar, item, jutsu, equipment, stats and save menus, the world map titles.
 * Battles: menus, party and enemy names, specials, the swap screen (Bench / Rear / Front), the win and EXP screens.
-* Graphics: the title logo (GOEMON and GANBARE redrawn in the logo's own colours, the cards of the がんばれ tag kept as drawn, and the subtitle as TENGU GANG / STRIKES BACK), the opening and home-scene captions, the party initials and the medicine shop sign (MEDS).
+* Graphics: the title logo (GOEMON and GANBARE redrawn in the logo's own colours, the cards of the がんばれ tag kept as drawn, and the subtitle as TENGU GANG / STRIKES BACK), the opening and home-scene captions, the party initials, and the readable signs in towns and buildings (teahouse, travel, weapon, item, rice and medicine shops, the tengu hall, the hideout). Signs stay the size of the originals, so a few use a short word, a picture or an initial.
 
 Names use Konami's official English Goemon names (Goemon, Ebisumaru, Yae, Sasuke, Omitsu, Oedo, ryo). Names with no official English were translated fresh: Hagure Town, Shrine Woods, Mt. Tengu, Nether Mine, Tengu Gang, Tengurian, Kuramanda, Kuramaria, Ryunosuke, Maple. Some menus have fixed widths, so items, specials and stats use short forms there (Maki Roll, NP Ball, Myth Pipe, Atk, Def); each item has the same name everywhere, and special moves are called out in full in battle. Ebisumaru keeps his folksy voice.
 
@@ -30,10 +32,10 @@ Names use Konami's official English Goemon names (Goemon, Ebisumaru, Yae, Sasuke
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`, SHA-1 `337cbcbd185a74c6fd5b10823fda3dcf8dca30e4`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `CDB7EAC5`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `BFEA37F2`.
 3. Keep the `.gbc` extension.
 
-**Download:** `goemon-tengu-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.2).
+**Download:** `goemon-tengu-en-1.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.3).
 
 **Debug leftovers and secrets**
 
@@ -52,6 +54,10 @@ The ROM holds an unused debug editor for story flags, treasure and money, plus t
 
 **Changelog**
 
+* **v1.3**:
+  * The signs in towns and buildings are now in English.
+  * The capital O in menus no longer looks like a zero.
+  * Saves carry over; patch a clean original ROM again. An emulator save state from v1.2 may look wrong until you leave the area.
 * **v1.2**: fixes from a second round of checks.
   * "Ebisumaru" is now readable in the narrow name boxes.
   * The NP cost, EX and Special headers on the menu screens no longer break their frames.
