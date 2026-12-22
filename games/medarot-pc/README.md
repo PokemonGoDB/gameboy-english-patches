@@ -1,4 +1,4 @@
-# Medarot: Parts Collection (Game Boy) - AI English translation patch v1.0
+# Medarot: Parts Collection (Game Boy) - AI English translation patch v1.0.1
 
 **Medarot: Parts Collection** (メダロット パーツコレクション) is a 1998 Game Boy side game to the first *Medarot* (*Medabots*), released only in Japan. The witch Milky carries Yuuki off to a world where only Medabot owners may live, and you go after her: climbing towers, winning Robattles, collecting up to 240 parts and building your own team. It supports the link cable and has a Super Game Boy border.
 
@@ -20,6 +20,8 @@
 
 ![Hidden options menu, original and English](images/07-options.png)
 
+![Super Game Boy border, original and standard edition](images/08-sgb-border.png)
+
 **Two editions**
 
 * **Standard** uses the English *Medabots* names: Medabot, Robattle, Henry, Metabee and so on.
@@ -34,6 +36,7 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 * Medabot, part, move, medal, item and Medafighter names.
 * Menus, status screens, the opening notice, the story captions and cutscene lettering drawn as pictures, the link menus and the credits.
 * The hidden options menu and the unused test screens.
+* The Super Game Boy border (standard edition), which now says MEDABOTS.
 * Text uses a new proportional font.
 
 **How it was made: AI translation, independent checks, human decisions**
@@ -45,10 +48,10 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot - Parts Collection (Japan), CRC32 `F4CAB596`, SHA-1 `eec1245abb1d97cd2df976fdf179c924a4efa720`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `B9715AC9`. The Medarot names edition's has CRC32 `C07957C7`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `576E4932`. The Medarot names edition's has CRC32 `C07957C7`.
 3. Keep the `.gb` extension. The patched ROM is 1 MB, twice the size of the original, and uses an MBC5 mapper.
 
-**Download:** `medarot-pc-en-1.0.bps` (Medabots names) or `medarot-pc-en-medarot-names-1.0.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0).
+**Download:** `medarot-pc-en-1.0.1.bps` (Medabots names) or `medarot-pc-en-medarot-names-1.0.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1).
 
 **Secrets and unused content**
 
@@ -63,10 +66,11 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 * The story was not played from start to finish. Its field scripts were run in the emulator, and menus, battles and link screens were checked there.
 * Start a new game. A save made on the Japanese game stores names in Japanese, and they show up scrambled in English.
 * Link play (a friendly Robattle, a part trade and a serious Robattle) was tested between two emulators, both running the patched game.
-* The company logos and the Super Game Boy border are unchanged. The border's lettering says MEDAROT in both editions.
+* The company logos are unchanged. The Medarot names edition keeps the original Super Game Boy border.
 
 **Changelog**
 
+* **v1.0.1**: the standard edition's Super Game Boy border says MEDABOTS. The Medarot names edition is the same as in v1.0.
 * **v1.0**: first release.
 
 **Sources consulted**
