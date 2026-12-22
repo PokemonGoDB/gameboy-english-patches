@@ -1,4 +1,4 @@
-# Dragon Slayer Gaiden: Crown of Sleep (Game Boy) - AI English translation patch v1.0
+# Dragon Slayer Gaiden: Crown of Sleep (Game Boy) - AI English translation patch v1.1
 
 **Dragon Slayer Gaiden: Nemuri no Oukan** (ドラゴンスレイヤー外伝 眠りの王冠) is a 1992 Game Boy action RPG spin-off of Nihon Falcom's Dragon Slayer series, developed by Agenda and published by Epoch only in Japan. You pick one of four classes, explore towns and dungeons, and find out what the Sleep Crown is really for. I know of no earlier English patch.
 
@@ -37,6 +37,11 @@ The game has no earlier English naming that I could find, so the names are new. 
 
 **Changelog**
 
+* **v1.1**:
+  * Fixed a garbled, wrong message when using Fly while your hero was still stepping.
+  * "Continue / New Game" now fits inside its box.
+  * Tidied the field menu, the item list page number and the staff roll.
+  * Cries and robot noises that were still in romanized Japanese are now English, and one villager's line about the north temple is corrected.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -76,10 +81,10 @@ The game has no earlier English naming that I could find, so the names are new. 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 `10DCBDC3`, SHA-1 `ef58063d896533398288a4f07245f23efa3aee4a`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `B53CE8E3` (SHA-1 `e76e05b04b85079522bfcf40dd8836ae23d98753`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `17C7FFB3` (SHA-1 `ead4ea0f61a837d6a02f619065ce2a3d9016b488`).
 3. Keep the `.gb` extension. The patched ROM is 256 KB (the original is 128 KB).
 
-**Download:** `dragon-slayer-gaiden-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.0).
+**Download:** `dragon-slayer-gaiden-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.1).
 
 **Known issues**
 
