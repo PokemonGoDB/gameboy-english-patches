@@ -1,8 +1,17 @@
-# Medarot: Parts Collection (Game Boy) - AI English translation patch v1.0.1
+# Medarot: Parts Collection (Game Boy) - AI English translation patch v1.1
 
 **Medarot: Parts Collection** (メダロット パーツコレクション) is a 1998 Game Boy side game to the first *Medarot* (*Medabots*), released only in Japan. The witch Milky carries Yuuki off to a world where only Medabot owners may live, and you go after her: climbing towers, winning Robattles, collecting up to 240 parts and building your own team. It supports the link cable and has a Super Game Boy border.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+## New in v1.1: battle animation skip
+
+* In a Robattle, **hold START and press RIGHT** to turn the skip on. Do the same again to turn it off. A sound confirms each switch. It is off every time you turn the game on.
+* With it on, attacks move much faster: about 40% less time per attack in testing. Messages keep their normal speed so you can read them, and battles play out exactly as they would with animations.
+* At the "START to fight" screen, pressing START also starts the turn, as usual. To switch the skip without starting the turn, hold RIGHT and then press START.
+* Link battles always play in full.
+
+v1.1 also fixes a few small display faults, listed in the changelog.
 
 ![Title screen: original, Medabots edition and Medarot names edition](images/title.png)
 
@@ -48,10 +57,10 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot - Parts Collection (Japan), CRC32 `F4CAB596`, SHA-1 `eec1245abb1d97cd2df976fdf179c924a4efa720`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `576E4932`. The Medarot names edition's has CRC32 `C07957C7`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `7B053793`. The Medarot names edition's has CRC32 `85842C8F`.
 3. Keep the `.gb` extension. The patched ROM is 1 MB, twice the size of the original, and uses an MBC5 mapper.
 
-**Download:** `medarot-pc-en-1.0.1.bps` (Medabots names) or `medarot-pc-en-medarot-names-1.0.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1).
+**Download:** `medarot-pc-en-1.1.bps` (Medabots names) or `medarot-pc-en-medarot-names-1.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1).
 
 **Secrets and unused content**
 
@@ -70,6 +79,14 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 
 **Changelog**
 
+* **v1.1** (both editions):
+  * New battle animation skip (hold START, press RIGHT).
+  * Leftover letters after a shorter prompt on the team screen are gone.
+  * The win rate on the save screen lines up with the other figures.
+  * The medal card says "Lvl", so the number no longer runs into the label.
+  * Fixed a broken frame line on the tutorial's parts screen.
+  * The "Link Menu" heading no longer touches its frame.
+  * Fixed a wrong letter in the small badge on the standard edition's title screen.
 * **v1.0.1**: the standard edition's Super Game Boy border says MEDABOTS. The Medarot names edition is the same as in v1.0.
 * **v1.0**: first release.
 
