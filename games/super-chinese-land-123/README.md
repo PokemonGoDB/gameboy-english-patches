@@ -1,0 +1,95 @@
+# Super Chinese Land 1-2-3' (Game Boy) - AI English translation patch v1.0
+
+**Super Chinese Land 1-2-3'** (スーパーチャイニーズランド1・2・3') is Culture Brain's 1996 cartridge of three Super Chinese games, released only in Japan. The first game is an action game that came out in English as *Ninja Boy*. Games 2 and 3' are action RPGs, where Jack and Ryu walk a world map and fight in real time, alone or with a second player over a link cable.
+
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+![Collection menu, original and English](images/01-menu.png)
+
+![Game picker, original and English](images/02-picker.png)
+
+![First game title screen, original and English](images/03-title-game1.png)
+
+![Second game title screen, original and English](images/04-title-game2.png)
+
+![Third game title screen, original and English](images/05-title-game3.png)
+
+![Opening story, original and English](images/06-story.png)
+
+![Shop, original and English](images/07-shop.png)
+
+![Status screen, original and English](images/08-status.png)
+
+![Using a ninjutsu, original and English](images/09-ninjutsu.png)
+
+![Two linked players: Jack's screen and Ryu's screen](images/10-two-players.png)
+
+**What's translated**
+
+* **Games 2 and 3':** all the dialogue, items, techniques, enemies, shops, menus, the password screen (with a Latin keyboard), the story viewer and other hidden screens, the endings and the staff roll.
+* **The collection menu, the Super Game Boy borders and all the title logos.**
+* The first game was already in English apart from its title logo and border.
+
+**Names**
+
+Jack, Ryu and Chinaland follow the official English releases of the first two games, *Ninja Boy* and *Ninja Boy 2*. Game 2 calls its technique points NP and game 3' calls them KP, as the originals do.
+
+**How it was made: AI translation, independent checks, human decisions**
+
+* Claude did the reverse engineering and the hacking, and wrote the script from the Japanese in the ROM.
+* The English title lettering was drawn with OpenAI's Codex.
+* An independent Claude reviewer checked the screens and the English, and its findings were fixed.
+* The judgement calls were shown with screenshots and decided by hand.
+
+**How to patch**
+
+1. Get your own copy of the original Japanese ROM: Super Chinese Land 1-2-3' (Japan), CRC32 `7D1D8FDC`, SHA-1 `2c2a1c2de0c2a88bc0a73b44f04f2ca434573d68`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `2673A803` (SHA-1 `5d2d86c76972ee1680dc4f288c8361afcb1a00f1`).
+3. Keep the `.gb` extension. The ROM stays 1 MB.
+
+**Download:** `super-chinese-land-123-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0).
+
+This cartridge holds four programs in one (an "MBC1 multicart"), so your emulator or flash cart has to support that. It was tested in mGBA and SameBoy.
+
+**Secrets**
+
+*First game*
+
+* At PUSH START, press **Up Up Down Down A**, then Start, for stage select with 9 lives. Entering **Up Up Down Down A B A** instead adds equipment, and **Up Up Down Down A B A B A** gives 80 lives. The full **Up Up Down Down A B A B A A B** plays the ending.
+* Select + Start during play returns to the title.
+
+*Games 2 and 3'*: choose Resume, press A through the player settings to reach the password screen, type one of these and choose End. Where two are given, the first is for game 2 and the second for game 3'.
+
+| Password | What it does |
+| --- | --- |
+| `JBRZRDD` / `KAJB` | Start at level 50 with full items |
+| `RDD` / `eFLTG` | Start at level 50 |
+| `GHffiR` | Sound test (game 2) |
+| `ZUM` / `EZUL` | Story viewer |
+| `EIR` | Ending |
+| `afR` | Message viewer |
+| `ZFN` / `LXe` | Information screens |
+| `FBiY` | Item shop |
+| `YNS` | Vehicle shop |
+| `LPB` | Inn |
+| `EOB` | Convenience store |
+| `fNS` | Field status menu |
+| `fNU` | Shows the password for your current game |
+| `fPU` | Loads a password without starting |
+| `PPFC` | Command battles |
+| `ABUh` | Ryu joins as a second character |
+
+* Some two-letter entries are refused twice, and the third try starts you in a town with preset stats (for example `IR` in game 2 or `Be` in game 3').
+* **Debug warp (game 2):** after starting with `JBRZRDD` or `RDD`, hold Select + Start on the map to jump to any map or event.
+* The menu program still carries a staff roll, unused by the collection, with names that appear in neither game 2 nor 3'.
+* Game 3' has a sound test whose password needs a character the keyboard doesn't have, so it can't be entered, in Japanese either.
+
+**Known issues**
+
+* It hasn't been played start to finish by a person. Many scenes were reached with the hidden passwords and by forcing them in the emulator.
+* Two-player mode was checked through the opening, the map, the menus and the first battles, not a whole game.
+* The patch has not been tried on real hardware.
+
+**Changelog**
+
+* **v1.0**: first release.
