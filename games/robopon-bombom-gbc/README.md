@@ -1,4 +1,4 @@
-# Robot Poncots: Comic Bom Bom Special Version (Game Boy Color) - AI English translation patch v1.0.1
+# Robot Poncots: Comic Bom Bom Special Version (Game Boy Color) - AI English translation patch v1.0.2
 
 **Robot Poncots: Comic Bom Bom Special Version** (ロボットポンコッツ コミックボンボンスペシャルバージョン) is the Comic BomBom magazine's Game Boy Color edition of Hudson Soft and Red's robot-collecting RPG. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is built on **Moon Version**, with its own story lines, guests and place names, and it stayed in Japan.
 
@@ -32,7 +32,7 @@ The story is our own translation from the Japanese, shared with our Moon Version
 * The lines new to this edition were read by an independent Claude reviewer against the Japanese, and its fixes were applied.
 * The new story messages were shown in the game's own text box, and menus, battles, all 168 robot data pages and the staff credits were checked in an emulator against the Japanese game.
 * The title logo is the same as Moon Version's, redrawn with Codex.
-* A second independent Claude review with debugging tools checked the built ROM, and its faults were fixed in v1.0.1.
+* A second independent Claude review with debugging tools checked the built ROM, and its faults were fixed in v1.0.1. A third checked the v1.0.2 fixes.
 * The judgement calls were put on a decision page with screenshots, and I decided each one.
 
 **Secrets**
@@ -46,12 +46,12 @@ The ROM also holds a Kodansha copyright line that the game loads but never shows
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 `4AA209CD`, SHA-1 `79d1eda07e792497506ff1494e5222db2a52702f` (1 MB).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `5DD6D5E5` and SHA-1 `02a92d079fd1af14e991d6f73a752ae7cb4aeff7`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `22091ED2` and SHA-1 `a460cf9859f1f9cbc9277f6748b7135365f76a5a`.
 3. Keep the `.gbc` extension.
 
 The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emulator that supports HuC3, such as mGBA.
 
-**Download:** `robopon-bombom-gbc-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.1).
+**Download:** `robopon-bombom-gbc-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.2).
 
 **Known issues**
 
@@ -66,6 +66,7 @@ The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emula
 
 **Changelog**
 
+* **v1.0.2**: fixes the level-up box running past its border, a stray digit left in the software list after scrolling, speed values that could show an extra zero in Part > Equip, a failed capture that said the enemy got away, battle swap messages that ran into the menu, and two lines that still spelled out Japanese cries. If you patched with an earlier version, apply v1.0.2 to a fresh copy of the original ROM. In-game saves should still work.
 * **v1.0.1**: fixes six short menu and message lines that showed the wrong English (including the closing hour of one place, which is 6 P.M.) and the arrow, belt and times symbols. If you patched with v1.0, apply v1.0.1 to a fresh copy of the original ROM. In-game saves should still work.
 * **v1.0**: first release.
 
