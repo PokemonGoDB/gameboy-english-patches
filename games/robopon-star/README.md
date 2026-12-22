@@ -1,0 +1,68 @@
+# Robopon: Star Version (Game Boy Color) - AI English translation patch v1.0
+
+**Robopon: Star Version** (ロボットポンコッツ スターバージョン) is a 1998 robot-collecting RPG by Red and Hudson Soft. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is the sister game of **Sun Version**, which was released in the US as *Robopon Sun Version*. Star Version itself stayed in Japan.
+
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+Each picture shows the original game on the left and the patched game on the right.
+
+![Title screen](images/title.png)
+
+![Dialogue](images/01-dialogue.png) ![Main menu](images/02-menu.png)
+![Status](images/03-status.png) ![Parts and software](images/04-parts.png)
+![Shop](images/05-shop.png) ![Battle](images/06-battle.png)
+
+**What's translated**
+
+* The whole story script and the Robopon and item descriptions.
+* Menus, battle messages, shop, name entry and the GB KISS screens.
+* The names of the Robopon, parts, moves and items, using the official US *Sun Version* names and terms wherever it has them.
+* The title logo (redrawn) and the staff credits.
+* The hidden debug menu.
+
+The story is our own translation from the Japanese. It was compared with the official US *Sun Version* script, which tells the same story, as a check on meaning; the US text is not reused. A few crude or insulting lines are toned down.
+
+**How it was made: AI translation, independent checks, human decisions**
+
+* Claude translated the text from the Japanese in the ROM and did the hacking: an English font and a 2 MB ROM with room for the text.
+* The script was read by an independent Claude reviewer against the Japanese, and its fixes were applied.
+* Automated sweeps showed every story message in the game's own text box, and menus, battles and the staff credits were checked in an emulator against the Japanese screens.
+* The title logo was redrawn with Codex.
+* The judgement calls were put on a decision page with screenshots, and I decided each one.
+
+**Secrets**
+
+The retail game has a button code for the developers' debug menu. On the title screen press **Up, Up, Down, Left, Right, Select, Right, Down**, then **Start**. Hold each button for about a second and let go for about a second. A **DEBUG** entry appears on the start menu, with field, sprite, world map and continue tests, test battles, a sound test, a battle animation viewer, a palette editor, a shop and elevator menu, ready-made test save files and the staff credits. Some entries do nothing visible or need a second console. Back up your save before trying it.
+
+![Debug menu](images/07-debug-menu.png)
+
+**How to patch**
+
+1. Get your own copy of the original Japanese ROM: Robot Ponkottsu - Star Version (Japan), CRC32 `B28F32AC`, SHA-1 `27a96410b38e695d9b80ae861af3b472f0e84c60` (1 MB).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `E7530EF3` and SHA-1 `773b99230f2e7374e3c9e99b69d60411e073acaa`.
+3. Keep the `.gbc` extension.
+
+The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emulator that supports HuC3, such as mGBA.
+
+**Download:** `robopon-star-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0).
+
+**Known issues**
+
+* The story messages were checked one by one, not by playing the whole game from start to finish.
+* GB KISS transfers, infrared and link battles need a second device and were not tested.
+* The robot data pages were not viewed on screen in this version.
+* Tested in mGBA only, not on real hardware.
+
+**Technical notes (for the curious)**
+
+* The ROM is expanded from 1 MB to 2 MB, and the English script is moved into the new banks.
+* Some menu boxes are wider than in the original to fit English words.
+
+**Changelog**
+
+* **v1.0**: first release.
+
+**Sources consulted**
+
+* Japanese text: the Game Boy Color ROM itself.
+* Names and terms: the US release of *Robopon Sun Version*.
