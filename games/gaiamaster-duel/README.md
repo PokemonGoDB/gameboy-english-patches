@@ -1,0 +1,86 @@
+# Gaiamaster Duel: Card Attackers (Game Boy Color) - AI English translation patch v1.0
+
+**Gaiamaster Duel: Card Attackers** (ガイアマスターデュエル カードアタッカーズ) is Capcom's card and board game for the Game Boy Color, released only in Japan. Up to four players roll dice around a board, buy land, build a deck and fight over property with weapon cards. I know of no earlier English patch.
+
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+**What's translated**
+
+* **All dialogue:** story mode, character lines, rules, shop and event messages, endings and staff credits.
+* **All card, skill, character and place names,** the card catalog, deck editor, skill editor, character profiles and options.
+* **Graphics:** menu headings, stage and rule banners, name plates, stat labels and the line under the title logo, drawn in English. The logo itself keeps its Japanese lettering, since it already says GAIAMASTER DUEL in English.
+* A new **variable-width font**, and a letters-and-numbers keyboard for deck names.
+* **Link play** screens: versus battles and card trading.
+
+**Names**
+
+There is no earlier English release to follow, so the names are translated fresh: Jiggar, Meg-Meg, Tiara, Galahad, Sinbad, Yasutsuna, Hayate, Goliath, Agatha, Sun Goku, Dante and Belial.
+
+**Secrets**
+
+* No debug menu, cheat code or sound test was found.
+* The ROM holds an unused password entry screen that nothing in the game opens. Its buttons and error message are translated; its grid of letters, kana and digits is left as it was, so a Japanese password could still be typed.
+* It also holds two unused placeholder messages.
+
+**How it was made: AI translation, independent checks, human decisions**
+
+* Claude did the reverse engineering and the hacking, and wrote the script from the Japanese in the ROM. The patch adds a variable-width text renderer and moves the text into unused space.
+* An independent Claude reviewer checked the translation and the screens against the Japanese, and its findings were fixed.
+* Link play was run on two linked emulated consoles: all five battle modes and card trading.
+* The judgement calls (names, the title lettering, the keyboard) were shown with screenshots and decided by hand.
+
+**Changelog**
+
+* **v1.0**: first release.
+
+**Images** (original on the left, English on the right)
+
+1. Title screen
+
+   ![Title screen](images/01-title.png)
+
+2. Character select
+
+   ![Character select](images/02-character-select.png)
+
+3. Character profile
+
+   ![Character profile](images/03-profile.png)
+
+4. Stage select
+
+   ![Stage select](images/04-stage-select.png)
+
+5. Versus rules
+
+   ![Versus rules](images/05-rules.png)
+
+6. The board
+
+   ![The board](images/06-board.png)
+
+7. Asset data
+
+   ![Asset data](images/07-asset-data.png)
+
+8. Card catalog
+
+   ![Card catalog](images/08-card-catalog.png)
+
+9. Card trade over the link cable
+
+   ![Card trade](images/09-card-trade.png)
+
+**How to patch**
+
+1. Get your own copy of the original Japanese ROM: Gaiamaster Duel - Card Attackers (Japan), CRC32 `78206460`, SHA-1 `26601cd806c588b232ea1275b2bcb434ccd81e6d`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `0D932847` (SHA-1 `0cbcf37a9d7735ec4b6fb1d05d09efc5d4691b94`).
+3. Keep the `.gbc` extension. The patched ROM is the same size as the original (2 MB).
+
+**Download:** `gaiamaster-duel-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0).
+
+**Known issues**
+
+* It hasn't been played start to finish by a person.
+* It hasn't been tried on real hardware. Link play was tested in an emulator only, and the two tag team modes only as far as picking teams.
+* If you find leftover Japanese, cut-off text or a crash, please say where it happened.
