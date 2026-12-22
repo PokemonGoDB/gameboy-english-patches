@@ -1,4 +1,4 @@
-# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.1
+# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.2
 
 **Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.
 
@@ -37,10 +37,10 @@ There was no earlier English release, so the spellings of the girls' names were 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Pocket Love 2 (Japan), CRC32 `9F8440B5`, SHA-1 `b35c25ae2a621748abb68a7c2fc7a3c7927467e8` (1 MB, Super Game Boy enhanced).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `489BD5D2` and SHA-1 `501f8bb3cdf8423d22a8f4741998bd2c39fcf38b`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `451476D2` and SHA-1 `02844270bc05c469abf2d4872af356fd057d973a`.
 3. Keep the `.gb` extension.
 
-**Download:** `pocket-love-2-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1).
+**Download:** `pocket-love-2-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.2).
 
 **Known issues**
 
@@ -58,6 +58,7 @@ There was no earlier English release, so the spellings of the girls' names were 
 
 **Changelog**
 
+* **v1.0.2**: phone calls show your whole last name instead of its first four letters; the map that opens a date reads "Today with ..." without a stray letter, and the figure marking the place is back on the map. Saves from earlier versions work.
 * **v1.0.1**: fixed a rare fault that could garble a word of the English text while it was being drawn. Saves from v1.0 work.
 * **v1.0**: first release.
 
