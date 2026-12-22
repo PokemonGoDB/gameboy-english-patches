@@ -1,4 +1,4 @@
-# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0.1
+# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0.2
 
 **Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody** (ときめきメモリアルPocket カルチャー編 木漏れ日のメロディ, here titled "Heartthrob Memorial Pocket: Culture Chapter - Melody of Sunlight Through the Leaves") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This "Culture" half of the Pocket pair centres on the arts, literature and brass-band crowd: Shiori Fujisaki, Mio Kisaragi, Yuina Himoo, Ayako Katagiri, Mira Kagami and the rest.
 
@@ -19,6 +19,7 @@ Each picture shows the original game on the left and the patched game on the rig
 * Speaker labels: each line shows who is talking ("Shiori: ...") where the original showed a name and a bracket.
 * Name entry takes Latin letters. The random default names are English too.
 * Graphics: the title logo, the title menu (START / OPTIONS), the logo in the ending credits, the 15 command-bar labels, the date bar ("SUN, NOV 2, '97"), the Info magazine (all 143 picture panels and its logo) and the battle command box (Attack / Defend / Secret).
+* Signs inside scene pictures: the school gate, the club recruiting posters, the festival and prize banners, the skating rink and more.
 
 Names follow the Heartthrob Memorial fan translation of the Super Famicom game, with given name first ("Shiori Fujisaki"). Honorifics are dropped. Names and terms with no earlier English were chosen for this patch and approved by hand, among them "Boss" for 番長, Gargy, Stumble Cat, Totem and the Rising Dragon firework.
 
@@ -33,16 +34,16 @@ Names follow the Heartthrob Memorial fan translation of the Super Famicom game, 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody (Japan), CRC32 `4BE4A8ED`, SHA-1 `0f64c4afe74b6cfd693b6c65f0168dcb26224443`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB, with CRC32 `BA678010` and SHA-1 `aed640c52e9ddb73cba4a56244ab1d0d4c3b5c7f`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB, with CRC32 `154D35AC` and SHA-1 `e4f73f6ac2559c31ca4053e19a5c5ab273c64c27`.
 3. Keep the `.gbc` extension.
 
-**Download:** `tokimeki-culture-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.1).
+**Download:** `tokimeki-culture-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.2).
 
 **Known issues**
 
 * The game's name buffers hold only 3 letters each for the family and given name and 5 for the nickname, so English names have to be short ("Ken", "Kon").
 * The endings were checked by jumping to graduation day from a late save, not by playing three full years. The text shown is the same either way.
-* A few background pictures still have small Japanese lettering, such as the school gate's nameplate.
+* A few very small pieces of background lettering are still Japanese.
 
 **Technical notes (for the curious)**
 
@@ -52,6 +53,7 @@ Names follow the Heartthrob Memorial fan translation of the Super Famicom game, 
 
 **Changelog**
 
+* **v1.0.2**: fixes a freeze in the battle scenes when one character shields another; fixes choice menus (mostly on dates) that came out garbled when a reply was too long for one line; many lines that dropped their last letters onto a new box now fit; lines that were only "..." no longer show garbled characters; one surname in a battle message that stayed Japanese is now in English; signs inside scene pictures are now in English; a rare wrong speaker label and a few menu, file screen and battle layout faults are fixed. Start from your original ROM: apply this patch to the Japanese ROM, not to an earlier patched one. Saves carry over.
 * **v1.0.1**: fixes a rare crash (about once in many hours of play) in the text reader; the Info magazine and the battle command box are now in English; two list names that stayed Japanese are fixed.
 * **v1.0**: first release.
 
