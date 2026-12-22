@@ -1,4 +1,4 @@
-# Robot Poncots: Comic Bom Bom Special Version (Game Boy) - AI English translation patch v1.0
+# Robot Poncots: Comic Bom Bom Special Version (Game Boy) - AI English translation patch v1.0.1
 
 **Robot Poncots: Comic Bom Bom Special Version** (ロボットポンコッツ コミックボンボンスペシャルバージョン) is the Comic BomBom magazine's special edition of Red and Hudson Soft's robot-collecting RPG. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is built on the game released in the US as *Robopon Sun Version*, with its own story lines and robots, and it stayed in Japan.
 
@@ -41,19 +41,18 @@ The staff credits also hold three pages (Total Coordinator, Super Advisor and Sp
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 `857B4019`, SHA-1 `aa59c7852897fb612dd20fc65aba64d1785fe5d2` (1 MB).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `F25D76BB` and SHA-1 `d7e45eef905d40ca87796ffae8fa5e2a7e56a336`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `68CB9182` and SHA-1 `58b0759abf9505f3deebe8d34e8b778b7ddb897f`.
 3. Keep the `.gb` extension.
 
 The game uses Hudson's HuC1 cartridge chip, so use an emulator that supports HuC1, such as mGBA. It is a Game Boy game with a Super Game Boy border; it has no Game Boy Color palette of its own.
 
-**Download:** `robopon-bombom-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0).
+**Download:** `robopon-bombom-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1).
 
 **Known issues**
 
 * The story messages were checked one by one, not by playing the whole game from start to finish.
 * In battle, level-ups, catching, running away and item use were not seen on screen.
 * GB KISS transfers, infrared and link battles need a second device and were not tested.
-* Only some of the robot data pages were viewed on screen.
 * Tested in mGBA only, not on real hardware.
 
 **Technical notes (for the curious)**
@@ -63,6 +62,7 @@ The game uses Hudson's HuC1 cartridge chip, so use an emulator that supports HuC
 
 **Changelog**
 
+* **v1.0.1**: the W and L headings on the battle record screen now line up with their numbers. If you patched with v1.0, apply v1.0.1 to a fresh copy of the original ROM. In-game saves still work.
 * **v1.0**: first release.
 
 **Sources consulted**
