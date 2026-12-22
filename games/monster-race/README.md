@@ -1,4 +1,4 @@
-# Monster Race (Game Boy) - AI English translation patch v1.0
+# Monster Race (Game Boy) - AI English translation patch v1.1
 
 **Monster Race** (もんすたあ★レース) is Koei's 1998 monster-raising racing game for the Game Boy, with Super Game Boy support, released only in Japan. You collect monsters, level them up, mix them into new kinds and race them in cups. I know of no earlier English patch.
 
@@ -29,6 +29,7 @@ The monsters have no official English names. Most new names are built from the m
 
 **Changelog**
 
+* **v1.1**: a monster's stats and species pages could now and then appear with scrambled labels; fixed. The two empty cells on the name screen could change the last letter of a name; they now do nothing. The save command is now called "Save" (it said "Records"). Saves from v1.0 carry over.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -72,10 +73,10 @@ The monsters have no official English names. Most new names are built from the m
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Monster Race (Japan) (SGB Enhanced), CRC32 `C191BD66`, SHA-1 `bb305ec61ec272a7a2fada1c03ba6784c5168f86`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `9AB0AC67` (SHA-1 `4523d6993435abc6dcd39dc6b11380d68edd36f7`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `063EB22C` (SHA-1 `2dd0dee50ae7b93c002a2f9486b17637f1c65ecc`). Patch the original ROM, not one already patched with v1.0.
 3. Keep the `.gb` extension. The patched ROM is 1 MB with an MBC5 cartridge type (the original is 512 KB, MBC1).
 
-**Download:** `monster-race-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0).
+**Download:** `monster-race-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.1).
 
 **Known issues**
 
