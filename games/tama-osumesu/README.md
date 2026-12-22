@@ -1,4 +1,4 @@
-# Game de Hakken!! Tamagotchi: Osutchi & Mesutchi (Game Boy) - AI English translation patch v1.0
+# Game de Hakken!! Tamagotchi: Osutchi & Mesutchi (Game Boy) - AI English translation patch v1.1
 
 **Game de Hakken!! Tamagotchi: Osutchi to Mesutchi** (ゲームで発見!!たまごっち オスっちとメスっち) is Bandai's 1998 Tamagotchi raising game for the Game Boy, with Super Game Boy support, released only in Japan. You raise a male or female pet from the egg, play with it, and link two cartridges to breed pets or send one on a sleepover. I know of no earlier English patch.
 
@@ -29,6 +29,7 @@
 
 **Changelog**
 
+* **v1.1**: the status page reads "Slow" instead of "Slo:t" at the slow time speed, and the message screen shows the right characters after you change page.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -80,10 +81,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced), CRC32 `9694D69D`, SHA-1 `e61f7faad888e5a1c56ffe66fa3c0330b5ee459b`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `D505EE63` (SHA-1 `bc5132e768328291d546d7c67233444da32d3250`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `9172F438` (SHA-1 `c0b6b300fa2e52ef0a630eb075eb2668a8c9290c`).
 3. Keep the `.gb` extension. The cartridge uses Bandai's TAMA5 chip, so you need an emulator that supports it, such as mGBA.
 
-**Download:** `tama-osumesu-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.0).
+**Download:** `tama-osumesu-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.1).
 
 **Known issues**
 
