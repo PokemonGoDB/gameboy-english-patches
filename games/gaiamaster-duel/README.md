@@ -1,4 +1,4 @@
-# Gaiamaster Duel: Card Attackers (Game Boy Color) - AI English translation patch v1.0
+# Gaiamaster Duel: Card Attackers (Game Boy Color) - AI English translation patch v1.0.1
 
 **Gaiamaster Duel: Card Attackers** (ガイアマスターデュエル カードアタッカーズ) is Capcom's card and board game for the Game Boy Color, released only in Japan. Up to four players roll dice around a board, buy land, build a deck and fight over property with weapon cards. I know of no earlier English patch.
 
@@ -31,6 +31,7 @@ There is no earlier English release to follow, so the names are translated fresh
 
 **Changelog**
 
+* **v1.0.1**: fixes leftover letters from the previous message showing in some text pages (Jiggar’s and Tiara’s story introductions).
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -74,10 +75,10 @@ There is no earlier English release to follow, so the names are translated fresh
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Gaiamaster Duel - Card Attackers (Japan), CRC32 `78206460`, SHA-1 `26601cd806c588b232ea1275b2bcb434ccd81e6d`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `0D932847` (SHA-1 `0cbcf37a9d7735ec4b6fb1d05d09efc5d4691b94`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `41D3EB58` (SHA-1 `2b8a2d1ec89620dc022e7097503bd9a55ae4024e`).
 3. Keep the `.gbc` extension. The patched ROM is the same size as the original (2 MB).
 
-**Download:** `gaiamaster-duel-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0).
+**Download:** `gaiamaster-duel-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1). Apply it to the original Japanese ROM, not to a ROM already patched with v1.0.
 
 **Known issues**
 
