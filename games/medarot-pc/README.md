@@ -1,17 +1,10 @@
-# Medarot: Parts Collection (Game Boy) - AI English translation patch v1.1.1
+# Medarot: Parts Collection (Game Boy) - AI English translation patch v1.2
 
 **Medarot: Parts Collection** (メダロット パーツコレクション) is a 1998 Game Boy side game to the first *Medarot* (*Medabots*), released only in Japan. The witch Milky carries Yuuki off to a world where only Medabot owners may live, and you go after her: climbing towers, winning Robattles, collecting up to 240 parts and building your own team. It supports the link cable and has a Super Game Boy border.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
-## New in v1.1: battle animation skip
-
-* In a Robattle, **hold START and press RIGHT** to turn the skip on. Do the same again to turn it off. A sound confirms each switch. It is off every time you turn the game on.
-* With it on, attacks move much faster: about 40% less time per attack in testing. Messages keep their normal speed so you can read them, and battles play out exactly as they would with animations.
-* At the "START to fight" screen, pressing START also starts the turn, as usual. To switch the skip without starting the turn, hold RIGHT and then press START.
-* Link battles always play in full.
-
-v1.1 also fixes a few small display faults, listed in the changelog.
+**New in v1.2:** battle animations can be turned off from the Options menu, and a few faults are fixed (see the changelog). If you already play an earlier version, patch a fresh copy of the Japanese ROM with v1.2; your save carries over.
 
 ![Title screen: original, Medabots edition and Medarot names edition](images/title.png)
 
@@ -30,6 +23,14 @@ v1.1 also fixes a few small display faults, listed in the changelog.
 ![Hidden options menu, original and English](images/07-options.png)
 
 ![Super Game Boy border, original and standard edition](images/08-sgb-border.png)
+
+**Turning battle animations off (optional)**
+
+**Options** on the title screen now has **Anims: Off / Normal / Fast**. With Off, an attack plays without the big Medabot pictures and the shot and hit effects; the field, the messages and the armor bar stay, and attacks take about a third less time. Battle results are the same either way, and the choice is kept in your save. Link battles always play in full.
+
+This replaces the hold START, press RIGHT shortcut of earlier versions, which has been removed.
+
+![The Options menu, original and English](images/09-anims.png)
 
 **Two editions**
 
@@ -57,10 +58,10 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot - Parts Collection (Japan), CRC32 `F4CAB596`, SHA-1 `eec1245abb1d97cd2df976fdf179c924a4efa720`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `F2C309EE`. The Medarot names edition's has CRC32 `28E0E75E`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `277FA10A`. The Medarot names edition's has CRC32 `FF97B24E`.
 3. Keep the `.gb` extension. The patched ROM is 1 MB, twice the size of the original, and uses an MBC5 mapper.
 
-**Download:** `medarot-pc-en-1.1.1.bps` (Medabots names) or `medarot-pc-en-medarot-names-1.1.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1).
+**Download:** `medarot-pc-en-1.2.bps` (Medabots names) or `medarot-pc-en-medarot-names-1.2.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2).
 
 **Secrets and unused content**
 
@@ -79,6 +80,15 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 
 **Changelog**
 
+* **v1.2** (both editions):
+  * Battle animations can now be turned off in Options. The START + RIGHT shortcut is gone.
+  * The speed settings read Slow, Normal and Fast (they read Low, Mid and Max).
+  * An opponent's name on the versus and result screens could turn into pieces of the dialogue. It now stays.
+  * The staff roll ran about six times too long. It now takes as long as the original's, and fewer of its lines run under the two characters.
+  * A hint about "Conceal" said the reverse of the original.
+  * The part detail screen says "Chrg", so the number no longer touches the label.
+  * The part "Pharynx" is now "Phalanx".
+  * Opening a Medabot's details during a battle no longer leaves the part names blank afterwards.
 * **v1.1.1** (both editions): small icons could be left on top of the medal screen, over the word "Spec" for example. They are now cleared.
 * **v1.1** (both editions):
   * New battle animation skip (hold START, press RIGHT).
