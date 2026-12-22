@@ -1,4 +1,4 @@
-# Game Boy Wars 2 (Game Boy Color) - AI English translation patch v1.0
+# Game Boy Wars 2 (Game Boy Color) - AI English translation patch v1.1
 
 **Game Boy Wars 2** (ゲームボーイウォーズ2) is Hudson's 1998 turn-based strategy game, the sequel to Game Boy Wars and a relative of Nintendo's Famicom Wars and Advance Wars. It was released only in Japan. Red Star and White Moon fight for each other's capital across 52 maps, against the computer or a friend, with a map editor for your own battlefields.
 
@@ -18,12 +18,14 @@
 
 ![Battle report, original and English](images/06-report.png)
 
+![Attacking a capital, original and English](images/07-attack.png)
+
 **What's translated**
 
 * The title screen, title menu, war and link settings and map select.
 * All 52 map names.
 * The command menus, the unit, weapon and terrain names, unit status and the unit list.
-* All the battle pop-up messages.
+* All the battle pop-up messages, and the picture shown when a building is attacked.
 * Saving, the map editor (with an English letter grid for naming your maps) and the map transfer screens.
 * The victory screens: the mission card, the battle report with all ten ranks, the special map and final battle messages.
 
@@ -33,16 +35,17 @@ Where a unit matches one in Advance Wars it uses that name. Some map names are s
 
 * The game's words are tile graphics and fixed-width name fields. Claude added an English alphabet and redrew the pictures.
 * The Japanese and English screens were captured side by side along every menu and battle route, and an independent reviewer checked them. Its fixes were applied.
+* The two-player link battle and the map transfer were tested on two linked emulated consoles.
 * The title logo was redrawn with OpenAI's Codex, asked to stay close to the Japanese logo.
 * The judgement calls (names, short menu words, rank names, the logo and letter sizes) were put on a decision page with screenshots, and I decided each one by hand.
 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Game Boy Wars 2 (Japan), CRC32 `E3B0319E`, SHA-1 `5da1bf00291dee9b478b739b73855bf4b49d63c7` (the GoodGBC `[C][!]` dump).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `BFAB12B4`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `68848B49`.
 3. Keep the `.gbc` extension. The game also runs on the original Game Boy.
 
-**Download:** `game-boy-wars-2-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.0).
+**Download:** `game-boy-wars-2-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.1).
 
 **Secrets**
 
@@ -53,12 +56,12 @@ Where a unit matches one in Advance Wars it uses that name. Some map names are s
 
 **Known issues**
 
-* The two-player link battle and the map transfer were not tested, because they need a second console.
 * The endings were checked in the emulator by jumping to them, not by clearing all the maps.
 * The patch has not been tried on real hardware.
 
 **Changelog**
 
+* **v1.1**: the label under the picture shown when a building is attacked, or when a side surrenders, was still in Japanese. It now reads Capital HP, Factory HP, Airport HP, Port HP or City HP.
 * **v1.0**: first release.
 
 **Sources consulted**
