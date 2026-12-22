@@ -1,4 +1,4 @@
-# Kinnikuman: The Dream Match (Game Boy) - AI English translation patch v1.0
+# Kinnikuman: The Dream Match (Game Boy) - AI English translation patch v1.0.1
 
 **Kinnikuman: The Dream Match** (キン肉マン ザ・ドリームマッチ) is Yutaka's 1992 Game Boy wrestling fighter based on Yudetamago's manga and anime, released only in Japan. Pick Kinnikuman, Terryman, Robin Mask, Ramenman, Brocken Jr. or Warsman and fight through five bouts in rings around the world to become champion. This is the first English patch for it.
 
@@ -31,6 +31,7 @@ The series' English names, as in Netflix's *Kinnikuman: Perfect Origin Arc* and 
 
 **Changelog**
 
+* **v1.0.1**: fixes the attract demo. In v1.0, leaving the title screen idle turned the screen white after the first demo fight until Start was pressed.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -97,13 +98,13 @@ The series' English names, as in Netflix's *Kinnikuman: Perfect Origin Arc* and 
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "Kinnikuman - The Dream Match (Japan)" (CRC32 48C2CD38, SHA-1 cc55e811024f60c0097efdff5962d85830626ab0) with Floating IPS, beat or ROM Patcher JS: `kinnikuman-dream-match-en-1.0.bps`. The result should be CRC32 0AA1E7F4 (SHA-1 9212ca3768fd8256a3ac3c820b50810a5cfae4f8).
+Apply the BPS file to the Japanese ROM "Kinnikuman - The Dream Match (Japan)" (CRC32 48C2CD38, SHA-1 cc55e811024f60c0097efdff5962d85830626ab0) with Floating IPS, beat or ROM Patcher JS: `kinnikuman-dream-match-en-1.0.1.bps`. The result should be CRC32 C7E20DA4 (SHA-1 3e388deba6e59305571dda5796706e93dddcba31). Apply it to the original Japanese ROM, not to a ROM already patched with v1.0.
 
 The ROM keeps its size (128 KB). It's a Game Boy game, so keep the .gb extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `kinnikuman-dream-match-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0).
+**Download:** `kinnikuman-dream-match-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1).
 
 **Known issues**
 
