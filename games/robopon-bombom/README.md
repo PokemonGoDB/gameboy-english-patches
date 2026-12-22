@@ -1,6 +1,8 @@
-# Robot Poncots: Comic Bom Bom Special Version (Game Boy) - AI English translation patch v1.0.1
+# Robot Poncots: Sun Version - Comic Bom Bom Special Version (Game Boy) - AI English translation patch v1.0.1
 
-**Robot Poncots: Comic Bom Bom Special Version** (ロボットポンコッツ コミックボンボンスペシャルバージョン) is the Comic BomBom magazine's special edition of Red and Hudson Soft's robot-collecting RPG. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is built on the game released in the US as *Robopon Sun Version*, with its own story lines and robots, and it stayed in Japan.
+**Robot Poncots: Sun Version - Comic Bom Bom Special Version** (ロボットポンコッツ コミックボンボンスペシャルバージョン) is the Comic BomBom magazine's special edition of Red and Hudson Soft's robot-collecting RPG. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is built on the game released in the US as *Robopon Sun Version*, with its own story lines and robots, and it stayed in Japan.
+
+> **Check your ROM:** this patch is for the Game Boy edition of the Comic Bom Bom Special Version, the one built on Sun Version (CRC32 `857B4019`, Super Game Boy, no Color support). The Game Boy Color *Comic Bom Bom Special Version* (CRC32 `4AA209CD`) is a different game. This patch will not work on it.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
@@ -40,7 +42,7 @@ The staff credits also hold three pages (Total Coordinator, Super Advisor and Sp
 
 **How to patch**
 
-1. Get your own copy of the original Japanese ROM: Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 `857B4019`, SHA-1 `aa59c7852897fb612dd20fc65aba64d1785fe5d2` (1 MB).
+1. Get your own copy of the original Japanese ROM: Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), CRC32 `857B4019`, SHA-1 `aa59c7852897fb612dd20fc65aba64d1785fe5d2` (1 MB).
 2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `68CB9182` and SHA-1 `58b0759abf9505f3deebe8d34e8b778b7ddb897f`.
 3. Keep the `.gb` extension.
 
