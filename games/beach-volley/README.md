@@ -61,7 +61,7 @@ Romanised Japanese names, the ones English-speaking Kunio-kun fans use (Kunio, R
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "Nekketsu! Beach Volley da yo - Kunio-kun (Japan)" (CRC32 ABFB84DF, SHA-1 d3ad43c40c21d9825b4879dbf28ca58835da658a) with Floating IPS, beat or ROM Patcher JS: `beach-volley-en-v1.0.bps`. The result should be CRC32 0093A06E (SHA-1 b1285c7adad98d0aab0411f4e18bddc8a5cfe20c).
+Apply the BPS file to the Japanese ROM "Nekketsu! Beach Volley Da yo Kunio-kun (Japan)" (CRC32 ABFB84DF, SHA-1 d3ad43c40c21d9825b4879dbf28ca58835da658a) with Floating IPS, beat or ROM Patcher JS: `beach-volley-en-v1.0.bps`. The result should be CRC32 0093A06E (SHA-1 b1285c7adad98d0aab0411f4e18bddc8a5cfe20c).
 
 The ROM grows from 256 KB to 512 KB. It runs on the original Game Boy and Super Game Boy, so keep the .gb extension.
 
