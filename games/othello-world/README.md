@@ -1,4 +1,4 @@
-# Othello World (Game Boy) - AI English translation patch v1.0
+# Othello World (Game Boy) - AI English translation patch v1.0.1
 
 **Othello World** (オセロワールド) is Tsukuda Original's 1994 Othello game for the Game Boy, with Super Game Boy borders, released only in Japan. Play as Pinocchio (black) or Alice (white), against another person or against four computer opponents: the Cheshire Cat, Humpty Dumpty, a dragon and Tamenori.
 
@@ -24,10 +24,12 @@ No debug menu or sound test was found.
 * Claude did the reverse engineering and all the hacking: the game has no Japanese font, so every Japanese word was a picture. The title tiles were replaced, and a small code hook draws the English names into the space the kana used.
 * A separate, independent Claude reviewer checked the screens against the Japanese; the two name-bar layout faults it found were fixed.
 * On screen: the English and Japanese ROMs were played with the same inputs, covering the menus, every name, player swap, take-back, edit mode, the time limit running out, every result and the replay viewer.
+* The title logo in v1.0.1 was drawn by a second AI (Codex), asked to stay as close to the Japanese logo as possible.
 * The judgement calls (names, the logo and the result messages) were shown with screenshots and decided by hand.
 
 **Changelog**
 
+* **v1.0.1**: new English title logo, closer to the Japanese one. Nothing else changed. Patch your original Japanese ROM again with this file.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -66,13 +68,13 @@ No debug menu or sound test was found.
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "Othello World (Japan)" (CRC32 `64D13A6D`, SHA-1 089013eb2dac79c5525c442bfc9cda74e8660597) with Floating IPS, beat or ROM Patcher JS: `othello-world-en-1.0.bps`; the result should be CRC32 63DBA7C9 (SHA-1 b2f2e1e4b4f8c87d2a3508e7a087c541860bf704).
+Apply the BPS file to the Japanese ROM "Othello World (Japan)" (CRC32 `64D13A6D`, SHA-1 089013eb2dac79c5525c442bfc9cda74e8660597) with Floating IPS, beat or ROM Patcher JS: `othello-world-en-1.0.1.bps`; the result should be CRC32 DA2FCB5D (SHA-1 67378c8e7a8b5ed3b2fe4abe761f20f02806b355).
 
 The ROM keeps its size (64 KB). It's a Game Boy game, so keep the .gb extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `othello-world-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0).
+**Download:** `othello-world-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1).
 
 **Known issues**
 
