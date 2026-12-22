@@ -1,0 +1,61 @@
+# Game Boy Wars Turbo (Game Boy) - AI English translation patch v1.0
+
+**Game Boy Wars Turbo** (ゲームボーイウォーズTURBO) is Hudson's 1997 turn-based war game for the Game Boy, with Super Game Boy support, released only in Japan. The Red Star and White Moon armies build units from their factories and fight over cities, airports and ports, with the computer or another player in charge of either side.
+
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+![Title screen, original and English](images/title.png)
+
+![Title menu and game settings, original and English](images/01-menus.png)
+
+![Map selection and the battle introduction, original and English](images/02-map-select.png)
+
+![Building a unit and checking a factory, original and English](images/03-build.png)
+
+![A battle message and the command menu, original and English](images/04-battle.png)
+
+![The battle report, original and English](images/05-report.png)
+
+![The campaign endings, original and English](images/06-endings.png)
+
+**What's translated**
+
+* A new English title logo, drawn to follow the Japanese one.
+* Menus, game settings, map names, unit and weapon names and terrain.
+* Battle messages, save screens, ranks, the battle report and the story cards after the last map.
+* The artwork with Japanese writing in it, including the two campaign endings.
+
+**How it was made: AI translation, independent checks, human decisions**
+
+* Claude wrote the English from the Japanese in the ROM and drew the new title logo and artwork.
+* The Japanese and English screens were captured side by side, and an independent reviewer checked them. Its fixes were applied.
+* The judgement calls (the logo, names, abbreviations and wording) were put on a decision page with screenshots, and I decided each one.
+
+**How to patch**
+
+1. Get your own copy of the original Japanese ROM: Game Boy Wars Turbo (Japan), CRC32 `94563424`, SHA-1 `27121450bee04790e7a0d8a08086ad42302f17e9`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `98D2F4DA`.
+3. Keep the `.gb` extension. The patched ROM is the same size as the original (512 KB).
+
+**Download:** `game-boy-wars-turbo-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.0).
+
+**Secrets**
+
+* **Erase all save data:** on the title menu, hold A and B and press Left, Right, Start. There is no confirmation, so only do this if you mean it.
+* The ROM holds an earlier title logo that no screen we checked ever shows. It is left in Japanese.
+* The game has "this record will be erased" warnings that normal saving never seems to show. They are translated anyway.
+* No debug menu, sound test or other cheat code turned up.
+
+**Known issues**
+
+* The two campaign endings were checked by starting them directly, not by playing a whole campaign through.
+* Super Game Boy mode was checked in an emulator from the title to a victory, but not on the endings or the battle report.
+* The patch has not been tried on real hardware.
+
+**Changelog**
+
+* **v1.0**: first release.
+
+**Sources consulted**
+
+* Japanese text: the Game Boy ROM itself.
