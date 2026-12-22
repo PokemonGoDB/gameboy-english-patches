@@ -1,4 +1,4 @@
-# Power Pro GB (Game Boy) - AI English translation patch v1.0
+# Power Pro GB (Game Boy) - AI English translation patch v1.1
 
 **Power Pro GB** (パワプロGB, *Pawapuro GB*) is Konami's 1998 Game Boy entry in the Jikkyou Powerful Pro Yakyuu baseball series, released only in Japan. It has the twelve Japanese professional teams with their 1998 rosters, one-player games against the computer, two-player games over the link cable, saved versus records and a colour border on the Super Game Boy.
 
@@ -39,10 +39,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Power Pro GB (Japan) (Rev 1), CRC32 `71BEA855`, SHA-1 `ebca3bce624d19a0fa3a92d30a5c543c12541ea4`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `8FF84A77`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `11BFA8A6`.
 3. Keep the `.gb` extension.
 
-**Download:** `power-pro-gb-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.0).
+**Download:** `power-pro-gb-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1).
 
 **Super Game Boy**
 
@@ -69,6 +69,7 @@ The English border is used when the game runs as a Super Game Boy game.
 
 **Changelog**
 
+* **v1.1**: the pitch names under the mound are no longer cut off (they now read "Fork" and "Palm"), the batter Carreon is spelled correctly, and the name entry heading and the two-player menu entry no longer crowd the edges. Apply it to the original Japanese ROM, not to a ROM already patched with v1.0.
 * **v1.0**: first release.
 
 **Sources consulted**
