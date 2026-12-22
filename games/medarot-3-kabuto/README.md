@@ -1,4 +1,4 @@
-# Medarot 3: Kabuto Version (Game Boy Color) - AI English translation patch v1.0
+# Medarot 3: Kabuto Version (Game Boy Color) - AI English translation patch v1.0.1
 
 **Medarot 3: Kabuto Version** (メダロット3 カブトバージョン) is a 2000 *Medarot* (*Medabots*) RPG for the Game Boy Color, released only in Japan. Ikki (or whatever you name him) sets his sights on being the best Medafighter in the world. With his Medabot he enters the Medalympics, a Robattle tournament whose winners get to travel into space, while the Rubberrobo Gang gets up to its usual schemes. The Kuwagata version is patched separately ([Kuwagata page](../medarot-3-kuwagata/README.md)).
 
@@ -51,10 +51,10 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot 3 - Kabuto Version (Japan), CRC32 `E655632C`, SHA-1 `5478069c840b5b13e2413771f35fdc844d1974f1`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `C14E3066`. The Medarot names edition's has CRC32 `6474C057`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `3A56E4F2`. The Medarot names edition's has CRC32 `C9B49CEF`.
 3. Keep the `.gbc` extension.
 
-**Download:** `medarot-3-kabuto-en-1.0.bps` (Medabots names) or `medarot-3-kabuto-en-medarot-names-1.0.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0).
+**Download:** `medarot-3-kabuto-en-1.0.1.bps` (Medabots names) or `medarot-3-kabuto-en-medarot-names-1.0.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.1).
 
 **Secrets and unused content**
 
@@ -72,6 +72,7 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 
 **Changelog**
 
+* **v1.0.1**: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Saves from v1.0 carry over; apply the new patch to the original ROM.
 * **v1.0**: first release.
 
 **Sources consulted**
