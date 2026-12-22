@@ -1,4 +1,4 @@
-# Game Boy Wars 3 (Game Boy Color) - AI English translation patch v1.0
+# Game Boy Wars 3 (Game Boy Color) - AI English translation patch v1.0.1
 
 **Game Boy Wars 3** (ゲームボーイウォーズ3) is Hudson's 2001 turn-based war strategy game for the Game Boy Color, released only in Japan. You command an army on hex maps: capture cities and factories, build units and take the enemy capital, through beginner lessons, a campaign, dozens of standard maps and a map editor.
 
@@ -37,12 +37,12 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Game Boy Wars 3 (Japan), CRC32 `30C26262`, SHA-1 `61e08f96261b5f85c65c70db5464b4298f9f2cf8`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `360D8186`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `0EA94032`. Apply it to the original Japanese ROM, not to a ROM already patched with v1.0; saves from v1.0 carry over.
 3. Keep the `.gbc` extension. The patched ROM is the same size as the original (1 MB).
 
 Start a new game if you can. A name typed in Japanese in an old save shows as the wrong letters.
 
-**Download:** `game-boy-wars-3-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0).
+**Download:** `game-boy-wars-3-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1).
 
 **Secrets**
 
@@ -65,6 +65,7 @@ Start a new game if you can. A name typed in Japanese in an old save shows as th
 
 **Changelog**
 
+* **v1.0.1**: the unit list's "not placed yet" mark, a small Japanese character in v1.0, is now a U. Two words in the unit sort box were shortened to Unplaced and Unmoved, because the first ran into the frame.
 * **v1.0**: first release.
 
 **Sources consulted**
