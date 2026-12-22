@@ -1,4 +1,4 @@
-# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.1
+# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.2
 
 **Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled "Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This "Sport" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.
 
@@ -8,10 +8,10 @@ Each picture shows the original game on the left and the patched game on the rig
 
 ![Title screen](images/title.png)
 
-![Prologue](images/01-prologue-speaker-label.png) ![Player label](https://github.com/PokemonGoDB/gameboy-english-patches/raw/main/games/tokimeki-sport/images/02-dialogue-player-label.png)
-![Status panel and date bar](images/03-status-date.png) ![Info magazine](https://github.com/PokemonGoDB/gameboy-english-patches/raw/main/games/tokimeki-sport/images/04-info-magazine.png)
-![Stat guide](images/05-stat-guide.png) ![Battle message](https://github.com/PokemonGoDB/gameboy-english-patches/raw/main/games/tokimeki-sport/images/06-battle-line.png)
-![Battle command box](images/07-battle-command-box.png) ![Credits logo](https://github.com/PokemonGoDB/gameboy-english-patches/raw/main/games/tokimeki-sport/images/08-credits-logo.png)
+![Prologue](images/01-prologue-speaker-label.png) ![Player label](images/02-dialogue-player-label.png)
+![Status panel and date bar](images/03-status-date.png) ![Info magazine](images/04-info-magazine.png)
+![Stat guide](images/05-stat-guide.png) ![Battle message](images/06-battle-line.png)
+![Battle command box](images/07-battle-command-box.png) ![Credits logo](images/08-credits-logo.png)
 ![Cast credits](images/09-credits-cast.png)
 
 **What's translated**
@@ -19,7 +19,7 @@ Each picture shows the original game on the left and the patched game on the rig
 * The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name entry, birthday entry, the weekly command menu, System menu, Stat Guide, save and load, phone and gift lists, the calendar, battle messages and the staff and cast credits).
 * Speaker labels: each line shows who is talking ("Shiori: ...") where the original showed a name and a bracket.
 * Name entry takes Latin letters, with room for 6-letter family and given names and an 8-letter nickname. The default names are English too.
-* Graphics: the title logo and title menu, the logo in the ending credits, the command-bar labels, the date bar ("SUN, NOV 2, '97"), the girls' profile labels, the Info magazine (all 143 picture panels and its logo), the battle command box (Attack / Defend / Secret) and, new in v1.1, the lettering in 18 scene pictures: the school gate sign, the art, baseball and swim club recruiting banners, the science club door, Rei's gold name card, the culture and sports festival banners, the science club's laser show and transporter boards, the speech contest and brass band stage signs, the ending newspaper and award pictures, and the skating rink and pool signs.
+* Graphics: the title logo and title menu, the logo in the ending credits, the command-bar labels, the date bar ("SUN, NOV 2, '97"), the girls' profile labels, the Info magazine (all 143 picture panels and its logo), the battle command box (Attack / Defend / Secret), the headings of the seven minigame instruction panels (new in v1.2) and the lettering in 18 scene pictures (since v1.1): the school gate sign, the art, baseball and swim club recruiting banners, the science club door, Rei's gold name card, the culture and sports festival banners, the science club's laser show and transporter boards, the speech contest and brass band stage signs, the ending newspaper and award pictures, and the skating rink and pool signs.
 
 Names follow the Heartthrob Memorial fan translation of the Super Famicom game, with given name first ("Shiori Fujisaki"). Honorifics are dropped. Terms shared with the Culture Chapter patch match it ("Boss" for 番長, the Rising Dragon firework, Koshien). Pat's sudden slips into Kansai dialect are rendered as Brooklyn-style tough talk, and the game's 1999 parody names stay parodies (Philosopher Chef, Kapcon High).
 
@@ -35,15 +35,16 @@ Names follow the Heartthrob Memorial fan translation of the Super Famicom game, 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph (Japan), CRC32 `78E14FA9`, SHA-1 `ce39fcf903bb3b0529205cab4a412bfa0e8a2ebf`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB, with CRC32 `5E4ADBE1` and SHA-1 `b490a4de689b1d114f6231353372305a929f7843`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB, with CRC32 `9C84285C` and SHA-1 `45c1dae92f253589ba4adbb277b6bf8de6a5de8b`.
 3. Keep the `.gbc` extension.
 
-**Download:** `tokimeki-sport-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1). The patch applies to the original Japanese ROM, not to a v1.0-patched one. Saves carry over..
+**Download:** `tokimeki-sport-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.2). The patch applies to the original Japanese ROM, not to a v1.0- or v1.1-patched one. Saves carry over.
 
 **Known issues**
 
 * The endings were checked by jumping to graduation day from a late save, not by playing three full years. Only Shiori's and Saki's confessions and the bad ending were seen on screen; the other confessions use the same display.
-* Only one battle (the Great Deer) was played on screen; the other enemies' name boxes were checked by width.
+* Only one battle was played on screen; the battle messages of the others were checked by drawing them on screen and by width.
+* The seven instruction panels were checked by drawing each in the 100m dash screen.
 * Small details in a few pictures stay as drawn, such as the "NEW DATE SPOT" tag, the file screen and the Koshien place name.
 
 **Technical notes (for the curious)**
@@ -55,6 +56,7 @@ Names follow the Heartthrob Memorial fan translation of the Super Famicom game, 
 
 **Changelog**
 
+* **v1.2**: fixes a freeze in battle when you shield a girl from an attack (present in v1.0 and v1.1), and text cut off at the right edge. Many long lines in v1.1 lost their last letters into an extra text box, and many replies in date choices wrapped onto a second line, which broke the choice menu (no highlight, and the cursor would not move). Dialogue is now re-wrapped with no words changed, and the long choices are reworded to fit on one line with the same meaning. Profile text, battle messages, minigame instructions and the file menu no longer run past their boxes, and the headings of the seven minigame instruction panels, which were still Japanese, are now in English. The same battle message now shows Mira's name in English instead of Japanese. A few choices that had the wrong meaning or tone were corrected.
 * **v1.1**: fixes a stray Japanese speaker name (自分) that could appear instead of "AAAAAA:" at the start of the class-introduction scene, and rarely elsewhere. The cause was a timing fault in the patch's text reader, which is now fixed. Long player names (6-letter family and given names, 8-letter nickname) no longer push the first line of 66 text boxes past the edge. The lettering in 18 scene pictures is now in English, including the school gate, the club recruiting banners and a hand-drawn gold name card for Rei.
 * **v1.0**: first release.
 
