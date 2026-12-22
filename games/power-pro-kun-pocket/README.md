@@ -1,4 +1,4 @@
-# Power Pro Kun Pocket (Game Boy Color) - AI English translation patch v1.0
+# Power Pro Kun Pocket (Game Boy Color) - AI English translation patch v1.1
 
 **Power Pro Kun Pocket** (パワプロクンポケット) is Konami's 1999 handheld entry in the Powerful Pro Yakyuu baseball series, released only in Japan. Its story mode, Success, drops you into Gokuaku High as a transfer student with a baseball club to rebuild. It also has matches against the computer or a friend over the link cable, and a data room that shows your finished players and their passwords. It runs on a Game Boy Color and on the original Game Boy.
 
@@ -43,10 +43,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Power Pro Kun Pocket (Japan) (Rev 1), CRC32 `894D88F2`, SHA-1 `ae145f2de0d53c19b973c71baaf3f2cca2ca395a`. The first release of the cartridge (Rev 0) is not supported.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `C8103EC0`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `E74DCB23`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB, twice the size of the original.
 
-**Download:** `power-pro-kun-pocket-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.0).
+**Download:** `power-pro-kun-pocket-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.1).
 
 **Passwords**
 
@@ -99,6 +99,7 @@ For example, `A5A AAn AK` on screen is `あじあ ああよ あこ` in the origi
 
 **Changelog**
 
+* **v1.1**: the line under THE END ("File erased...") is now in English. The health bar is called HP, so "Stamina" now always means the pitching ability. The Ability Up screen says POW for power, like the other screens. A few lines are reworded. Saves from v1.0 carry over.
 * **v1.0**: first release.
 
 **Sources consulted**
