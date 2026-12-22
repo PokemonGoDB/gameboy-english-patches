@@ -1,4 +1,4 @@
-# Medarot: Parts Collection (Game Boy) - AI English translation patch v1.1
+# Medarot: Parts Collection (Game Boy) - AI English translation patch v1.1.1
 
 **Medarot: Parts Collection** (メダロット パーツコレクション) is a 1998 Game Boy side game to the first *Medarot* (*Medabots*), released only in Japan. The witch Milky carries Yuuki off to a world where only Medabot owners may live, and you go after her: climbing towers, winning Robattles, collecting up to 240 parts and building your own team. It supports the link cable and has a Super Game Boy border.
 
@@ -57,10 +57,10 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot - Parts Collection (Japan), CRC32 `F4CAB596`, SHA-1 `eec1245abb1d97cd2df976fdf179c924a4efa720`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `7B053793`. The Medarot names edition's has CRC32 `85842C8F`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `F2C309EE`. The Medarot names edition's has CRC32 `28E0E75E`.
 3. Keep the `.gb` extension. The patched ROM is 1 MB, twice the size of the original, and uses an MBC5 mapper.
 
-**Download:** `medarot-pc-en-1.1.bps` (Medabots names) or `medarot-pc-en-medarot-names-1.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1).
+**Download:** `medarot-pc-en-1.1.1.bps` (Medabots names) or `medarot-pc-en-medarot-names-1.1.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1).
 
 **Secrets and unused content**
 
@@ -79,6 +79,7 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 
 **Changelog**
 
+* **v1.1.1** (both editions): small icons could be left on top of the medal screen, over the word "Spec" for example. They are now cleared.
 * **v1.1** (both editions):
   * New battle animation skip (hold START, press RIGHT).
   * Leftover letters after a shorter prompt on the team screen are gone.
