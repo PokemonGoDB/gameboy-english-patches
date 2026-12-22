@@ -1,4 +1,4 @@
-# Gaiamaster Duel: Card Attackers (Game Boy Color) - AI English translation patch v1.0.1
+# Gaiamaster Duel: Card Attackers (Game Boy Color) - AI English translation patch v1.1
 
 **Gaiamaster Duel: Card Attackers** (ガイアマスターデュエル カードアタッカーズ) is Capcom's card and board game for the Game Boy Color, released only in Japan. Up to four players roll dice around a board, buy land, build a deck and fight over property with weapon cards. I know of no earlier English patch.
 
@@ -7,8 +7,8 @@
 **What's translated**
 
 * **All dialogue:** story mode, character lines, rules, shop and event messages, endings and staff credits.
-* **All card, skill, character and place names,** the card catalog, deck editor, skill editor, character profiles and options.
-* **Graphics:** menu headings, stage and rule banners, name plates, stat labels and the line under the title logo, drawn in English. The logo itself keeps its Japanese lettering, since it already says GAIAMASTER DUEL in English.
+* **All card, skill, character and place names,** the card catalog, deck editor and its button bar, skill editor, character profiles and options.
+* **Graphics:** menu headings, stage, rule and card pack banners, name plates, stat labels and the line under the title logo, drawn in English. The logo itself keeps its Japanese lettering, since it already says GAIAMASTER DUEL in English.
 * A new **variable-width font**, and a letters-and-numbers keyboard for deck names.
 * **Link play** screens: versus battles and card trading.
 
@@ -31,6 +31,7 @@ There is no earlier English release to follow, so the names are translated fresh
 
 **Changelog**
 
+* **v1.1**: the deck editor's button bar and card pop-up, the page label on the deck view screen and the two card pack banners, which were still in Japanese, are now in English. The turn menu item that opens Save and Retire now says "Save" and no longer breaks out of its window. "Son Goku" in one list is now "Sun Goku", and battle shouts that were left in romanized Japanese are now in English. Existing save data still works.
 * **v1.0.1**: fixes leftover letters from the previous message showing in some text pages (Jiggar’s and Tiara’s story introductions).
 * **v1.0**: first release.
 
@@ -72,13 +73,21 @@ There is no earlier English release to follow, so the names are translated fresh
 
    ![Card trade](images/09-card-trade.png)
 
+10. Deck editor
+
+   ![Deck editor](images/10-deck-editor.png)
+
+11. Card packs
+
+   ![Card packs](images/11-card-packs.png)
+
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Gaiamaster Duel - Card Attackers (Japan), CRC32 `78206460`, SHA-1 `26601cd806c588b232ea1275b2bcb434ccd81e6d`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `41D3EB58` (SHA-1 `2b8a2d1ec89620dc022e7097503bd9a55ae4024e`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `432E1717` (SHA-1 `6a74adc83e88369d75eb6a1f66d44edf888fbec5`).
 3. Keep the `.gbc` extension. The patched ROM is the same size as the original (2 MB).
 
-**Download:** `gaiamaster-duel-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1). Apply it to the original Japanese ROM, not to a ROM already patched with v1.0.
+**Download:** `gaiamaster-duel-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.1). Apply it to the original Japanese ROM, not to a ROM already patched with an earlier version.
 
 **Known issues**
 
