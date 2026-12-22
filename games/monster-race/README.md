@@ -80,5 +80,5 @@ The monsters have no official English names. Most new names are built from the m
 **Known issues**
 
 * It hasn't been played start to finish by a person. Later towns, the cups, shops and most dialogue were shown on screen by forcing them in the emulator.
-* It hasn't been tried on real hardware, and link cable play wasn't tested.
+* Link cable play was tested on two linked emulators: trading, normal and bet races, mixing and the battle record. It hasn't been tried on real hardware.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
