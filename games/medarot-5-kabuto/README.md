@@ -1,10 +1,12 @@
-# Medarot 5: Kabuto Version (Game Boy Color) - AI English translation patch v1.0
+# Medarot 5: Kabuto Version (Game Boy Color) - AI English translation patch v1.1
 
 **Medarot 5: Susutake Mura no Tenkousei** (メダロット5 すすたけ村の転校生, Kabuto version) is a 2001 *Medarot* (*Medabots*) RPG for the Game Boy Color, released only in Japan. You move to Susutake Village, rebuild the school's failing Medabot club, build your own Medabots from Parts and Medals, and Robattle your way through the school tournament while someone in town is stealing Medals. The Kuwagata version is patched separately ([Kuwagata page](../medarot-5-kuwagata/README.md)).
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
 ![Title screen: original, Medabots edition and Medarot names edition](images/title.png)
+
+![Config screen, original and English with the Animations setting](images/10-config.png)
 
 ![Field menu, original and English](images/02-menu.png)
 
@@ -22,6 +24,8 @@
 
 ![Combo Viewer, original and English](images/09-combo.png)
 
+**Battle animations can be turned off** (new in v1.1). On the title screen, open **Config** and set **Animations** to **Off**. The attack animations are skipped; the messages, GUARD and CRITICAL, damage and HP bars still show, and battles run about 20% shorter. It is **On** by default, is kept with your save, and link battles always play in full.
+
 **Two editions**
 
 * **Standard** uses the English *Medabots* names: Medabot, Robattle, Henry and so on. The title logo reads MEDABOTS 5.
@@ -37,6 +41,7 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 * Menus, status screens, shops, battle lettering and other signs drawn as pictures, and the link menus.
 * English name entry, and default nicknames for your Medabots.
 * The hidden test mode and the developer menus left in the ROM.
+* The ending staff credits (names are written in Roman letters).
 * Text uses a new proportional font.
 
 **How it was made: AI translation, independent checks, human decisions**
@@ -48,12 +53,12 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 `A3C1756E`, SHA-1 `7f52ecb2a057d99b0448d82e3b5263eb92c2396c`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `B4DADC12`. The Medarot names edition's has CRC32 `E050C57D`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `4557B18A`. The Medarot names edition's has CRC32 `5B37BBCE`.
 3. Keep the `.gbc` extension. The patched ROM is the same 4 MB size as the original.
 
-**Download:** `medarot-5-kabuto-en-1.0.bps` (Medabots names) or `medarot-5-kabuto-en-medarot-names-1.0.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0).
+**Download:** `medarot-5-kabuto-en-1.1.bps` (Medabots names) or `medarot-5-kabuto-en-medarot-names-1.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.1).
 
-**If your copy has CRC32 `F8A6FEE2`:** some dumps in circulation differ from the ROM above only in the title bytes of the cartridge header. The release page also has `medarot-5-kabuto-en-1.0-for-F8A6FEE2.bps` and `medarot-5-kabuto-en-medarot-names-1.0-for-F8A6FEE2.bps` for that copy. They give the same patched ROMs.
+**If your copy has CRC32 `F8A6FEE2`:** some dumps in circulation differ from the ROM above only in the title bytes of the cartridge header. The release page also has `medarot-5-kabuto-en-1.1-for-F8A6FEE2.bps` and `medarot-5-kabuto-en-medarot-names-1.1-for-F8A6FEE2.bps` for that copy. They give the same patched ROMs.
 
 **Secrets and unused content**
 
@@ -66,11 +71,13 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 
 * The patch has not been tried on a real Game Boy. It was checked in emulators.
 * The story was not played from start to finish. Menus, shops, battles and other screens were checked in the emulator.
-* Start a new game. A save made on the Japanese game stores names in Japanese, and they can show up scrambled in English.
+* Saves made with v1.0 of this patch carry over.
+* Start a new game if you are coming from the Japanese game. A save made on the Japanese game stores names in Japanese, and they can show up scrambled in English.
 * Link play was tested between two emulators, both running the patched game: friendly and serious Robattles, part trades and handing over a Medal.
 
 **Changelog**
 
+* **v1.1**: adds the Animations On/Off setting. The ending staff credits, which showed scrambled letters in v1.0, are now in English. Fixes a few misspelled character names, one honorific, two awkward line breaks, a brief flicker of Japanese on the battle's Combo panel and a "BACK" button that could read as "BUCK".
 * **v1.0**: first release.
 
 **Sources consulted**
