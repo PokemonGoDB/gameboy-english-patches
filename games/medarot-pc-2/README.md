@@ -1,4 +1,4 @@
-# Medarot: Parts Collection 2 (Game Boy) - AI English translation patch v1.0
+# Medarot: Parts Collection 2 (Game Boy) - AI English translation patch v1.0.1
 
 **Medarot: Parts Collection 2** (メダロット パーツコレクション2) is a 1999 Game Boy side game to the first *Medarot* (*Medabots*), released only in Japan. It is the sister game of Parts Collection with the roles swapped: you play Yuuki, a smug rich kid, and go after Paddy, climbing towers, winning Robattles, collecting up to 240 parts and building your own team. It supports the link cable and has a Super Game Boy border.
 
@@ -21,6 +21,8 @@
 ![Options, original and English](images/07-options.png)
 
 ![Super Game Boy border, original and standard edition](images/08-sgb-border.png)
+
+**New in v1.0.1:** fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you already patched with v1.0, patch a fresh copy of the Japanese ROM with v1.0.1; your save carries over.
 
 **Two editions**
 
@@ -52,10 +54,10 @@ In a Robattle, hold START and press RIGHT to turn the skip on or off; a sound co
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot - Parts Collection 2 (Japan) (SGB Enhanced), CRC32 `89F94482`, SHA-1 `edd74afbfca5e3d3366fb231c4bedd80fcf8a81e`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `13680DB5`. The Medarot names edition's has CRC32 `F78FAD70`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `CE6F439A`. The Medarot names edition's has CRC32 `CB919BE3`.
 3. Keep the `.gb` extension. The patched ROM is 1 MB, twice the size of the original, and uses an MBC5 mapper.
 
-**Download:** `medarot-pc-2-en-1.0.bps` (Medabots names) or `medarot-pc-2-en-medarot-names-1.0.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0).
+**Download:** `medarot-pc-2-en-1.0.1.bps` (Medabots names) or `medarot-pc-2-en-medarot-names-1.0.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1).
 
 **Secrets and unused content**
 
