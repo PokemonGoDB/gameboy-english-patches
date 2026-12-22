@@ -1,4 +1,4 @@
-# Robopon: Moon Version (Game Boy Color) - AI English translation patch v1.0
+# Robopon: Moon Version (Game Boy Color) - AI English translation patch v1.0.1
 
 **Robopon: Moon Version** (ロボットポンコッツ ムーンバージョン) is a 1999 robot-collecting RPG by Hudson Soft and Red. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is the third version of the game whose **Sun Version** was released in the US as *Robopon Sun Version*. Moon Version itself stayed in Japan.
 
@@ -39,12 +39,12 @@ The retail game has a button code for the developers' debug menu. On the title s
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Robot Ponkottsu - Moon Version (Japan), CRC32 `87A29030`, SHA-1 `7d6424bfecfeb17aee9f779dcb9bac47114730cd` (1 MB).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `6089E905` and SHA-1 `b28fdb3ca66b190ab4e61a8f4cfc680d9d157265`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `CE27844A` and SHA-1 `386fb9854d8730c68db6e004ab6369901656789b`.
 3. Keep the `.gbc` extension.
 
 The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emulator that supports HuC3, such as mGBA.
 
-**Download:** `robopon-moon-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0).
+**Download:** `robopon-moon-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1).
 
 **Known issues**
 
@@ -59,6 +59,18 @@ The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emula
 
 **Changelog**
 
+* **v1.0.1**: fixes from a second review. If you patched with v1.0, apply v1.0.1 to a fresh copy of the original ROM. In-game saves still work.
+  * The level-up box in battle fits its frame (ATK, DEF and SPD).
+  * The part screen no longer shows a wrong speed number.
+  * The software list shows version numbers correctly (for example "OILv1", not "OILv1 1").
+  * The "more below" arrow in the skills box no longer shows as "Ω".
+  * On the part screen, parts that can't be equipped are marked × again instead of *.
+  * A failed capture now says the Robopon was not caught, not that it got away.
+  * Battle lines read more naturally ("NORI used / ELCMAGNET!", "Defiant now!", "Berserk").
+  * Refusing to swap a Robopon that is fighting no longer breaks the message box.
+  * Star signs on the birthday screen are no longer cut to a few letters (only Sagittarius and Capricorn are still shortened), and "Water" is spelled in full.
+  * The start signal in races now fits its box ("Go!").
+  * A few lines reworded ("Parts Shop", "Locker Room" and some shouts), and a broken word fixed.
 * **v1.0**: first release.
 
 **Sources consulted**
