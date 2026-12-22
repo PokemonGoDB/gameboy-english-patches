@@ -1,4 +1,4 @@
-# Nettou Samurai Spirits: Zankurou Musouken (Game Boy) - AI English translation patch v1.0
+# Nettou Samurai Spirits: Zankurou Musouken (Game Boy) - AI English translation patch v1.1
 
 **Nettou Samurai Spirits: Zankurou Musouken** (熱闘サムライスピリッツ 斬紅郎無双剣) is Takara's 1996 Game Boy version of SNK's **Samurai Shodown III**, released only in Japan. You pick one of ten swordsmen, fight a string of one-on-one duels, and finally face Jubei Yagyu and the demon Zankuro Minazuki. This is the first English patch for it. (The first Nettou Samurai Spirits was released in English as Samurai Shodown, so it needs no patch.)
 
@@ -9,6 +9,7 @@
 * **Story:** all 12 openings, the scenes before Zankuro ("Fools who seek to destroy me!"), the 12 endings including Jubei and Zankuro, the Zankuro scenes, Kuroko's lines, and the CONTINUE / GAME OVER screen.
 * **Secret tricks corner:** the Nakoruru and Rimururu pages with Jubei's and Zankuro's move lists and the three cheat codes.
 * **Graphics:** the intro poem, the character select labels (SLASH / BUST and NOVICE / ADEPT / MASTER), the VS screen with its bout numbers, the READY / FIGHT! banners, the round result banners (IPPON!!, VICTORY!, PERFECT, DRAW, TIME UP), and the HUD readouts (N HIT, DMG).
+* **Brush lettering:** the victory cards shown after you win a fight, Zankuro's brush lines and the big character beside his face, the speech bubble before the mirror match, the end card and its stamp, and the fans' flag in Ukyo's ending.
 * **OPTION menu:** every item and value.
 * Left as it was: the title logo, which stays in Japanese.
 
@@ -34,6 +35,7 @@ Enter these on the TAKARA logo screen. Only one code works per visit to the logo
 
 **Changelog**
 
+* **v1.1**: the 12 victory cards and five other drawn screens that v1.0 left in Japanese are now in English. Start again from the Japanese ROM when patching.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -98,20 +100,56 @@ Enter these on the TAKARA logo screen. Only one code works per visit to the logo
 
     ![Secret tricks corner](images/15-secret-corner.png)
 
+16. Victory card: Haohmaru
+
+    ![Haohmaru's victory card](images/16-card-haohmaru.png)
+
+17. Victory card: Galford
+
+    ![Galford's victory card](images/17-card-galford.png)
+
+18. Victory card: Zankuro
+
+    ![Zankuro's victory card](images/18-card-zankuro.png)
+
+19. Victory card: Shizumaru
+
+    ![Shizumaru's victory card](images/19-card-shizumaru.png)
+
+20. Zankuro's brush lines
+
+    ![Zankuro's brush lines](images/20-zankuro-lines.png)
+
+21. The character beside his face
+
+    ![Slay](images/21-slay.png)
+
+22. The speech bubble before the mirror match
+
+    ![Speech bubble](images/22-speech-bubble.png)
+
+23. The end card
+
+    ![The End](images/23-the-end.png)
+
+24. Ukyo's ending
+
+    ![Ukyo's fans](images/24-ukyo-flag.png)
+
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)" (CRC32 995D0838, SHA-1 0ba93965808f7a96c92a85289678e16b41cb09ec) with Floating IPS, beat or ROM Patcher JS: `nettou-samurai-zankurou-en-1.0.bps`. The result should be CRC32 0CFF5F29 (SHA-1 4eec4fb2cae159c935b8bd21988e631d40443227).
+Apply the BPS file to the Japanese ROM "Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)" (CRC32 995D0838, SHA-1 0ba93965808f7a96c92a85289678e16b41cb09ec) with Floating IPS, beat or ROM Patcher JS: `nettou-samurai-zankurou-en-1.1.bps`. The result should be CRC32 9230D3A3 (SHA-1 c32cbfe1169d948c87ec47186877b2548481ed28).
 
 The ROM grows from 1 MB to 2 MB. It's a Game Boy game (Super Game Boy enhanced), so keep the .gb extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `nettou-samurai-zankurou-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0).
+**Download:** `nettou-samurai-zankurou-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1).
 
 **Known issues**
 
 * It hasn't been played start to finish by a person. The text and graphics were captured in the emulator, and many scenes were reached by swapping scripts in. If you find leftover Japanese or anything broken, please tell me where it happened.
-* The VS link mode and the staff roll weren't checked.
+* The VS link mode wasn't checked.
 * Super Game Boost needs a real Super Game Boy (or an accurate emulator); I couldn't test the speed mode itself.
 * The 3RD and FINAL bout banners, the 3RD to 12TH bout numerals and the VS GAME select labels weren't seen on screen.
 * The unused 修業大会出場武者 graphic was left as it is.
@@ -120,7 +158,7 @@ You must provide your own copy of the original Japanese game to apply it.
 **Technical notes (for the curious)**
 
 * The English font is variable-width, about 28 to 34 characters a line. 3 of the 372 text pages are split into extra boxes to fit.
-* The ROM is expanded to 2 MB (MBC1). The scripts are relocated to banks 42h-43h and the re-stored graphics go in banks 48h-49h.
+* The ROM is expanded to 2 MB (MBC1). The scripts are relocated to banks 42h-43h and the re-stored graphics go in banks 48h-52h.
 * The game's own LZ-style compression was decoded and re-encoded.
 * The title's "- options -" top rows are hidden, so the OPTION page uses a lowercase title.
 * The patched ROM's header and global checksums are updated.
