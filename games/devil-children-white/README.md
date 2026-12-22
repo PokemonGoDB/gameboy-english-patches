@@ -1,4 +1,4 @@
-# Shin Megami Tensei: Devil Children - White Book (Game Boy Color) - AI English translation patch v1.0
+# Shin Megami Tensei: Devil Children - White Book (Game Boy Color) - AI English translation patch v1.1
 
 **Devil Children: White Book** (真・女神転生デビルチルドレン 白の書, *Shin Megami Tensei: Devil Children - Shiro no Sho*) is Atlus's 2000 monster-collecting RPG for the Game Boy Color, released only in Japan. Red Book and White Book tell different sides of the story and have their own patches. The two can link for battles, trades and fusion.
 
@@ -32,16 +32,16 @@ Each picture shows the original game on the left and the patched game on the rig
 
 * **Debug menu.** A full developers' menu is in the ROM. The retail game has no way to open it.
 * **Music player and maps.** Music and map items open a track player and a map viewer.
-* **Hidden demons.** A few demons are tied to hidden spots. The locations come from Japanese fan pages and were not tried.
+* **Hidden demons.** A few demons are tied to hidden spots. The locations come from Japanese fan pages and were not tried. When asked to guess a name, type it as the game shows it (Mame-danuki, Black Baron, Shadow, Shroom Monk); spaces, hyphens and capitals do not matter.
 * **Infrared fusion.** The game explains fusion through the infrared port. It was not tested.
 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Shin Megami Tensei Devil Children - Shiro no Sho (Japan), CRC32 `39A10855`, SHA-1 `0ad803e30cd4653855a0c878e4c7a63f1183e369`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `462371AD` and SHA-1 `96f960634121bff6353bac19a6d210d2564cece7`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `4DE33D5D` and SHA-1 `97c424bf07ca690824d81c9d13f02a10498e44ad`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB.
 
-**Download:** `devil-children-white-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.0).
+**Download:** `devil-children-white-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.1).
 
 **Known issues**
 
@@ -53,7 +53,14 @@ Each picture shows the original game on the left and the patched game on the rig
 
 **Changelog**
 
+* **v1.1**:
+  * The boss Rei is named properly instead of a jumble of letters.
+  * The password screen now accepts Mame-danuki, Black Baron and Shroom Monk, which v1.0 could never match.
+  * The H, M, LV, EXP and money icons line up with the numbers beside them.
+  * Three paralysis messages and the spacing after "…" were tidied.
 * **v1.0**: first release.
+
+Saves from v1.0 carry over.
 
 **Sources consulted**
 

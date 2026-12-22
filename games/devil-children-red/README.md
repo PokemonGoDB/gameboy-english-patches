@@ -1,4 +1,4 @@
-# Shin Megami Tensei: Devil Children - Red Book (Game Boy Color) - AI English translation patch v1.0
+# Shin Megami Tensei: Devil Children - Red Book (Game Boy Color) - AI English translation patch v1.1
 
 **Devil Children: Red Book** (真・女神転生デビルチルドレン 赤の書, *Shin Megami Tensei: Devil Children - Aka no Sho*) is Atlus's 2000 monster-collecting RPG for the Game Boy Color, released only in Japan. Red Book and White Book tell different sides of the story and have their own patches. The two can link for battles, trades and fusion.
 
@@ -32,15 +32,15 @@ Each picture shows the original game on the left and the patched game on the rig
 
 * **Debug menu.** A full developers' menu is in the ROM. The retail game has no way to open it.
 * **Music player and maps.** Music and map items open a track player and a map viewer.
-* **Passwords.** Messages for typed passwords that bring five extra demons are translated. The places to enter them come from Japanese fan pages and were not tried.
+* **Passwords.** Five extra demons join if you type their names at the right places: Behemoth, Leviathan, Horn Dragon, Gabriel and Metatron. Spaces and capitals do not matter. The places come from Japanese fan pages and were not tried.
 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Shin Megami Tensei Devil Children - Aka no Shou (Japan), CRC32 `F90C4977`, SHA-1 `b15cbd01a21048d0fd022f0e023ab5d91faaf442`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `CFFD8847` and SHA-1 `29d3eda494f64506ded51194116e7e2b5ae08ee5`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `7845FCE3` and SHA-1 `b6aa64616b90943fa9ca657d93166db9d17f98cf`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB.
 
-**Download:** `devil-children-red-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.0).
+**Download:** `devil-children-red-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.1).
 
 **Known issues**
 
@@ -52,7 +52,16 @@ Each picture shows the original game on the left and the patched game on the rig
 
 **Changelog**
 
+* **v1.1**:
+  * The first boss is called Souta instead of a jumble of letters, and Dust is fixed the same way.
+  * The password screen now accepts "Holy Children", Leviathan and Horn Dragon, which v1.0 could never match.
+  * The second password is now the whole phrase the game shows, "Savior Descends" (v1.0 took "Savior").
+  * The H, M, LV, EXP and money icons line up with the numbers beside them.
+  * Two paralysis messages and the spacing after "…" were tidied.
+  * The class signs in the school use one style.
 * **v1.0**: first release.
+
+Saves from v1.0 carry over.
 
 **Sources consulted**
 
