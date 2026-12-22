@@ -1,4 +1,4 @@
-# Evangelion: Mahjong Instrumentality Project (Game Boy Color) - AI English translation patch v1.0
+# Evangelion: Mahjong Instrumentality Project (Game Boy Color) - AI English translation patch v1.0.1
 
 **Neon Genesis Evangelion: Mahjong Instrumentality Project** (新世紀エヴァンゲリオン 麻雀補完計画, *Shinseiki Evangelion: Mahjong Hokan Keikaku*) is a Game Boy Color mahjong game released only in Japan. Shinji wants Gendo to come to class observation day, Gendo is too busy playing mahjong, and Asuka drags Shinji off to train and beat him. It has a story mode, free matches, link matches, a 13-Angel Gauntlet and a trading card album. I know of no earlier English patch.
 
@@ -36,6 +36,7 @@ The codes are GameShark codes.
 
 **Changelog**
 
+* **v1.0.1**: the "Chi" call menu was garbled, and the chombo (false win) result was still in Japanese. Both are fixed. Found by testing a link match between two emulated consoles.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -71,14 +72,15 @@ The codes are GameShark codes.
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan), CRC32 `5337FF55`, SHA-1 `f9b048c7c18148197ad82ec9dec65ce124d663e1`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `E5123F61` (SHA-1 `4df9634396f20f87626793b32713e110fce500da`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `17E5DF06` (SHA-1 `52f0bafef3d717a959737ee72d21b32b33e66f82`).
 3. Keep the `.gbc` extension. The patched ROM is 4 MB (the original is 2 MB).
 
-**Download:** `evangelion-mahjong-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0).
+**Download:** `evangelion-mahjong-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1). If you patched with v1.0, patch your original ROM again with this one.
 
 **Known issues**
 
 * It hasn't been played start to finish by a person. Many scenes were reached by forcing them in the emulator.
-* Link matches past the start message and printing on a Pocket Printer weren't tested.
+* Link play was tested between two emulated consoles over several hands, not on real cables. One late hand stopped responding, and the Japanese game did the same at the same point.
+* Printing on a Pocket Printer wasn't tested.
 * It hasn't been tried on real hardware.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
