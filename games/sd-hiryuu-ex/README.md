@@ -1,4 +1,4 @@
-# SD Hiryuu no Ken EX (Game Boy Color) - AI English translation patch v1.0
+# SD Hiryuu no Ken EX (Game Boy Color) - AI English translation patch v1.1
 
 **SD Hiryuu no Ken EX** (SD飛龍の拳EX) is Culture Brain's 1999 Game Boy Color fighting game, released only in Japan. It's a super-deformed entry in the series released in English as Flying Dragon. Nineteen fighters meet in a story circuit, team battles, survival and perfect challenges, and two-player versus over the link cable, with an Attack & Defence mode where the two sides take turns. This is the first English patch for it.
 
@@ -65,13 +65,13 @@ The game's own spellings are kept for the fighters (RYUHI, SUZAKU, RYUMAOU and s
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "SD Hiryuu no Ken EX (Japan)" (CRC32 365BF43F, SHA-1 bed7b913a395ae4b62eac39ff8d6b3093529ed45) with Floating IPS, beat or ROM Patcher JS: `sd-hiryuu-ex-en-1.0.bps`. The result should be CRC32 5ABEB73A (SHA-1 3699857be42b8df6004898f256655ee9a2f30d2f).
+Apply the BPS file to the Japanese ROM "SD Hiryuu no Ken EX (Japan)" (CRC32 365BF43F, SHA-1 bed7b913a395ae4b62eac39ff8d6b3093529ed45) with Floating IPS, beat or ROM Patcher JS: `sd-hiryuu-ex-en-1.1.bps`. The result should be CRC32 E71ADDF1 (SHA-1 90cf773127524e5b59ef12a9795062222f5afd96).
 
 The ROM keeps its size (1 MB). It's a Game Boy Color game that also runs on the original Game Boy and Super Game Boy, so keep the .gbc extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `sd-hiryuu-ex-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.0).
+**Download:** `sd-hiryuu-ex-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.1).
 
 **Known issues**
 
@@ -80,6 +80,7 @@ You must provide your own copy of the original Japanese game to apply it.
 
 **Changelog**
 
+* **v1.1**: Uruka's ending no longer calls Uruka "she".
 * **v1.0**: first release.
 
 **Technical notes (for the curious)**
