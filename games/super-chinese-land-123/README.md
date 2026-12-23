@@ -47,9 +47,13 @@ Jack, Ryu and Chinaland follow the official English releases of the first two ga
 2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `06027EE7` (SHA-1 `0df03ff5bb03cb19a3200065d549ead1fc7d67a9`).
 3. Keep the `.gb` extension. The ROM stays 1 MB.
 
-**Download:** `super-chinese-land-123-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2).
+**Download:** `super-chinese-land-123-en-1.0.2.bps` and `super-chinese-land-123-en-compatibility-edition-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2).
 
-This cartridge holds four programs in one (an "MBC1 multicart"), so your emulator or flash cart has to support that. It was tested in mGBA and SameBoy.
+**Which one?** Use the standard patch first. It was tested in mGBA and SameBoy.
+
+This cartridge holds four programs in one (an "MBC1 multicart"), which many emulators don't support, with the Japanese original too. If picking a game starts the wrong one or sends you back to the title screen (Ares does this), apply the **Compatibility Edition** patch to the original ROM instead. It is the same translation in a 2 MB file that an ordinary MBC1 emulator reads correctly. Its patched ROM's CRC32 is `3169F741`. It was tested in mGBA, SameBoy and PyBoy.
+
+The Compatibility Edition does not help Gambatte. If your desktop Gambatte has a "Multicart compatibility" setting, turn it on and use the standard patch. The RetroArch Gambatte core has no such setting, so use the SameBoy or mGBA core there.
 
 **Secrets**
 
@@ -92,6 +96,7 @@ This cartridge holds four programs in one (an "MBC1 multicart"), so your emulato
 
 **Changelog**
 
+* **v1.0.2, Compatibility Edition added**: a second patch for emulators that can't start the games. The standard patch is unchanged.
 * **v1.0.2**: in game 2, the station sign in the town of Gunmecha read "GJ" and now reads "Stn". One line in game 3' calls the heroes' techniques Ki Arts, as its menu does. Apply it to the original ROM, not to an earlier patched build. Saves and passwords are unaffected.
 * **v1.0.1**: the Culture Brain card before games 2 and 3' showed wrong letters and now reads CULTURE BRAIN. PRESS START! no longer shows wrong letters while the collection menu fades in. Apply it to the original ROM, not to a v1.0 build. Saves and passwords are unaffected.
 * **v1.0**: first release.
