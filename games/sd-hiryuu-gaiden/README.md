@@ -1,4 +1,4 @@
-# SD Hiryuu no Ken Gaiden (Game Boy) - AI English translation patch v1.0
+# SD Hiryuu no Ken Gaiden (Game Boy) - AI English translation patch v1.1
 
 **SD Hiryuu no Ken Gaiden** (SD飛龍の拳外伝) is Culture Brain's 1995 Game Boy fighting game, released only in Japan, with Super Game Boy support. It's a super-deformed entry in the series released in English as Flying Dragon. Fifteen fighters take on a story mode, and two players can fight over the link cable. This is the first English patch for it.
 
@@ -58,13 +58,13 @@ The game's own spellings are kept for the fighters (RYUHI, SUZAKU, URUKA and so 
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "SD Hiryuu no Ken Gaiden (Japan)" (CRC32 C4D09768, SHA-1 e62b70188b146b82196f09720e99c7dd6f03036f) with Floating IPS, beat or ROM Patcher JS: `sd-hiryuu-gaiden-en-1.0.bps`. The result should be CRC32 E506C5D6 (SHA-1 a481db65b95669d414e722cf03eec8e0a68b563d).
+Apply the BPS file to the Japanese ROM "SD Hiryuu no Ken Gaiden (Japan)" (CRC32 C4D09768, SHA-1 e62b70188b146b82196f09720e99c7dd6f03036f) with Floating IPS, beat or ROM Patcher JS: `sd-hiryuu-gaiden-en-1.1.bps`. The result should be CRC32 71BDF6A1 (SHA-1 c06b49dc51ad07524da71b2afab82e42446dd596).
 
 The ROM keeps its size (512 KB). It's an original Game Boy game with Super Game Boy support, so keep the .gb extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `sd-hiryuu-gaiden-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-v1.0).
+**Download:** `sd-hiryuu-gaiden-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-v1.1).
 
 **Known issues**
 
@@ -73,6 +73,7 @@ You must provide your own copy of the original Japanese game to apply it.
 
 **Changelog**
 
+* **v1.1**: Wiler's ending now says "He got away" instead of "It got away", as in the Gaiden 2 patch.
 * **v1.0**: first release.
 
 **Technical notes (for the curious)**
