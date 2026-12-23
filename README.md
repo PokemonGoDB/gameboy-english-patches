@@ -105,6 +105,7 @@ English translation patches for Japanese Game Boy and Game Boy Color games and W
 | [Versus Hero: Kakutou Ou e no Michi](games/versus-hero/README.md) (Banpresto's SD fighter with Gundam, Kamen Rider and Ultraman heroes) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0) | BPS | `449CF2E4` | `A4702690` |
 | [Yakouchuu GB](games/yakouchuu/README.md) (a murder-mystery sound novel aboard a cargo ship, with many endings) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) | BPS | `AA05DAF1` | `DD135CF5` |
 | [Zerd no Densetsu](games/zerd-no-densetsu/README.md) (Vic Tokai's 1991 RPG in which a prince sets out to stop his twin brother, with a Game Boy Color fix) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0) | BPS | `492EDB36` | `4B223555` |
+| [Zerd no Densetsu 2](games/zerd-no-densetsu-2/README.md) (XERD!!, Vic Tokai's follow-up RPG set twenty years after the first game) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0) | BPS | `A197BDB7` | `53F5B682` |
 
 Each game's page lists what's translated, how it was made, known issues and technical notes. The patch files are on
 the [Releases](https://github.com/PokemonGoDB/gameboy-english-patches/releases) page.
