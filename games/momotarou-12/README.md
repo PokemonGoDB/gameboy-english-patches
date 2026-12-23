@@ -1,4 +1,4 @@
-# Momotarou Densetsu 1-2 (Game Boy Color) - AI English translation patch v1.0
+# Momotarou Densetsu 1-2 (Game Boy Color) - AI English translation patch v1.1
 
 **Momotarou Densetsu 1-2** (桃太郎伝説1→2) is Hudson's 2001 cartridge holding its first two Momotarou RPGs, released only in Japan. You play Momotaro, the boy born from a peach, who sets out to beat the oni. Along the way there are villages full of jokers, hermits who teach new arts, and a lot of bad puns. The second game opens after you finish the first.
 
@@ -33,10 +33,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Momotarou Densetsu 1-2 (Japan), CRC32 `DA7FB08F`, SHA-1 `acffa3417c85be574aa28432e29e1d40f28a565b`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `03535710`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `8470CF1A`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB, twice the size of the original.
 
-**Download:** `momotarou-12-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.0).
+**Download:** `momotarou-12-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.1). Apply it to the original Japanese ROM, not to a ROM patched with v1.0.
 
 **Secrets**
 
@@ -57,6 +57,7 @@
 
 **Changelog**
 
+* **v1.1**: smoother wording in battle and system messages. Battle rewards now read "Hearts +N", damage lines read "took N damage!", poison reads "was poisoned!", the Monkey's new skill is worded the same way both times, and the bestiary header reads "Page 1/26".
 * **v1.0**: first release.
 
 **Sources consulted**
