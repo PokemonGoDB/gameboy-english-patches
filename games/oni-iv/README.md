@@ -73,7 +73,7 @@ The hero is **Otogimaru**. The game bends the names of some real places (Eto for
 
 **How to patch**
 
-1. Japanese ROM: Oni IV - Kijin no Ketsuzoku (Japan), CRC32 `BEFF4F57`, SHA-1 `5af71863e48afe1fb5f16aee6fbe7f4e97ef54ce`.
+1. Get your own copy of the original Japanese ROM: Oni IV - Kijin no Ketsuzoku (Japan), CRC32 `BEFF4F57`, SHA-1 `5af71863e48afe1fb5f16aee6fbe7f4e97ef54ce`.
 2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `A56CEA74` (SHA-1 `ef11e413e92d4d2976cb23fe5f19f7922fbb944c`).
 3. The patched ROM is 512 KB (the original is 256 KB).
 
