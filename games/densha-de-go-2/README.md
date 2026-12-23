@@ -1,4 +1,4 @@
-# Densha de Go! 2 (Game Boy Color) - AI English translation patch v1.0
+# Densha de Go! 2 (Game Boy Color) - AI English translation patch v1.1
 
 **Densha de Go! 2** (電車でGO!2, "Go by Train! 2") is the Game Boy Color version of Taito's train driving sequel, released only in Japan. You take one of ten runs on lines across Japan, from the HK100 on the Hokuhoku Line to the Sonic limited express in Kyushu, keep to the timetable, obey signals and speed limits, and stop on the mark. It also has a picture book of 100 trains.
 
@@ -39,10 +39,10 @@ The title logo 電車でGO!2 stays as it is. Station names are written without m
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Densha de Go! 2 (Japan), CRC32 `B72603FC`, SHA-1 `63bcca7177712a9bc6f032c83c2e129d9b9af0fa` (the GoodGBC `[C][!]` dump).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `C8E70385`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `CBD388CA`.
 3. Keep the `.gbc` extension. The game runs on Game Boy Color only.
 
-**Download:** `densha-de-go-2-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.0).
+**Download:** `densha-de-go-2-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.1).
 
 **Secrets**
 
@@ -63,6 +63,7 @@ The title logo 電車でGO!2 stays as it is. Station names are written without m
 
 **Changelog**
 
+* **v1.1**: the labels on the station results screen now line up with their values, and one staff name reading is corrected. Patch your original ROM again; saves carry over.
 * **v1.0**: first release.
 
 **Sources consulted**
