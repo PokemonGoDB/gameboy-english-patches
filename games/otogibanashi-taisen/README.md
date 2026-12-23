@@ -1,4 +1,4 @@
-# Otogibanashi Taisen (Game Boy) - AI English translation patch v1.0
+# Otogibanashi Taisen (Game Boy) - AI English translation patch v1.0.1
 
 **Otogibanashi Taisen** (おとぎ話大戦, "Fairy Tale Wars") is Yojigen's 1995 role-playing game for the Game Boy, with Super Game Boy support, released only in Japan. Ogres are rewriting the old Japanese folk tales so that they win. A bear cub jumps out of your storybook and pulls you inside, where you gather Kintaro, Momotaro, Urashima Taro and Issun-boshi and set the stories right.
 
@@ -38,10 +38,10 @@ No official or fan English name was found for the game, so the title screen read
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Otogibanashi Taisen (Japan), CRC32 `98500521`, SHA-1 `49176ced7152d6d411db1aa77d7a131f46e7a081` (256 KB, Super Game Boy enhanced).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 512 KB, with CRC32 `851CE26E` and SHA-1 `89de35d4d4584c98f1f8db5a98ff4cb0470eada9`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 512 KB, with CRC32 `9EC3B3A6` and SHA-1 `ffad1ead13fa50114c616f1590361a2c4d90dc18`.
 3. Keep the `.gb` extension.
 
-**Download:** `otogibanashi-taisen-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0).
+**Download:** `otogibanashi-taisen-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.1).
 
 **Known issues**
 
@@ -55,6 +55,7 @@ No official or fan English name was found for the game, so the title screen read
 
 **Changelog**
 
+* **v1.0.1**: names no longer touch the party portraits, and closing the field menu with companions no longer blanks part of its frame. Saves from v1.0 carry over.
 * **v1.0**: first release.
 
 **Sources consulted**
