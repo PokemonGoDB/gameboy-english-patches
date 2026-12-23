@@ -1,4 +1,4 @@
-# Ou Dorobou Jing: Devil Version (Game Boy Color) - AI English translation patch v1.0
+# Ou Dorobou Jing: Devil Version (Game Boy Color) - AI English translation patch v1.0.1
 
 **Ou Dorobou Jing: Devil Version** (王ドロボウJING デビルバージョン, "Jing: King of Bandits") is a 1999 monster-battling RPG for the Game Boy Color, released only in Japan by NCS (Masaya) and based on Yuichi Kumakura's manga. Jing, a boy thief, and his talking bird partner Kir come to the sea of Aqua Vitae, where the twin towns of Malt and Grain settle their quarrels with "Monster Bet" fights, each side staking one monster. We found no earlier English translation. The Angel Version is patched separately ([Angel page](../ou-dorobou-jing-angel/README.md)).
 
@@ -73,11 +73,11 @@
 
 Japanese ROM: Ou Dorobou Jing - Devil Version (Japan), CRC32 `2A39A874` (SHA-1 `71797aa125b88614182ce3d0f8252d6ed8cfa08e`), 1048576 bytes.
 
-Apply the BPS file to it with Floating IPS, beat or [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). The result should be CRC32 `5D089AF9` (SHA-1 `810c531aaa5adb9eade97064f59986b0977f51dc`) and 2097152 bytes. Keep the .gbc extension.
+Apply the BPS file to it with Floating IPS, beat or [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). The result should be CRC32 `B7E56EBC` (SHA-1 `4cc46675c0fe1f2566090f8e403bddd9b15952bb`) and 2097152 bytes. Keep the .gbc extension.
 
 You must provide your own copy of the original Japanese game.
 
-**Download:** `ou-dorobou-jing-devil-en-v1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0).
+**Download:** `ou-dorobou-jing-devil-en-v1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.1).
 
 **Known issues**
 
@@ -86,4 +86,5 @@ You must provide your own copy of the original Japanese game.
 
 **Changelog**
 
+* **v1.0.1**: fixes stray characters next to "TTP" on the party select screen, and translates the note pinned to one monster, which was still in Japanese. Patch the original Japanese ROM, not one already patched with v1.0. Your in-game save carries over.
 * **v1.0**: first release.
