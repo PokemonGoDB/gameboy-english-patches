@@ -11,7 +11,7 @@ English translation patches for Japanese Game Boy and Game Boy Color games and W
 
 | Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
 | --- | --- | --- | --- | --- | --- |
-| [3-pun Yosou: Umaban Club](games/3-pun-yosou/README.md) (Hect's 1992 horse-racing tool that works out which quinella bets to make) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.0) | BPS | `CAFE0D2B` | `5DCD5BAA` |
+| [3-pun Yosou: Umaban Club](games/3-pun-yosou/README.md) (Hect's 1992 horse-racing tool that works out which quinella bets to make) | Game Boy | [1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.1) | BPS | `CAFE0D2B` | `5FFB8137` |
 | [Aretha II](games/aretha-2/README.md) (the 1991 sequel to Aretha, a turn-based RPG following Materia) | Game Boy | [1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1) | BPS | `086E4FC5` | `6541728E` |
 | [Aretha III](games/aretha-3/README.md) (the third Game Boy Aretha, a turn-based RPG that sends Materia twenty years into the past) | Game Boy | [1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1) | BPS | `430D3D6B` | `24D360CA` |
 | [Battle Crusher](games/battle-crusher/README.md) (Banpresto's 1995 versus fighter with Kamen Rider, Ultraman and Gundam heroes) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) | BPS | `EA4EB1A1` | `1A3456A0` |

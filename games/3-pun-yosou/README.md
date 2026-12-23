@@ -1,4 +1,4 @@
-# 3-pun Yosou: Umaban Club (Game Boy) - AI English translation patch v1.0
+# 3-pun Yosou: Umaban Club (Game Boy) - AI English translation patch v1.1
 
 **3-pun Yosou: Umaban Club** (3分予想 馬番倶楽部, "three-minute forecast: horse number club") is a 1992 Game Boy horse-racing tool by Hect, released only in Japan. You enter a race's popularity index or win odds, say which horses you want to bet on or leave out, and it lists the quinella combinations to back. It is a betting helper, not a racing game.
 
@@ -37,12 +37,12 @@ Choose **Manage Data**, then **New Entry**, and pick **Popularity** (popularity 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM. Japanese ROM: 3-pun Yosou - Umaban Club (Japan), CRC32 `CAFE0D2B`, SHA-1 `76643f3f3481f7e515a24482779870862dd8b373`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `5DCD5BAA`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `5FFB8137`.
 3. Keep the `.gb` extension. The patched ROM is the same size as the original (64 KB) and uses the same MBC2 mapper with battery save.
 
 The save format is unchanged.
 
-**Download:** `3-pun-yosou-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.0).
+**Download:** `3-pun-yosou-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.1).
 
 **Secrets**
 
@@ -61,6 +61,7 @@ The save format is unchanged.
 
 **Changelog**
 
+* **v1.1**: the title of the popularity entry screen is now "Popularity" (it was "Popularity Index"), so it no longer runs into its frame. Saved data carries over.
 * **v1.0**: first release.
 
 **Sources consulted**
