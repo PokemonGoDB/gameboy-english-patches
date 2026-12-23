@@ -1,4 +1,4 @@
-# Densha de Go! (Game Boy Color) - AI English translation patch v1.1
+# Densha de Go! (Game Boy Color) - AI English translation patch v1.2
 
 **Densha de Go!** (電車でGO!, "Go by Train!") is the Game Boy Color version of Taito's train driving game, released only in Japan. You drive four real lines (San'in, Keihin-Tohoku, Tokaido and Yamanote), keep to the timetable, obey signals and speed limits, stop on the mark at each station, and collect station stamps.
 
@@ -20,6 +20,7 @@
 
 **What's translated**
 
+* The title logo, which now reads DENSHA de GO!, also on the warning a non-Color Game Boy shows.
 * Menus, options, settings, sound test, name entry, passwords and score rankings.
 * Route select, train descriptions, the departure board and the station maps.
 * The driving screen: pop-up warnings, track-side signs, signal captions and the pause menu.
@@ -27,7 +28,7 @@
 * The station stamp rally: all the stamps, the station lists, the stamp pages and the completed book.
 * The endings and the staff roll.
 
-The title logo 電車でGO! stays as it is. Station names are written without macrons, and line names drop "Main" where space is tight.
+Station names are written without macrons, and line names drop "Main" where space is tight.
 
 **How it was made: AI translation, independent checks, human decisions**
 
@@ -35,13 +36,17 @@ The title logo 電車でGO! stays as it is. Station names are written without ma
 * The Japanese and English screens were captured side by side along every route and menu, and an independent reviewer checked them. Its fixes were applied.
 * The judgement calls (grades and name readings) were put on a decision page with screenshots, and I decided each one by hand.
 
+**Title logo**
+
+The English title logo comes from Gio-74's [logo add-on](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI (drawn by Gemini, fitted to the game by Claude). It is redrawn in grey here for the non-Color warning screen. Thank you!
+
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Densha de Go! (Japan), CRC32 `14375072`, SHA-1 `9661a5cfa2dc4fedbca1f15b69cf81a3fc7fc097` (the GoodGBC `[C][!]` dump).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `59F58744`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `5B6F0D60`.
 3. Keep the `.gbc` extension. The game runs on Game Boy Color only.
 
-**Download:** `densha-de-go-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.1).
+**Download:** `densha-de-go-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2).
 
 **Secrets**
 
@@ -61,6 +66,7 @@ The title logo 電車でGO! stays as it is. Station names are written without ma
 
 **Changelog**
 
+* **v1.2**: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. Patch your original Japanese ROM again; you can keep your save.
 * **v1.1**: the Hard difficulty setting was labelled "Easy" and Easy was left in Japanese; both now read correctly. "sec" no longer touches the numbers on the results screen, and one staff name's reading is corrected. Patch your original Japanese ROM again; you can keep your save.
 * **v1.0**: first release.
 
