@@ -1,4 +1,4 @@
-# Jinsei Game Densetsu (Game Boy) - AI English translation patch v1.0
+# Jinsei Game Densetsu (Game Boy) - AI English translation patch v1.0.1
 
 **Jinsei Game Densetsu** (人生ゲーム伝説, "The Game of Life Legend") is Takara's 1991 fantasy take on The Game of Life for the Game Boy, released only in Japan. Up to four players spin their way around a board as adventurers, train for a job, duel monsters, gamble and pick up pupils and debts on the way to the castle. I know of no earlier English patch.
 
@@ -25,6 +25,7 @@
 
 **Changelog**
 
+* **v1.0.1**: on the second name page Down now moves one row at a time and the doubled "-" is gone, the "next page" arrow follows the text instead of sitting alone on the third line, the credits are centred, and a line at the King's gate is no longer cut off by the EVEN / ODD window.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -64,10 +65,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Jinsei Game Densetsu (Japan), CRC32 `590F4AFC`, SHA-1 `106f9671e52d15dd06d614d87b4d690ab95d4131`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `959A07E1` (SHA-1 `793513e48870d3817a836f241010c10011bf3158`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `26FF20BD` (SHA-1 `8e71056bc7f5155050f2c68ca8fcd6b8c1af66a6`).
 3. Keep the `.gb` extension. The patched ROM is 256 KB (the original is 128 KB).
 
-**Download:** `jinsei-game-densetsu-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0).
+**Download:** `jinsei-game-densetsu-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1).
 
 **Known issues**
 
