@@ -1,4 +1,4 @@
-# Space-Net: Cosmo Blue (Game Boy Color) - AI English translation patch v1.0
+# Space-Net: Cosmo Blue (Game Boy Color) - AI English translation patch v1.0.1
 
 **Space-Net: Cosmo Blue** (スペースネット コスモブルー) is Imagineer's 2001 Game Boy Color RPG, released only in Japan. You volunteer as an agent of ISNA and warp to the Rainbow System, seven planets whose stations have been seized by a mysterious army, the Crackers, who are brainwashing the people. You investigate planet by planet, recruit aliens into your party, develop new gear at the lab and trade or battle with a friend over the link cable. Cosmo Blue and Cosmo Red are two versions of the game and share the same script. This page is for **Cosmo Blue**; [Cosmo Red is here](../space-net-cosmo-red/README.md).
 
@@ -42,10 +42,10 @@ A save made on the Japanese game continues in the patched one, and a patched sav
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Space-Net - Cosmo Blue (Japan), CRC32 `F606D369`, SHA-1 `9d662a4b95f8b562406eb89fad8cade1edaca954`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `4EF88E71` and SHA-1 `6e0ea8de016e2417cd545024595b0320b246a027`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `3F8960E5` and SHA-1 `f43948f7ef0347cc883e482731ba322eb7cfd94a`.
 3. Keep the `.gbc` extension. The game needs a Game Boy Color or an emulator set to one.
 
-**Download:** `space-net-cosmo-blue-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0).
+**Download:** `space-net-cosmo-blue-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1).
 
 **Known issues**
 
@@ -55,4 +55,5 @@ A save made on the Japanese game continues in the patched one, and a patched sav
 
 **Changelog**
 
+* **v1.0.1**: the highlighted "Home Page" menu entry lost its last letter; it now reads "Homepage" and fits. The link battle question showed a stray "Rex:" beside the other player's name; it now says "vs.". Saves from v1.0 carry on. Apply the new patch to the original Japanese ROM, not on top of v1.0.
 * **v1.0**: first release.
