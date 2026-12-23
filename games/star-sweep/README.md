@@ -1,4 +1,4 @@
-# Star Sweep (Game Boy) - AI English translation patch v1.1
+# Star Sweep (Game Boy) - AI English translation patch v1.0
 
 **Star Sweep** (スタースイープ) is a 1997 Game Boy falling-block puzzle game by Axela, with a story mode, 96 puzzles and two-player matches. It was released for Game Boy only in Japan. I know of no earlier English patch.
 
@@ -28,7 +28,6 @@ The heroine is **Tia**, as in the North American PlayStation release (*Puzzle St
 
 **Changelog**
 
-* **v1.1**: small polish. On the name entry screen the rank now reads "1." with no stray gap and sits in the middle. Word spacing is evened out in "VERY EASY", "VERY HARD", "WHO WILL IT BE?" and "ERASE WHICH?", and the first puzzle set is now called MAIN, so it is not confused with the NORMAL level.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -60,10 +59,10 @@ The heroine is **Tia**, as in the North American PlayStation release (*Puzzle St
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Star Sweep (Japan), CRC32 `D6FD967C`, SHA-1 `caabaa2e9cbab27859db80ef6b0e90e7b94b3bd0`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `BA2B2CA7` (SHA-1 `befd5942ce56e2bb7841af7215507615f8e3f4ed`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `8603A231` (SHA-1 `669c8d0243dcb5e0af03a6fb0c312e82efd49e89`).
 3. The patched ROM is 512 KB (the original is 256 KB).
 
-**Download:** `star-sweep-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1).
+**Download:** `star-sweep-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.0).
 
 **Known issues**
 
