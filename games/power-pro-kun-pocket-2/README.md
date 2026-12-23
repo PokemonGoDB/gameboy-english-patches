@@ -1,4 +1,4 @@
-# Power Pro Kun Pocket 2 (Game Boy Color) - AI English translation patch v1.0
+# Power Pro Kun Pocket 2 (Game Boy Color) - AI English translation patch v1.1
 
 **Power Pro Kun Pocket 2** (パワプロクンポケット2) is Konami's 2000 handheld entry in the Powerful Pro Yakyuu baseball series, released only in Japan. In its story mode, Success, you are a rookie drafted by the Drill Moles, a pro team that is deep in the red. It also has exhibition matches, and a data room for your finished players, who can be passed to a friend over the link cable. It runs on a Game Boy Color and on the original Game Boy.
 
@@ -29,7 +29,7 @@
 * A new English title logo and story title card, redrawn from the Japanese ones.
 * The Success story: scenes, events, training, ability and status screens, the war chapter and the minigames.
 * Versus mode, team select, the in-match panels, banners and result screens.
-* The data screens, and name entry, which now types in English letters.
+* The data screens, the passwords, which now show in Latin letters, digits and symbols, and name entry, which now types in English letters.
 * Menus, signs and labels drawn as pictures, in color and in black and white.
 * Text uses a new proportional font.
 
@@ -42,10 +42,42 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Power Pro Kun Pocket 2 (Japan), CRC32 `C2A4A3EB`, SHA-1 `5c0ba404cf30296dceeb427a54e3644415c9e8db`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `3E510337`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `071BF0B6`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB, twice the size of the original.
 
-**Download:** `power-pro-kun-pocket-2-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.0).
+**Download:** `power-pro-kun-pocket-2-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.1).
+
+**Passwords**
+
+Data > Password shows the password of a player you have registered, for use in a later Power Pro game. Those games expect Japanese kana, and no screen in this game takes a password. Each character on screen stands for one kana, in the same position, so you can turn it back by hand with this table (the same as in the first game). Capitals are tall and small letters are short. There is no `I`, `O`, `l`, `o`, `0` or `1`.
+
+| Screen | A | B | C | D | E | F | G | H | J | K | L | M |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Kana | あ | い | う | え | お | か | き | く | け | こ | さ | し |
+
+| Screen | N | P | Q | R | S | T | U | V | W | X | Y | Z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Kana | す | そ | た | ち | つ | て | と | な | に | ぬ | ね | の |
+
+| Screen | a | b | c | d | e | f | g | h | i | j | k | m |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Kana | は | ひ | ふ | へ | ほ | ま | み | む | め | も | や | ゆ |
+
+| Screen | n | p | q | r | s | t | u | v | w | x | y | z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Kana | よ | ら | り | る | れ | ろ | わ | を | ん | が | ぎ | ぐ |
+
+| Screen | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|
+| Kana | げ | ご | ざ | じ | ず | ぜ | ぞ | だ |
+
+| Screen | \# | % | & | \+ | \= | ? | @ | \* |
+|---|---|---|---|---|---|---|---|---|
+| Kana | ぢ | づ | で | ど | ば | ぶ | べ | ぼ |
+
+The Japanese screen writes the first of these values as either あ or び, and another as either む or せ, picking at random. The English screen always shows `A` and `h`, which you can type back as あ and む.
+
+![Password screen, original and English](images/10-password.png)
 
 **Link play**
 
@@ -71,6 +103,7 @@ The link cable is used by Data > Rebirth > Give and Receive, which moves a finis
 
 **Changelog**
 
+* **v1.1**: Data > Password now shows in English characters. The health bar is called HP, so "Stamina" now always means the pitching ability. The pitch Shoot and the Running stat each have one name everywhere. Saves from v1.0 carry over.
 * **v1.0**: first release.
 
 **Sources consulted**
