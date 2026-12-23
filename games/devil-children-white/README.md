@@ -1,4 +1,4 @@
-# Shin Megami Tensei: Devil Children - White Book (Game Boy Color) - AI English translation patch v1.1
+# Shin Megami Tensei: Devil Children - White Book (Game Boy Color) - AI English translation patch v1.2
 
 **Devil Children: White Book** (真・女神転生デビルチルドレン 白の書, *Shin Megami Tensei: Devil Children - Shiro no Sho*) is Atlus's 2000 monster-collecting RPG for the Game Boy Color, released only in Japan. Red Book and White Book tell different sides of the story and have their own patches. The two can link for battles, trades and fusion.
 
@@ -38,10 +38,10 @@ Each picture shows the original game on the left and the patched game on the rig
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Shin Megami Tensei Devil Children - Shiro no Sho (Japan), CRC32 `39A10855`, SHA-1 `0ad803e30cd4653855a0c878e4c7a63f1183e369`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `4DE33D5D` and SHA-1 `97c424bf07ca690824d81c9d13f02a10498e44ad`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `5EFA838D` and SHA-1 `c0fcacad5d24d53807b702b2855ad86c32a75397`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB.
 
-**Download:** `devil-children-white-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.1).
+**Download:** `devil-children-white-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2).
 
 **Known issues**
 
@@ -53,6 +53,8 @@ Each picture shows the original game on the left and the patched game on the rig
 
 **Changelog**
 
+* **v1.2**:
+  * Fixed: the heading of some choice boxes ("What will you do?") was too wide and overwrote the digit 0. Menus, prices and the save screen then showed odd marks in its place until the game reloaded its symbols. The heading now reads "What now?".
 * **v1.1**:
   * The boss Rei is named properly instead of a jumble of letters.
   * The password screen now accepts Mame-danuki, Black Baron and Shroom Monk, which v1.0 could never match.
@@ -60,7 +62,7 @@ Each picture shows the original game on the left and the patched game on the rig
   * Three paralysis messages and the spacing after "…" were tidied.
 * **v1.0**: first release.
 
-Saves from v1.0 carry over.
+Saves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).
 
 **Sources consulted**
 
