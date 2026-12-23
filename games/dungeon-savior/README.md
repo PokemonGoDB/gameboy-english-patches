@@ -1,14 +1,23 @@
-# Dungeon Savior (ダンジョンセイバー) — English v1.0
+# Dungeon Savior (ダンジョンセイバー) — English v1.0.1
 
-[Download the BPS patch](https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/dungeon-savior-v1.0/dungeon-savior-en-1.0.bps) · [Release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0)
+[Download the BPS patch](https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/dungeon-savior-v1.0.1/dungeon-savior-en-1.0.1.bps) · [Release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1)
 
 Choose one of 12 Guardians and defend your dungeon in J-Wing’s Game Boy Color strategy RPG. This English patch covers the story, all six paired endings, menus, battle text, graphics, and the Archive. Press **A** to advance through longer Archive entries before the Print prompt.
 
 ### Applying the patch
 
 1. Back up your save and make a copy of your Japanese Dungeon Savior ROM (4 MiB, CRC32 `2BCB5F78`).
-2. Apply `dungeon-savior-en-1.0.bps` to the copy with [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or another BPS patcher.
-3. Check that the English ROM has CRC32 `335DE81D`. Only the patch is included.
+2. Apply `dungeon-savior-en-1.0.1.bps` to the copy with [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or another BPS patcher.
+3. Check that the English ROM has CRC32 `183AEDA2`. Only the patch is included.
+
+### Changes in 1.0.1
+
+- The Guardian’s line after you name a unit no longer writes over the letter grid, and the name no longer shows under it.
+- Part descriptions in the dungeon editor now fit their one-line box.
+- The missing top-left corner of the blue text box is back.
+- Long win and loss lines after battles now show in full instead of being cut off.
+
+Apply 1.0.1 to a clean Japanese ROM, not to a ROM already patched with 1.0. Keep your save file.
 
 ### Hidden opening
 
