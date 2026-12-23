@@ -1,4 +1,4 @@
-# Power Pro Kun Pocket 2 (Game Boy Color) - AI English translation patch v1.1
+# Power Pro Kun Pocket 2 (Game Boy Color) - AI English translation patch v1.2
 
 **Power Pro Kun Pocket 2** (パワプロクンポケット2) is Konami's 2000 handheld entry in the Powerful Pro Yakyuu baseball series, released only in Japan. In its story mode, Success, you are a rookie drafted by the Drill Moles, a pro team that is deep in the red. It also has exhibition matches, and a data room for your finished players, who can be passed to a friend over the link cable. It runs on a Game Boy Color and on the original Game Boy.
 
@@ -42,10 +42,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Power Pro Kun Pocket 2 (Japan), CRC32 `C2A4A3EB`, SHA-1 `5c0ba404cf30296dceeb427a54e3644415c9e8db`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `071BF0B6`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `821DA010`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB, twice the size of the original.
 
-**Download:** `power-pro-kun-pocket-2-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.1).
+**Download:** `power-pro-kun-pocket-2-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.2).
 
 **Passwords**
 
@@ -103,6 +103,7 @@ The link cable is used by Data > Rebirth > Give and Receive, which moves a finis
 
 **Changelog**
 
+* **v1.2**: Name entry: `g`, `i`, `8` and `9` can now be chosen (the cursor skipped them), and the "abc" key no longer cuts off half of the characters. Names with `.`, `-`, `'` or `&` no longer show Japanese characters. Saves from v1.0 and v1.1 carry over.
 * **v1.1**: Data > Password now shows in English characters. The health bar is called HP, so "Stamina" now always means the pitching ability. The pitch Shoot and the Running stat each have one name everywhere. Saves from v1.0 carry over.
 * **v1.0**: first release.
 
