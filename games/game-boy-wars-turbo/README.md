@@ -1,4 +1,4 @@
-# Game Boy Wars Turbo (Game Boy) - AI English translation patch v1.0
+# Game Boy Wars Turbo (Game Boy) - AI English translation patch v1.1
 
 **Game Boy Wars Turbo** (ゲームボーイウォーズTURBO) is Hudson's 1997 turn-based war game for the Game Boy, with Super Game Boy support, released only in Japan. The Red Star and White Moon armies build units from their factories and fight over cities, airports and ports, with the computer or another player in charge of either side.
 
@@ -18,6 +18,8 @@
 
 ![The campaign endings, original and English](images/06-endings.png)
 
+![The rock hitting the helicopter in the Red Star ending, original and English](images/07-helicopter.png)
+
 **What's translated**
 
 * A new English title logo, drawn to follow the Japanese one.
@@ -34,10 +36,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Game Boy Wars Turbo (Japan), CRC32 `94563424`, SHA-1 `27121450bee04790e7a0d8a08086ad42302f17e9`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `98D2F4DA`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `23C885BF`.
 3. Keep the `.gb` extension. The patched ROM is the same size as the original (512 KB).
 
-**Download:** `game-boy-wars-turbo-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.0).
+**Download:** `game-boy-wars-turbo-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.1).
 
 **Secrets**
 
@@ -49,11 +51,12 @@
 **Known issues**
 
 * The two campaign endings were checked by starting them directly, not by playing a whole campaign through.
-* Super Game Boy mode was checked in an emulator from the title to a victory, but not on the endings or the battle report.
+* Super Game Boy mode was checked in an emulator from the title to a victory and through both endings, but not on the battle report.
 * The patch has not been tried on real hardware.
 
 **Changelog**
 
+* **v1.1**: the sound effect in the Red Star campaign ending, which v1.0 left in Japanese, now reads CLANG!
 * **v1.0**: first release.
 
 **Sources consulted**
