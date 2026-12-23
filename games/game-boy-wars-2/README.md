@@ -1,4 +1,4 @@
-# Game Boy Wars 2 (Game Boy Color) - AI English translation patch v1.1
+# Game Boy Wars 2 (Game Boy Color) - AI English translation patch v1.2
 
 **Game Boy Wars 2** (ゲームボーイウォーズ2) is Hudson's 1998 turn-based strategy game, the sequel to Game Boy Wars and a relative of Nintendo's Famicom Wars and Advance Wars. It was released only in Japan. Red Star and White Moon fight for each other's capital across 52 maps, against the computer or a friend, with a map editor for your own battlefields.
 
@@ -42,10 +42,10 @@ Where a unit matches one in Advance Wars it uses that name. Some map names are s
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Game Boy Wars 2 (Japan), CRC32 `E3B0319E`, SHA-1 `5da1bf00291dee9b478b739b73855bf4b49d63c7` (the GoodGBC `[C][!]` dump).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `68848B49`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `08119227`.
 3. Keep the `.gbc` extension. The game also runs on the original Game Boy.
 
-**Download:** `game-boy-wars-2-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.1).
+**Download:** `game-boy-wars-2-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.2).
 
 **Secrets**
 
@@ -61,6 +61,7 @@ Where a unit matches one in Advance Wars it uses that name. Some map names are s
 
 **Changelog**
 
+* **v1.2**: small tidying. The yellow brackets now sit against the save prompts, "Deploy", "Supply", "Attack" and "Unload" no longer touch their command boxes, "2nd Lieutenant" no longer touches the picture frame, the message after a full resupply reads "All Refilled" like its command, and the special map message ends with a period.
 * **v1.1**: the label under the picture shown when a building is attacked, or when a side surrenders, was still in Japanese. It now reads Capital HP, Factory HP, Airport HP, Port HP or City HP.
 * **v1.0**: first release.
 
