@@ -1,4 +1,4 @@
-# Super Chinese Land 1-2-3' (Game Boy) - AI English translation patch v1.0.1
+# Super Chinese Land 1-2-3' (Game Boy) - AI English translation patch v1.0.2
 
 **Super Chinese Land 1-2-3'** (スーパーチャイニーズランド1・2・3') is Culture Brain's 1996 cartridge of three Super Chinese games, released only in Japan. The first game is an action game that came out in English as *Ninja Boy*. Games 2 and 3' are action RPGs, where Jack and Ryu walk a world map and fight in real time, alone or with a second player over a link cable.
 
@@ -44,10 +44,10 @@ Jack, Ryu and Chinaland follow the official English releases of the first two ga
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Super Chinese Land 1-2-3' (Japan), CRC32 `7D1D8FDC`, SHA-1 `2c2a1c2de0c2a88bc0a73b44f04f2ca434573d68`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `E3A5DDB8` (SHA-1 `e40324dfd37aef3837e522cdd5fdea59594cdcaa`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `06027EE7` (SHA-1 `0df03ff5bb03cb19a3200065d549ead1fc7d67a9`).
 3. Keep the `.gb` extension. The ROM stays 1 MB.
 
-**Download:** `super-chinese-land-123-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.1).
+**Download:** `super-chinese-land-123-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2).
 
 This cartridge holds four programs in one (an "MBC1 multicart"), so your emulator or flash cart has to support that. It was tested in mGBA and SameBoy.
 
@@ -92,5 +92,6 @@ This cartridge holds four programs in one (an "MBC1 multicart"), so your emulato
 
 **Changelog**
 
+* **v1.0.2**: in game 2, the station sign in the town of Gunmecha read "GJ" and now reads "Stn". One line in game 3' calls the heroes' techniques Ki Arts, as its menu does. Apply it to the original ROM, not to an earlier patched build. Saves and passwords are unaffected.
 * **v1.0.1**: the Culture Brain card before games 2 and 3' showed wrong letters and now reads CULTURE BRAIN. PRESS START! no longer shows wrong letters while the collection menu fades in. Apply it to the original ROM, not to a v1.0 build. Saves and passwords are unaffected.
 * **v1.0**: first release.
