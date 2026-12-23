@@ -111,6 +111,7 @@ English translation patches for Japanese Game Boy and Game Boy Color games and W
 | [Yakouchuu GB](games/yakouchuu/README.md) (a murder-mystery sound novel aboard a cargo ship, with many endings) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) | BPS | `AA05DAF1` | `DD135CF5` |
 | [Zerd no Densetsu](games/zerd-no-densetsu/README.md) (Vic Tokai's 1991 RPG in which a prince sets out to stop his twin brother, with a Game Boy Color fix) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0) | BPS | `492EDB36` | `4B223555` |
 | [Zerd no Densetsu 2](games/zerd-no-densetsu-2/README.md) (XERD!!, Vic Tokai's follow-up RPG set twenty years after the first game) | Game Boy | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0) | BPS | `A197BDB7` | `53F5B682` |
+| [Zok Zok Heroes](games/zok-zok-heroes/README.md) (Media Factory's 2000 RPG where you change into 70 heroes with the Full Changer infrared toy) | Game Boy Color | [1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0) | BPS | `C09F9E1B` | `3D6A6E6D` / `892797EA` (No Toy) |
 
 Each game's page lists what's translated, how it was made, known issues and technical notes. The patch files are on
 the [Releases](https://github.com/PokemonGoDB/gameboy-english-patches/releases) page.
