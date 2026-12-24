@@ -7,6 +7,10 @@ English translation patches for Japanese Game Boy and Game Boy Color games and W
 > Nobody on the project is a professional translator. Please **don't upload these patches to romhacking sites**
 > (romhacking.net and the like).
 
+[Browse the full catalog on Retro Retold](https://retroretold.com/gameboy/) to check compatible versions and apply patches in your browser.
+
+Featured game guides · [ONI IV](https://retroretold.com/gameboy/oni-iv-kijin-no-ketsuzoku/)
+
 ## Patches
 
 | Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
@@ -167,4 +171,4 @@ happened. A save state or screenshot helps.
 ## See also
 
 The [WonderSwan English patches](https://github.com/PokemonGoDB/wonderswan-english-patches) made the same way, and
-[swanrevival.com/gameboy](https://swanrevival.com/gameboy), which lists who is translating which Game Boy game.
+[retroretold.com/gameboy](https://retroretold.com/gameboy/), which lists who is translating which Game Boy game.
