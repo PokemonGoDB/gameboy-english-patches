@@ -1,6 +1,6 @@
 # Super Mashin Hero Wataru: Mix-Up Monsters 2 (Game Boy) - AI English translation patch v1.0
 
-**Mix-Up Monsters 2** (超魔神英雄伝ワタル まぜっこモンスター2, Chou Mashin Eiyuu Den Wataru: Mazekko Monster 2) is a Game Boy monster-raising game by Banpresto, the sequel to [Mix-Up Monsters](../wataru-mazekko/README.md), based on the Mashin Hero Wataru anime and released only in Japan. You keep MonPets in Pet Bottles, gather food across the land, feed them, fuse them into new kinds, fill three Dexes and trade with a friend.
+**Mix-Up Monsters 2** (超魔神英雄伝ワタル まぜっこモンスター2, Chou Mashin Eiyuu Den Wataru: Mazekko Monster 2) is a Game Boy monster-raising game by Banpresto, the sequel to [Mix-Up Monsters](https://swanrevival.com/gameboy/chou-mashin-eiyuu-den-wataru-mazekko-monster/), based on the Mashin Hero Wataru anime and released only in Japan. You keep MonPets in Pet Bottles, gather food across the land, feed them, fuse them into new kinds, fill three Dexes and trade with a friend.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
