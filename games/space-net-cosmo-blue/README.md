@@ -1,4 +1,4 @@
-# Space-Net: Cosmo Blue (Game Boy Color) - AI English translation patch v1.0.2
+# Space-Net: Cosmo Blue (Game Boy Color) - AI English translation patch v1.0.3
 
 **Space-Net: Cosmo Blue** (スペースネット コスモブルー) is Imagineer's 2001 Game Boy Color RPG, released only in Japan. You volunteer as an agent of ISNA and warp to the Rainbow System, seven planets whose stations have been seized by a mysterious army, the Crackers, who are brainwashing the people. You investigate planet by planet, recruit aliens into your party, develop new gear at the lab and trade or battle with a friend over the link cable. Cosmo Blue and Cosmo Red are two versions of the game and share the same script. This page is for **Cosmo Blue**; [Cosmo Red is here](../space-net-cosmo-red/README.md).
 
@@ -27,7 +27,7 @@ A save made on the Japanese game continues in the patched one, and a patched sav
 **How it was made: AI translation, independent checks, human decisions**
 
 * Claude translated the script from the Japanese in the ROM and did the hacking: a variable-width English font, automatic line wrapping, room for the longer English text and the redrawn graphics.
-* An independent Claude reviewer read the translation against the Japanese and its findings were applied. A final review checked the finished patch in emulators, including save round trips and two-console link play.
+* An independent Claude reviewer read the translation against the Japanese and its findings were applied. A final review checked the finished patch in an emulator, including saves, and link play was run between two emulated consoles.
 * Automatic checks: every line's width in pixels, comparisons of English and Japanese screens, and random-input runs looking for freezes.
 * The judgement calls were put on a decision page with screenshots and options, and I decided each one.
 
@@ -35,6 +35,7 @@ A save made on the Japanese game continues in the patched one, and a patched sav
 
 * **Erase the save data (button code).** From power-on, before pressing anything else, tap: A+Select, B+Select, A+B, Up, Down, Right, Left, Select. Then press Start at the title. A frog asks whether to erase the save.
 * **Soft reset.** Hold A+B+Start+Select.
+* **Lab codes.** In the cockpit's Lab (opens at Rookie Class), choose Dev., press Start, set a four-digit number and press A to develop a secret item. Cosmo Blue takes: 0096 Force Sapphire, 1354 Magic Pearl, 3920 Rainbow Gem, 4153 Rocket Yo-Yo, 5090 Escaper, 6651 Speed Ruby, 8847 Boot Key, 0721 Camouflage, 2525 Power Glove, 3180 Power Arm.
 * **Two minigames (unused).** A shooting gallery and a bomb-catching game are still in the ROM, but nothing in Blue or Red leads to them.
 * **Link Dungeon (unused).** A dungeon for two linked players, with two start points, buttons, doors and a coded letter. No warp leads to it and its map appears to be empty.
 * **Debug menu (unused).** The text of a debug menu (change position, money, items, aliens and level, sound test and more) is still in the ROM, but the code behind it appears to have been removed. The text is translated.
@@ -43,19 +44,25 @@ A save made on the Japanese game continues in the patched one, and a patched sav
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Space-Net - Cosmo Blue (Japan), CRC32 `F606D369`, SHA-1 `9d662a4b95f8b562406eb89fad8cade1edaca954`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `2B044490` and SHA-1 `c8aa9d183fe96eb637b4c52f47e41de598320263`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `87B88922` and SHA-1 `425b76d9c5b42219afb59e1e8681c0724a9b5b0d`.
 3. Keep the `.gbc` extension. The game needs a Game Boy Color or an emulator set to one.
 
-**Download:** `space-net-cosmo-blue-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2).
+**Download:** `space-net-cosmo-blue-en-1.0.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.3).
 
 **Known issues**
 
 * The game was not played to the end. Late-game scenes were checked through the text tools, not on screen in play.
 * Some screens were not seen in play, among them level-up, the points exchange, partner and profile screens and the nickname keyboards.
-* Link play was tested between two emulated consoles (both versions together and each with itself), not on real hardware.
+* While a list redraws, the lines that change can be blank or partly drawn for a moment before the new text appears, and now and then a single frame shows a few letters of the old text.
+* In a save begun on the Japanese game, names you typed yourself are not translated, and some katakana in them show as Latin letters.
+* On the longest dialogue lines the small ▼ sits right against the last letter.
+* Not tested on real hardware.
+* Link play was run between two emulated consoles; for v1.0.3 an item trade and the first turns of a battle were run again.
+* Not played through by hand.
 
 **Changelog**
 
-* **v1.0.2**: 13 messages that printed on top of or ran into the message before them now start on a new page. The "No" of the Yes/No box is readable. Japanese that was left in the two unused minigames (score and time labels), on an unused sample page and on a dimmed search button is now English. Saves carry on. Apply the new patch to the original Japanese ROM, not on top of an earlier version.
+* **v1.0.3**: Some alien description pages came out garbled after scrolling the list; fixed, as is a rare one-pixel slip in a letter. "Orange Planet" and "Yellow Planet" no longer lose their last letter. News headlines that were cut off in the news list are shorter and now fit. The pictured Lab menu on the About-Lab page shows the same words as the real menu, and one sentence there reads better. When a list or status page redraws, the old lines no longer flash wrong letters; they go blank for a moment instead. Long story names are no longer cut off on the Team > Skills page, where the short form is shown. In saves begun on the Japanese game, story characters' names now show in English. An opponent can no longer be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply the new patch to the original Japanese ROM, not on top of an earlier version.
+* **v1.0.2**: At 13 places a message printed on top of or ran into the one before it, or vanished before it could be read; each now waits and starts on a new page. The "No" of the Yes/No box is readable. Japanese that was left in the two unused minigames (score and time labels), on an unused sample page and on a dimmed search button is now English. Saves carry on. Apply the new patch to the original Japanese ROM, not on top of an earlier version.
 * **v1.0.1**: the highlighted "Home Page" menu entry lost its last letter; it now reads "Homepage" and fits. The link battle question showed a stray "Rex:" beside the other player's name; it now says "vs.". Saves from v1.0 carry on. Apply the new patch to the original Japanese ROM, not on top of v1.0.
 * **v1.0**: first release.
