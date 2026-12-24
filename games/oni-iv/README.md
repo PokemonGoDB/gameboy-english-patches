@@ -1,4 +1,4 @@
-# ONI IV: Bloodline of the Demon God (Game Boy) - AI English translation patch v1.0
+# ONI IV: Bloodline of the Demon God (Game Boy) - AI English translation patch v1.0.1
 
 **ONI IV: Kijin no Ketsuzoku** (ＯＮＩⅣ 鬼神の血族) is a 1994 role-playing game from Pandora Box and Banpresto for the Game Boy, set in a Japan of folklore, oni and yokai. Otogimaru, the fifteen-year-old son of a human mother and an oni father, keeps hearing someone calling him, and sets out to find the twin sister who vanished on a stormy night when they were babies. It was released only in Japan. The only earlier English patch I know of is an unfinished one by Akujin from 2000; this is a new translation made from the Japanese.
 
@@ -31,6 +31,7 @@ The hero is **Otogimaru**. The game bends the names of some real places (Eto for
 
 **Changelog**
 
+* **v1.0.1**: in the armory, fixes a stray mark after "Speed" and extra dots after selling the last item of a list; long names and "Sword arts" now stay inside their boxes; the party list keeps names clear of the HP numbers; a few small wording fixes.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -74,15 +75,14 @@ The hero is **Otogimaru**. The game bends the names of some real places (Eto for
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Oni IV - Kijin no Ketsuzoku (Japan), CRC32 `BEFF4F57`, SHA-1 `5af71863e48afe1fb5f16aee6fbe7f4e97ef54ce`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `A56CEA74` (SHA-1 `ef11e413e92d4d2976cb23fe5f19f7922fbb944c`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `2B501B01` (SHA-1 `8b2ec4469c2aa8dbbd7256bf074b938195d1e2ab`).
 3. The patched ROM is 512 KB (the original is 256 KB).
 
-**Download:** `oni-iv-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0).
+**Download:** `oni-iv-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. Late-game screens were checked by forcing them in an emulator.
-* It hasn't been tried on real hardware.
+* Not played through by hand. Late-game screens were checked by forcing them in an emulator.
+* Not tested on real hardware.
 * Full item and equipment lists respond a little more slowly than in the original.
-* On the Arts screen the longest names, such as Tenchimaru, run slightly into the edge of their box.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
