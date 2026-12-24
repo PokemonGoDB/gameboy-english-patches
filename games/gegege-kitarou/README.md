@@ -1,4 +1,4 @@
-# GeGeGe no Kitaro: The Yokai Creator Appears! (Game Boy) - AI English translation patch v1.0
+# GeGeGe no Kitaro: The Yokai Creator Appears! (Game Boy) - AI English translation patch v1.0.1
 
 **GeGeGe no Kitaro: The Yokai Creator Appears!** (ゲゲゲの鬼太郎 妖怪創造主現る!) is a 1996 Game Boy role-playing game by Bandai, based on Shigeru Mizuki's manga and Toei's anime. Kitaro battles other yokai and recruits them to fight beside him. It was released only in Japan. I know of no earlier English patch.
 
@@ -8,7 +8,7 @@
 
 * **The story**, all four chapters and the ending.
 * **Battles:** commands, attack names, messages and the status marks beside a name.
-* **Menus:** title menu, settings, yokai, items, the yokai picture book and saving.
+* **Menus:** title menu, travel destinations, settings, yokai, items, the yokai picture book and saving.
 * **Names:** 171 yokai, attacks and items.
 * **Title screen:** redrawn in English, on the Game Boy and the Super Game Boy.
 
@@ -34,6 +34,7 @@
 
 **Changelog**
 
+* **v1.0.1**: the travel destination box at map exits and the Yes/No box for the roof stairs showed garbled characters in v1.0. Both are now in English. v1.0 saves carry over.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -58,13 +59,17 @@
 
    ![Picture book](images/05-book.png)
 
+6. Travel destinations
+
+   ![Destinations](images/06-destinations.png)
+
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM. Japanese ROM: Gegege no Kitarou - Youkai Souzoushu Arawaru! (Japan) (SGB Enhanced), CRC32 `28E507B0`, SHA-1 `fa52c8f0bb31e25be829c7d4f52a7f4db1d5ef5b`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `79BDE189` (SHA-1 `703eeff716dc5b40612dffcbe67c1bc84f4f7c73`).
+2. Apply the patch (to the original ROM, not to a v1.0 one) with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `58617BBB` (SHA-1 `51a40ca87ffc05b604c2aa04129d8babc6f5c302`).
 3. The patched ROM is 512 KB (the original is 256 KB) and uses a different cartridge type (MBC5 with battery save).
 
-**Download:** `gegege-kitarou-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0).
+**Download:** `gegege-kitarou-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.1).
 
 **Known issues**
 
