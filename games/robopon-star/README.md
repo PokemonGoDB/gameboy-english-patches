@@ -1,4 +1,4 @@
-# Robopon: Star Version (Game Boy Color) - AI English translation patch v1.0.3
+# Robopon: Star Version (Game Boy Color) - AI English translation patch v1.0.4
 
 **Robopon: Star Version** (ロボットポンコッツ スターバージョン) is a 1998 robot-collecting RPG by Red and Hudson Soft. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is the sister game of **Sun Version**, which was released in the US as *Robopon Sun Version*. Star Version itself stayed in Japan.
 
@@ -39,12 +39,12 @@ The retail game has a button code for the developers' debug menu. On the title s
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Robot Ponkottsu - Star Version (Japan), CRC32 `B28F32AC`, SHA-1 `27a96410b38e695d9b80ae861af3b472f0e84c60` (1 MB).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `3AF21C9F` and SHA-1 `c4ec493a9a113a5779dbbbec01f89ec904a7296a`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `2A30D50B` and SHA-1 `1d2b8e68359234608a3beac633a9ff3c8cd643ed`.
 3. Keep the `.gbc` extension.
 
 The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emulator that supports HuC3, such as mGBA.
 
-**Download:** `robopon-star-en-1.0.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.3).
+**Download:** `robopon-star-en-1.0.4.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.4).
 
 **Known issues**
 
@@ -61,10 +61,14 @@ The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emula
 
 **Changelog**
 
+* **v1.0.4**: if you patched with an earlier version, apply v1.0.4 to a fresh copy of the original ROM. In-game saves still work.
+  * Fixed a hidden fault from v1.0.3: the lab's upgrade message was read from the wrong place. It looked right in testing, but it could have shown stray characters.
+
 * **v1.0.3**: if you patched with an earlier version, apply v1.0.3 to a fresh copy of the original ROM. In-game saves still work.
-  * In battle, the "Which Robopon?" question no longer covers the Trade and Status choices.
+  * In battle, the "Which Robopon?" question is now split over two rows so it fits its box.
   * Five-letter software names keep the "v" before the version number (for example "VACUMv1", not "VACUM1").
-  * On the robot status page, the Move list no longer leaves old letters behind when it scrolls, the ATK, DEF and SPD numbers line up with the original, and the "Lv" mark reads more clearly.
+  * On the robot status page, the Move list no longer leaves old letters behind when it scrolls, and the ATK, DEF and SPD numbers line up with the original.
+  * The "Lv" mark on the Robopon list and in battle reads more clearly.
   * The return time on the job screen no longer ends with a stray period.
   * At the lab, the upgrade question is no longer hidden behind Yes and No, and the upgrade message no longer runs past its box.
   * The lab's upgrade panel shows ":" after the robot name instead of stray letters, and says "Low Energy" (it said "Low EP").
