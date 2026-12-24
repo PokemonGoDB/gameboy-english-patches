@@ -52,7 +52,7 @@ A save made on the Japanese game continues in the patched one, and a patched sav
 **Known issues**
 
 * The game was not played to the end. Late-game scenes were checked through the text tools, not on screen in play.
-* Some screens were not seen in play, among them level-up, the points exchange, partner and profile screens and the nickname keyboards.
+* Not fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options.
 * While a list redraws, the lines that change can be blank or partly drawn for a moment before the new text appears, and now and then a single frame shows a few letters of the old text.
 * In a save begun on the Japanese game, names you typed yourself are not translated, and some katakana in them show as Latin letters.
 * On the longest dialogue lines the small ▼ sits right against the last letter.
