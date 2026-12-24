@@ -1,4 +1,4 @@
-# Dragon Slayer Gaiden: Crown of Sleep (Game Boy) - AI English translation patch v1.1
+# Dragon Slayer Gaiden: Crown of Sleep (Game Boy) - AI English translation patch v1.2
 
 **Dragon Slayer Gaiden: Nemuri no Oukan** (ドラゴンスレイヤー外伝 眠りの王冠) is a 1992 Game Boy action RPG spin-off of Nihon Falcom's Dragon Slayer series, developed by Agenda and published by Epoch only in Japan. You pick one of four classes, explore towns and dungeons, and find out what the Sleep Crown is really for. I know of no earlier English patch.
 
@@ -37,6 +37,7 @@ The game has no earlier English naming that I could find, so the names are new. 
 
 **Changelog**
 
+* **v1.2**: one line in the Sun Flame scene now starts with a capital letter ("Please let me go.").
 * **v1.1**:
   * Fixed a garbled, wrong message when using Fly while your hero was still stepping.
   * "Continue / New Game" now fits inside its box.
@@ -81,13 +82,14 @@ The game has no earlier English naming that I could find, so the names are new. 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 `10DCBDC3`, SHA-1 `ef58063d896533398288a4f07245f23efa3aee4a`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `17C7FFB3` (SHA-1 `ead4ea0f61a837d6a02f619065ce2a3d9016b488`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `159A4B02` (SHA-1 `dcb6c4130f9361c910c77390033721093ca7fccf`).
 3. Keep the `.gb` extension. The patched ROM is 256 KB (the original is 128 KB).
 
-**Download:** `dragon-slayer-gaiden-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.1).
+**Download:** `dragon-slayer-gaiden-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. Rooms, shops and bosses were shown on screen by warping and forcing state in the emulator, including the final boss through to the last screen.
-* It hasn't been tried on real hardware.
+* Not played through by hand.
+* Not tested on real hardware.
+* A scripted playthrough covered the first town. Later rooms, shops, lists, dialogue and bosses were shown on screen by warping and forcing state in the emulator, including the final boss through to the last screen.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
