@@ -4,7 +4,7 @@
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. Nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
-**Download:** [sakigake-otoko-juku-v1.0.bps](https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/otoko-juku-v1.0/sakigake-otoko-juku-v1.0.bps)
+**Download:** `sakigake-otoko-juku-v1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otoko-juku-v1.0).
 
 Japanese ROM: Sakigake!! Otoko Juku - Meioutou Kessen (Japan), CRC32 `2F0F7F63`
 
