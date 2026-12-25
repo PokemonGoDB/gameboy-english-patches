@@ -1,4 +1,4 @@
-# SD Hiryuu no Ken Gaiden 2 (Game Boy) - AI English translation patch v1.0
+# SD Hiryuu no Ken Gaiden 2 (Game Boy) - AI English translation patch v1.1
 
 **SD Hiryuu no Ken Gaiden 2** (SD飛龍の拳外伝2) is Culture Brain's 1996 Game Boy fighting game, released only in Japan, with Super Game Boy support. It's a super-deformed entry in the series released in English as Flying Dragon. Eighteen fighters and one hidden one take on a story mode, and two players can fight over the link cable. This is the first English patch for it that we know of.
 
@@ -8,7 +8,7 @@
 
 * **Title logo:** FLYING DRAGON GAIDEN, using the series' official English name, redrawn in the original logo's style. The Super Game Boy border has a matching logo.
 * **All dialogue:** the opponent quotes for every matchup and every story ending, in a new proportional font.
-* **Menus and credits:** the main menu, the staff roll and the message that reveals the hidden fighter.
+* **Menus and credits:** the main menu, the staff roll and the message that reveals the hidden fighter. The two-player result screen shows W and L after the counts.
 * Character names, the option screen, the fight HUD and the round calls were already in English and are unchanged.
 
 **Names**
@@ -51,21 +51,24 @@ The game's own spellings are kept for the fighters (RYUHI, SUZAKU, RYUMAOU and s
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "SD Hiryuu no Ken Gaiden 2 (Japan)" (CRC32 10034D19, SHA-1 d3e747b341d76dc3582257fe53111ece385eb399) with Floating IPS, beat or ROM Patcher JS: `sd-hiryuu-gaiden-2-en-1.0.bps`. The result should be CRC32 4880B39A (SHA-1 62ac024b3c5018f6c13ff48094090e276eb68523).
+Apply the BPS file to the Japanese ROM "SD Hiryuu no Ken Gaiden 2 (Japan)" (CRC32 10034D19, SHA-1 d3e747b341d76dc3582257fe53111ece385eb399) with Floating IPS, beat or ROM Patcher JS: `sd-hiryuu-gaiden-2-en-1.1.bps`. The result should be CRC32 4002FE88 (SHA-1 1fd0e6e570b0af978d62db4175e6f14f592069fb).
 
 The ROM keeps its size (1 MB). It's an original Game Boy game with Super Game Boy support, so keep the .gb extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `sd-hiryuu-gaiden-2-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-2-v1.0).
+**Download:** `sd-hiryuu-gaiden-2-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-2-v1.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. The story fights were reached by script with a test setup that keeps the opponent's health low.
+* Not tested on real hardware.
+* Not played through by hand.
+* The story fights were reached by script with a test setup that keeps the opponent's health low.
 * The Japanese signs painted on the stage backgrounds are left as they are, as scenery.
 
 **Changelog**
 
+* **v1.1**: Some opponent quotes and endings had English on a last page that moved on by itself before it could be comfortably read. That page now holds only what the Japanese last page holds, and everything else waits for a button. This changes 18 quotes and 3 endings; their wording is the same. The two-player result screen now reads W and L after the win and loss counts, which were still in Japanese.
 * **v1.0**: first release.
 
 **Technical notes (for the curious)**

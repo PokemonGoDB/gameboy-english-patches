@@ -1,4 +1,4 @@
-# SD Hiryuu no Ken EX (Game Boy Color) - AI English translation patch v1.1
+# SD Hiryuu no Ken EX (Game Boy Color) - AI English translation patch v1.2
 
 **SD Hiryuu no Ken EX** (SD飛龍の拳EX) is Culture Brain's 1999 Game Boy Color fighting game, released only in Japan. It's a super-deformed entry in the series released in English as Flying Dragon. Nineteen fighters meet in a story circuit, team battles, survival and perfect challenges, and two-player versus over the link cable, with an Attack & Defence mode where the two sides take turns. This is the first English patch for it.
 
@@ -8,7 +8,7 @@
 
 * **Title logo:** FLYING DRAGON, the series' official English name, redrawn in the original logo's colours and shape. The Super Game Boy border has a matching logo.
 * **All dialogue:** the opponent quotes for every matchup, the team battle quotes, every ending and the epilogue, in a new proportional font.
-* **Menus and results:** the mode menus, the CHAMPION plate, the WINS counters and the staff roll.
+* **Menus and results:** the mode menus, the CHAMPION plate, the WINS counters, the two-player W and L counts and the staff roll.
 * Character names, the fight HUD and the round calls were already in English and are unchanged.
 
 **Names**
@@ -65,21 +65,24 @@ The game's own spellings are kept for the fighters (RYUHI, SUZAKU, RYUMAOU and s
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "SD Hiryuu no Ken EX (Japan)" (CRC32 365BF43F, SHA-1 bed7b913a395ae4b62eac39ff8d6b3093529ed45) with Floating IPS, beat or ROM Patcher JS: `sd-hiryuu-ex-en-1.1.bps`. The result should be CRC32 E71ADDF1 (SHA-1 90cf773127524e5b59ef12a9795062222f5afd96).
+Apply the BPS file to the Japanese ROM "SD Hiryuu no Ken EX (Japan)" (CRC32 365BF43F, SHA-1 bed7b913a395ae4b62eac39ff8d6b3093529ed45) with Floating IPS, beat or ROM Patcher JS: `sd-hiryuu-ex-en-1.2.bps`. The result should be CRC32 D804DD7E (SHA-1 1c756bd055c634372ab751d1fe930f5a20a61e16).
 
 The ROM keeps its size (1 MB). It's a Game Boy Color game that also runs on the original Game Boy and Super Game Boy, so keep the .gbc extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `sd-hiryuu-ex-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.1).
+**Download:** `sd-hiryuu-ex-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.2).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. The story fights were reached by script with a test setup that keeps the opponent's health low.
+* Not tested on real hardware.
+* Not played through by hand.
+* The story fights were reached by script with a test setup that keeps the opponent's health low.
 * The Japanese signs painted on the dojo stage's background are left as they are, as scenery.
 
 **Changelog**
 
+* **v1.2**: Some opponent quotes, team battle quotes and endings had English on a last page that moved on by itself before it could be comfortably read. That page now holds only what the Japanese last page holds, and everything else waits for a button. This changes 21 opponent quotes, 30 team quotes and 5 endings. The two-player result screen now reads W and L after the win and loss counts, which were still in Japanese.
 * **v1.1**: Uruka's ending no longer calls Uruka "she".
 * **v1.0**: first release.
 
