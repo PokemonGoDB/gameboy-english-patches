@@ -1,4 +1,4 @@
-# Ranma 1/2: Kakugeki Mondou!! (Game Boy) - AI English translation patch v1.0
+# Ranma 1/2: Kakugeki Mondou!! (Game Boy) - AI English translation patch v1.0.1
 
 **Ranma 1/2: Kakugeki Mondou!!** (らんま½ 格劇問答!!) is Banpresto's 1993 Game Boy quiz RPG. Ranma walks around town looking for three stolen treasures, and settles his fights by answering questions about the series and picking a battle strategy. It was released only in Japan. I know of no earlier English patch.
 
@@ -9,7 +9,7 @@
 * **All the text:** the story, everyone in town, and all 298 quiz questions with their answers, in a new proportional font.
 * **Battles:** the status screens, strategy and move names, shouts and results, plus the two-player-style VS mode.
 * **Passwords:** shown and typed in letters.
-* **Drawn art:** the title screen and logos, WIN and LOSE, the bomb's KABOOM, the town signs, a sound effect in one move and the THE END! sign.
+* **Drawn art:** the title screen and logos, WIN and LOSE, the bomb's KABOOM, the town signs, a sound effect in one move, Tsubasa's shout in another and the THE END! sign.
 
 Names follow the English release of the manga and anime.
 
@@ -62,6 +62,11 @@ Passwords work the same way, with a letter where each kana was. Digits, `?` and 
 
 **Changelog**
 
+* **v1.0.1**:
+  * Tsubasa's shout in the Charge! (Pole) cut-in was still in Japanese. It now reads YAH!
+  * In damage messages, Pantyhose Taro's and Mariko Konjo's names no longer run into the number.
+  * Two "up" and "down" kanji left in the graphics, which the English screens do not use, are now arrows.
+  * A stray dot or two left over from the old lettering in Genma's lullaby picture are gone.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -101,12 +106,13 @@ Passwords work the same way, with a letter where each kana was. Digits, `?` and 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM. Japanese ROM: Ranma 1/2 - Kakugeki Mondou!! (Japan), CRC32 `613E657A`, SHA-1 `57fd028fd44d6096967a3c80afd9e17c38c2513e`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `8E0B942E` (SHA-1 `d90f22d69bd497392a8fb7705f96697c42f96c0c`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `D0088740` (SHA-1 `b50d213a1e3c76692d55dd9149fa6a840a1f7cfa`).
 
-**Download:** `ranma-1-2-kakugeki-mondou-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0).
+**Download:** `ranma-1-2-kakugeki-mondou-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0.1). Apply it to the original Japanese ROM, not to a v1.0 patched one.
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. Later chapters and the ending were reached by setting them up in the emulator's memory.
-* It hasn't been tried on real hardware.
+* Not played through by hand.
+* A script did play from a new game to the ending in an emulator. Ranma's stats were raised in memory for the last fight, which it could not win otherwise.
+* Not tested on real hardware.
 * If you find leftover Japanese, broken graphics or a crash, please say where it happened.
