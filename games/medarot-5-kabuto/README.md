@@ -1,4 +1,4 @@
-# Medarot 5: Kabuto Version (Game Boy Color) - AI English translation patch v1.1
+# Medarot 5: Kabuto Version (Game Boy Color) - AI English translation patch v1.2
 
 **Medarot 5: Susutake Mura no Tenkousei** (メダロット5 すすたけ村の転校生, Kabuto version) is a 2001 *Medarot* (*Medabots*) RPG for the Game Boy Color, released only in Japan. You move to Susutake Village, rebuild the school's failing Medabot club, build your own Medabots from Parts and Medals, and Robattle your way through the school tournament while someone in town is stealing Medals. The Kuwagata version is patched separately ([Kuwagata page](../medarot-5-kuwagata/README.md)).
 
@@ -53,12 +53,12 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 `A3C1756E`, SHA-1 `7f52ecb2a057d99b0448d82e3b5263eb92c2396c`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `4557B18A`. The Medarot names edition's has CRC32 `5B37BBCE`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `0ED075B0`. The Medarot names edition's has CRC32 `8DCBD175`.
 3. Keep the `.gbc` extension. The patched ROM is the same 4 MB size as the original.
 
-**Download:** `medarot-5-kabuto-en-1.1.bps` (Medabots names) or `medarot-5-kabuto-en-medarot-names-1.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.1).
+**Download:** `medarot-5-kabuto-en-1.2.bps` (Medabots names) or `medarot-5-kabuto-en-medarot-names-1.2.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.2).
 
-**If your copy has CRC32 `F8A6FEE2`:** some dumps in circulation differ from the ROM above only in the title bytes of the cartridge header. The release page also has `medarot-5-kabuto-en-1.1-for-F8A6FEE2.bps` and `medarot-5-kabuto-en-medarot-names-1.1-for-F8A6FEE2.bps` for that copy. They give the same patched ROMs.
+**If your copy has CRC32 `F8A6FEE2`:** some dumps in circulation differ from the ROM above only in the title bytes of the cartridge header. The release page also has `medarot-5-kabuto-en-1.2-for-F8A6FEE2.bps` and `medarot-5-kabuto-en-medarot-names-1.2-for-F8A6FEE2.bps` for that copy. They give the same patched ROMs.
 
 **Secrets and unused content**
 
@@ -67,16 +67,29 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 * **Unused content.** Eight empty item slots, placeholder names and test battle lines for a dummy opponent.
 * **Soft reset:** A + B + SELECT + START. We found no cheat code.
 
+**What was not tested** (v1.2)
+
+* The story after the first school hallway, the tutorials, and the ending with its staff roll have not been seen on screen.
+* Link play screens, popups in the two minigames and the part won or part lost screens have not been seen.
+* Part sell lists, part and medal detail pages, 9 of the 12 sweets names and popups outside the opening are unseen.
+* Only one robattle was checked in the list sweep, started from a saved state: other foes, skills, terrains and the results are unseen.
+* Messages that close by themselves were checked by page count only, not watched on screen.
+* The text-reading (OCR) scan and the screen-by-screen review record were not redone for this version, and the flagged differences between Japanese and English screenshots were not all reviewed.
+* Saves made with 1.0 or with the Japanese game were not tried on 1.2.
+
 **Known issues**
 
-* The patch has not been tried on a real Game Boy. It was checked in emulators.
-* The story was not played from start to finish. Menus, shops, battles and other screens were checked in the emulator.
-* Saves made with v1.0 of this patch carry over.
+* Not tested on real hardware. It was checked in emulators.
+* Not played through by hand.
+* Saves made with v1.1 of this patch carry over. Save states made with v1.1 should not be used: save in the game instead.
 * Start a new game if you are coming from the Japanese game. A save made on the Japanese game stores names in Japanese, and they can show up scrambled in English.
-* Link play was tested between two emulators, both running the patched game: friendly and serious Robattles, part trades and handing over a Medal.
+* A name in kana kept from an older save can show wrong letters.
+* Opening the hidden developer menu (only possible by editing memory or with cheats) can leave garbled text on the screen behind it.
+* Link play was tested between two emulators with an earlier version: friendly and serious Robattles, part trades and handing over a Medal. The link screens were not looked at again on v1.2.
 
 **Changelog**
 
+* **v1.2**: bug fix. The climbing minigame turned the screen white and froze after a few seconds; this happened in v1.0 and v1.1. The translation itself is unchanged.
 * **v1.1**: adds the Animations On/Off setting. The ending staff credits, which showed scrambled letters in v1.0, are now in English. Fixes a few misspelled character names, one honorific, two awkward line breaks, a brief flicker of Japanese on the battle's Combo panel and a "BACK" button that could read as "BUCK".
 * **v1.0**: first release.
 

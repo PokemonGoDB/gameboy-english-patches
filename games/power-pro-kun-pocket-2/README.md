@@ -1,4 +1,4 @@
-# Power Pro Kun Pocket 2 (Game Boy Color) - AI English translation patch v1.2
+# Power Pro Kun Pocket 2 (Game Boy Color) - AI English translation patch v1.4
 
 **Power Pro Kun Pocket 2** (パワプロクンポケット2) is Konami's 2000 handheld entry in the Powerful Pro Yakyuu baseball series, released only in Japan. In its story mode, Success, you are a rookie drafted by the Drill Moles, a pro team that is deep in the red. It also has exhibition matches, and a data room for your finished players, who can be passed to a friend over the link cable. It runs on a Game Boy Color and on the original Game Boy.
 
@@ -42,10 +42,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Power Pro Kun Pocket 2 (Japan), CRC32 `C2A4A3EB`, SHA-1 `5c0ba404cf30296dceeb427a54e3644415c9e8db`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `821DA010`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `C1DC4977`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB, twice the size of the original.
 
-**Download:** `power-pro-kun-pocket-2-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.2).
+**Download:** `power-pro-kun-pocket-2-en-1.4.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.4).
 
 **Passwords**
 
@@ -81,7 +81,7 @@ The Japanese screen writes the first of these values as either あ or び, and a
 
 **Link play**
 
-The link cable is used by Data > Rebirth > Give and Receive, which moves a finished player from one cartridge to another. It was tested between two linked emulators, in color and in black and white.
+The link cable is used by Data > Rebirth > Give and Receive, which moves a finished player from one cartridge to another. It was tested between two linked emulators on an earlier version, in color and in black and white. It was not reached in the testing of v1.4.
 
 **Secrets**
 
@@ -90,10 +90,20 @@ The link cable is used by Data > Rebirth > Give and Receive, which moves a finis
 * A leftover "Quit" / "Go on" choice sits unused in the mine minigame's graphics.
 * No sound test or unlock password was found.
 
+**What was not tested** (v1.4)
+
+* Most of the game was not reached in automatic play: matches in natural play, war mode to its end, endings, Versus and link play. That play showed 51 of 2082 translated scripts.
+* Lists and popups (items, abilities, shop, player names) were not opened entry by entry.
+* Of 481 groups of screens flagged for possible leftover picture pieces, 48 were looked at (no fault) and 433 were not looked at.
+* Text that moves on by itself: 96 scripts were watched on screen, the rest of the dialogue was checked only by a simulator, which flagged two that may overflow. Match banners were not watched.
+* Never seen on screen: "Average Hitter", "Head-First Slide", "Nothing equipped", the item names in thirteen "is gone!" lines, and some branches of the ski invitation.
+* A few name-like pieces of text were not traced to where they appear.
+* A save from an earlier version was not tried on this exact build. It worked on the one before.
+
 **Known issues**
 
-* The patch has not been tried on a real Game Boy or Game Boy Color. It was checked in emulators.
-* Most story events were proofread but not all seen on screen.
+* Not tested on real hardware (Game Boy or Game Boy Color). It was checked in emulators.
+* Not played through by hand.
 
 **Technical notes (for the curious)**
 
@@ -103,6 +113,7 @@ The link cable is used by Data > Rebirth > Give and Receive, which moves a finis
 
 **Changelog**
 
+* **v1.4**: translates text that v1.2 showed in Japanese: the New Year's event, two short event messages, Bonda's ski invitation, the war mode "the ship has not come" conversation and headquarters return lines, the travel screens, a phone call from Kasumi, five "illness is cured" messages, "breaking ball points went down", the "You did not use the item" and "item is gone" messages, an event counter line, a random event line, the abilities "Average Hitter" and "Head-First Slide", and the developer notices and test menus. Also fixes the "Game time!" line, which showed half in Japanese when loaded as a script. v1.3 was not released. A save made in v1.2 was continued on an earlier v1.4 build; it was not tried on the final one.
 * **v1.2**: Name entry: `g`, `i`, `8` and `9` can now be chosen (the cursor skipped them), and the "abc" key no longer cuts off half of the characters. Names with `.`, `-`, `'` or `&` no longer show Japanese characters. Saves from v1.0 and v1.1 carry over.
 * **v1.1**: Data > Password now shows in English characters. The health bar is called HP, so "Stamina" now always means the pitching ability. The pitch Shoot and the Running stat each have one name everywhere. Saves from v1.0 carry over.
 * **v1.0**: first release.

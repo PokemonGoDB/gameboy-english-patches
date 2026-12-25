@@ -1,4 +1,4 @@
-# Power Pro Kun Pocket (Game Boy Color) - AI English translation patch v1.1
+# Power Pro Kun Pocket (Game Boy Color) - AI English translation patch v1.3
 
 **Power Pro Kun Pocket** (パワプロクンポケット) is Konami's 1999 handheld entry in the Powerful Pro Yakyuu baseball series, released only in Japan. Its story mode, Success, drops you into Gokuaku High as a transfer student with a baseball club to rebuild. It also has matches against the computer or a friend over the link cable, and a data room that shows your finished players and their passwords. It runs on a Game Boy Color and on the original Game Boy.
 
@@ -43,10 +43,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Power Pro Kun Pocket (Japan) (Rev 1), CRC32 `894D88F2`, SHA-1 `ae145f2de0d53c19b973c71baaf3f2cca2ca395a`. The first release of the cartridge (Rev 0) is not supported.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `E74DCB23`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `0C7B1109`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB, twice the size of the original.
 
-**Download:** `power-pro-kun-pocket-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.1).
+**Download:** `power-pro-kun-pocket-en-1.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3).
 
 **Passwords**
 
@@ -84,11 +84,21 @@ For example, `A5A AAn AK` on screen is `あじあ ああよ あこ` in the origi
 * The ROM holds a developer step-select menu for Success mode and two other test screens that nothing in the game opens. Their Japanese text is translated too.
 * No sound test or unlock code was found.
 
+**What was not tested** (v1.3)
+
+* Most of the game was not reached in automatic play: shop buying, the late story, endings, Versus and link play. That play showed 49 of 1164 translated scripts.
+* Lists and popups (items, abilities, shop, player names) were not opened entry by entry.
+* Of 468 groups of screens flagged for possible leftover picture pieces, 48 were looked at (no fault) and 420 were not looked at.
+* Text that moves on by itself: 99 scripts were watched on screen, the rest of the dialogue was checked only by a simulator. Match banners were not watched.
+* One small stat label (the "kita" tile) has never been seen on screen.
+* The last wrong-answer line of the cup quiz was seen on screen on an earlier build, not on this one.
+* A save from an earlier version was not tried on this exact build. It worked on the one before.
+
 **Known issues**
 
-* The patch has not been tried on a real Game Boy or Game Boy Color. It was checked in emulators.
-* Two-player Versus over the link cable was tested with two linked emulators. In color it behaves like the original. In original Game Boy mode the emulated link showed a link error at some start-up timings, in both the original and the patched game.
-* A few screens late in the story, the shop's buying menu and the endings were not seen on screen in testing.
+* Not tested on real hardware (Game Boy or Game Boy Color). It was checked in emulators.
+* Not played through by hand.
+* Two-player Versus over the link cable was tested with two linked emulators on an earlier version. In color it behaves like the original. In original Game Boy mode the emulated link showed a link error at some start-up timings, in both the original and the patched game. It was not reached in the testing of this version.
 * On Data > Team: Fielders with an empty team, pressing right and then up freezes the game. The Japanese original does this too.
 
 **Technical notes (for the curious)**
@@ -99,6 +109,7 @@ For example, `A5A AAn AK` on screen is `あじあ ああよ あこ` in the origi
 
 **Changelog**
 
+* **v1.3**: translates text that v1.1 showed in Japanese: the last wrong-answer line of the cup quiz date question, one very rare random event line, "All right, it's game time!" and "A scheduled message event occurred". v1.2 was not released. A save made in v1.1 was continued on an earlier v1.3 build; it was not tried on the final one.
 * **v1.1**: the line under THE END ("File erased...") is now in English. The health bar is called HP, so "Stamina" now always means the pitching ability. The Ability Up screen says POW for power, like the other screens. A few lines are reworded. Saves from v1.0 carry over.
 * **v1.0**: first release.
 
