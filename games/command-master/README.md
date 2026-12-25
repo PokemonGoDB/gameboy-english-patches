@@ -1,4 +1,4 @@
-# Command Master (Game Boy Color) - AI English translation patch v1.0
+# Command Master (Game Boy Color) - AI English translation patch v1.0.1
 
 **Command Master** (コマンドマスター) is Enix's 2000 Game Boy Color action RPG, made with BrainDock and drawn in part by Mine Yoshizaki. A kid gets a VP Commander and fights "V-Battles" as a Neos hero, entering each move by tilting the Game Boy. The cartridge has its own tilt sensor. It was released only in Japan. I know of no earlier English patch.
 
@@ -33,6 +33,16 @@
 
 **Changelog**
 
+* **v1.0.1** (2026-12-24): fixes for faults found in a re-check of v1.0.
+  * Practice mode could freeze with Neos that have long names, and the Practice menu could come back garbled.
+  * The attract-mode profiles split words and cut off letters, and two names were missing from them.
+  * Neos names no longer run into the portrait picture or the lines of the Neos list.
+  * Practice result headings are centred.
+  * Striped or speckled logos on the "Coming Winter 2000" screen and the warning on black-and-white Game Boys are cleaned up.
+  * Story text no longer leaves a single word alone on its own page.
+  * A second proofread of the whole script fixed 19 lines.
+  * A player name entered in kana now keeps its voiced marks over the right letters.
+  * A few small text and debug-menu fixes.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -60,15 +70,18 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Command Master (Japan), CRC32 `D10B5645`, SHA-1 `f1d3a1ff7a76c49ce3e094ca994d488dbdadf9a2`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `991965DD` (SHA-1 `281068f1aff6240c770cebc83f4ae7c2b492b027`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `EE388B17` (SHA-1 `82c0dff642ae4c13fc9b74a130ee5534785ca2da`). Always patch the original Japanese ROM, not an already patched one.
 
-The game uses a tilt sensor, so play it in an emulator that supports that cartridge type (MBC7), such as mGBA or SameBoy, or on a flash cart that does.
+The game uses a tilt sensor, so play it in an emulator that supports that cartridge type (MBC7), or on a flash cart that does.
 
-**Download:** `command-master-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0).
+**Saving:** this cartridge has a 512-byte save chip. mGBA and SameBoy give MBC7 games only 256 bytes, so in them your saved game is likely to be gone when you restart. That happens with the original Japanese game too. Use save states there, or play somewhere that provides all 512 bytes.
+
+**Download:** `command-master-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. Later parts were reached by setting the stage in the emulator's memory.
-* It hasn't been tried on real hardware.
+* Not played through by hand. A script played the early and middle story; later parts were reached by setting the stage in the emulator's memory.
+* Not tested on real hardware.
+* In-game saves do not survive a restart in SameBoy, and very likely not in mGBA (see Saving above).
 * Very rarely a speaker's name plate appears with a few pieces missing. The original does this too.
 * If you find leftover Japanese, broken graphics or a crash, please say where it happened.
