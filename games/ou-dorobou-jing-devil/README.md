@@ -1,4 +1,4 @@
-# Ou Dorobou Jing: Devil Version (Game Boy Color) - AI English translation patch v1.0.1
+# Ou Dorobou Jing: Devil Version (Game Boy Color) - AI English translation patch v1.0.2
 
 **Ou Dorobou Jing: Devil Version** (王ドロボウJING デビルバージョン, "Jing: King of Bandits") is a 1999 monster-battling RPG for the Game Boy Color, released only in Japan by NCS (Masaya) and based on Yuichi Kumakura's manga. Jing, a boy thief, and his talking bird partner Kir come to the sea of Aqua Vitae, where the twin towns of Malt and Grain settle their quarrels with "Monster Bet" fights, each side staking one monster. We found no earlier English translation. The Angel Version is patched separately ([Angel page](../ou-dorobou-jing-angel/README.md)).
 
@@ -73,18 +73,20 @@
 
 Japanese ROM: Ou Dorobou Jing - Devil Version (Japan), CRC32 `2A39A874` (SHA-1 `71797aa125b88614182ce3d0f8252d6ed8cfa08e`), 1048576 bytes.
 
-Apply the BPS file to it with Floating IPS, beat or [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). The result should be CRC32 `B7E56EBC` (SHA-1 `4cc46675c0fe1f2566090f8e403bddd9b15952bb`) and 2097152 bytes. Keep the .gbc extension.
+Apply the BPS file to it with Floating IPS, beat or [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). The result should be CRC32 `1A9AED51` (SHA-1 `4c76424135f7ea802debab8a8b8b1b9a06db0cbc`) and 2097152 bytes. Keep the .gbc extension.
 
 You must provide your own copy of the original Japanese game.
 
-**Download:** `ou-dorobou-jing-devil-en-v1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.1).
+**Download:** `ou-dorobou-jing-devil-en-v1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.2).
 
 **Known issues**
 
 * The story was not played from start to finish. The ending's text was checked by displaying its lines, not by reaching it in play.
-* It has been tested in emulators, not on real hardware.
+* Not tested on real hardware.
+* Not played through by hand.
 
 **Changelog**
 
+* **v1.0.2**: fixes long skill names breaking the border of the skill name box (two are now called "Under Thumb" and "King Skillsteal"), the training day number covering the "y" of "Day", and the name entry cursor stopping on blank spots. Monster names now show in full in messages and on the training screen, and the At and Df labels no longer touch the icons beside them. Patch the original Japanese ROM, not one already patched. Your in-game save carries over.
 * **v1.0.1**: fixes stray characters next to "TTP" on the party select screen, and translates the note pinned to one monster, which was still in Japanese. Patch the original Japanese ROM, not one already patched with v1.0. Your in-game save carries over.
 * **v1.0**: first release.
