@@ -1,4 +1,4 @@
-# Senkai Ibunroku: Juntei Taisen (Game Boy Color) - AI English translation patch v1.0
+# Senkai Ibunroku: Juntei Taisen (Game Boy Color) - AI English translation patch v1.0.1
 
 **Senkai Ibunroku: Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori** (仙界異聞録 準提大戦 TVアニメーション仙界伝封神演義より) is Banpresto's 2000 strategy RPG based on the *Hoshin Engi* anime (*Soul Hunter*). It was released only in Japan. At the end of his duel with Bunchu, Taikobo is thrown into a copy of the Yin kingdom made by someone unknown. He gathers his allies again, fights through stages full of revived enemies and goes after the maker of this false world.
 
@@ -30,17 +30,26 @@ Chinese characters painted on a few weapon pictures and on a tag in the border a
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM. Japanese ROM: Senkai Ibunroku Juntei Taisen (Japan), CRC32 `23FA5F53`, SHA-1 `C10249EF96A1989C3532A48917862B4DD8BAD12A`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `22FE7DA4` and SHA-1 `C16621537997B952B8D86715DCCA2558E6B3E4ED`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `D46A35C8` and SHA-1 `BE9963EBB6CFB6267941E48CCDF9B97EC93A8E5B`.
 3. Keep the `.gbc` extension.
 
-**Download:** `senkai-ibunroku-en-v1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0).
+**Download:** `senkai-ibunroku-en-v1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0.1). Apply it to the original Japanese ROM, not to an already patched one. Saves made with v1.0 keep working.
 
 **Known issues**
 
-* The game was not played from start to finish. Later chapters were checked by clearing each map with a memory edit, and the endings and staff roll were viewed the same way.
-* Adding and removing units on the team selection screen was not tested.
 * Not tested on real hardware.
+* Not played through by hand. A script played from a new game to the ending in both languages, with enemy HP set to 1 and the team's HP kept high, and every list entry and line of dialogue was drawn separately.
 
 **Changelog**
 
+* **v1.0.1**: fixes from a re-check.
+  * The attack box of two special enemies showed a stray "this".
+  * Two skill lists cut "Mystery Veil" down to "Veil".
+  * A Japanese counter mark appeared after item and pearl counts.
+  * The paope records page ran two words together ("OwnerTaikobo"); it now says "User:".
+  * Stat names on the level-up page were cut off.
+  * Status condition names ran into "HP"; they are now Stun, Doze, Pois, Afro and Ham.
+  * The "item obtained" page had a misplaced heading and a doubled "!".
+  * Taikobo's name slid off the screen in the opening.
+  * Leftover Japanese characters could flash where a team member's map icon should be during enemy turns. The Japanese game has the same icon glitch, so a plain box can still show there.
 * **v1.0**: first release.
