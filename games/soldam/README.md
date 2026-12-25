@@ -1,4 +1,4 @@
-# Soldam (Game Boy) - AI English translation patch v1.0
+# Soldam (Game Boy) - AI English translation patch v1.1
 
 **Soldam** (ソルダム) is a 1993 Jaleco falling-block puzzle game for the Game Boy. You drop blocks of four fruit, and completing a row turns the fruit trapped between two of a colour into that colour. It has a normal mode, a Rod-Land mode with enemies to beat and a two-player versus mode over the link cable. It was released only in Japan. I know of no earlier English patch.
 
@@ -36,6 +36,7 @@ I found no debug menu or level select.
 
 **Changelog**
 
+* **v1.1**: the enemy name CLANGCLACK no longer touches the frame of its name box.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -83,14 +84,15 @@ I found no debug menu or level select.
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Soldam (Japan), CRC32 `7C5AEC86`, SHA-1 `b50a35a605baefba743819c2f0f3a494eaec4e11`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `897A2E66` (SHA-1 `ba5bef6bcfcd77a6851b7dfa19899d6927c59856`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `8FB24E08` (SHA-1 `4f57cc62506c82368aae0e579bb32008b74ccfd0`).
 3. The patched ROM is 256 KB (the original is 128 KB).
 
-**Download:** `soldam-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0).
+**Download:** `soldam-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. The endings were reached with the codes above.
-* It hasn't been tried on real hardware.
+* Not tested on real hardware.
+* Not played through by hand.
+* The endings were reached with the codes above, not by clearing the game.
 * On level 6 a couple of letters of the boss's name blink out for a moment as it slides past the boss (the Game Boy's sprite limit).
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.

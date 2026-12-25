@@ -1,4 +1,4 @@
-# Columns GB: Tezuka Osamu Characters (Game Boy Color) - AI English translation patch v1.0
+# Columns GB: Tezuka Osamu Characters (Game Boy Color) - AI English translation patch v1.1
 
 **Columns GB: Tezuka Osamu Characters** (コラムスGB 手塚治虫キャラクターズ) is Media Factory's 1999 Game Boy version of Sega's Columns, with Astro Boy, Black Jack, Sapphire and other Osamu Tezuka characters. It was released only in Japan. It also runs on an original Game Boy and has a Super Game Boy border. I know of no earlier English patch.
 
@@ -21,7 +21,7 @@ The characters use their official English names: Astro (*Astro Boy*), Black Jack
 **Changes from the original**
 
 * Name entry offers only the alphabet, so kana names can't be typed. B now deletes the last letter.
-* The names and scores in the rankings sit a little further left, to make room for eight-letter names.
+* The names in the rankings sit a little further left, to make room for eight-letter names, and the score ranking uses slightly narrower numbers so that they stay clear of the rank number and the name.
 * A save made with the Japanese cartridge keeps its kana names. They show as before until you type a new one.
 
 **Secrets**
@@ -40,6 +40,7 @@ The characters use their official English names: Astro (*Astro Boy*), Black Jack
 
 **Changelog**
 
+* **v1.1**: In the score ranking, high scores ran into the rank number, and a score of a million or more also ran into the name. All scores are now drawn with slightly narrower numbers, with space on both sides.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -73,13 +74,13 @@ The characters use their official English names: Astro (*Astro Boy*), Black Jack
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Columns GB - Tezuka Osamu Characters (Japan), CRC32 `FBE5DE37`, SHA-1 `a8d9a6631f1d203d99be38fb90135c10e5f0c880`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `5645197B` (SHA-1 `a233d7c095d0862f73287d75089d28c8103a4310`).
+2. Apply the patch with the patcher built into the [download page](https://retroretold.com/gameboy/columns-gb-tezuka-osamu-characters/), or with another BPS patcher. The patched ROM's CRC32 is `2C911804` (SHA-1 `fec97dc1990c77e3c9a8bd06921627ee16d6a97e`).
 
-**Download:** `columns-gb-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0).
+**Download:** `columns-gb-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. Some screens were reached by forcing them in the emulator.
-* It hasn't been tried on real hardware. Two-player mode was tested in an emulator only.
-* A score of a million or more runs right up against the name in the score ranking.
+* Not tested on real hardware.
+* Not played through by hand.
+* Some screens were checked by setting up the game's memory in an emulator.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
