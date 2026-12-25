@@ -1,8 +1,21 @@
-# Monster Race Okawari (Game Boy) - AI English translation patch v1.0
+# Monster Race Okawari (Game Boy) - AI English translation patch v1.0.1
 
 **Monster Race Okawari** (もんすたあ★レース おかわり) is Koei's 1998 sequel to Monster Race, a monster-raising racing game for the Game Boy, with Super Game Boy support, released only in Japan. You collect monsters, level them up, mix them into new kinds and race them in cups. I know of no earlier English patch.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+**New in v1.0.1**
+
+* Using a herb or drink now names the stat that went up. In v1.0 the name was missing from the message.
+* The species page in the photo book is laid out less tightly.
+* Paging through the Album with Next or Back no longer turns the end of many monster descriptions into one
+  repeated character.
+* Photo printouts now show the monster's name and the album title. In v1.0 both were left blank.
+* Three messages that drew as garbled characters are fixed.
+* The garbled Start menu, the town name on the map label and the habitat box that read over its edge are fixed.
+* The hidden sound test is now listed under Secrets.
+
+A save from v1.0 carries on working.
 
 **What's translated**
 
@@ -17,9 +30,13 @@ The monsters have no official English names. Names shared with the first game ar
 
 **Secrets**
 
-* No debug menu, cheat code or sound test was found.
+* **Hidden sound test.** In Morrison Town there is a house with a large rug in its upstairs room. Stand on the
+  rug, on the middle square of its top row, hold **B** and press **Select**. Left and right pick a tune or sound effect and **A** plays it. (v1.0's notes wrongly said there
+  was none.)
+* No debug menu or cheat code was found.
 * Characters in the game hint that the weak-looking monster of the Imomoo family hides a secret.
-* Five guidebook entries (Persia, Hamster, Candy, Musette II and Centipede) have a placeholder picture and no description, and look like unused monsters.
+* The monster data has five entries with no description that look unused: Persia, Hamster, Candy, Musette II and
+  Centipede. Four show a placeholder picture. Forcing Hamster's page open hangs the game, in Japanese too.
 
 **How it was made: AI translation, independent checks, human decisions**
 
@@ -62,17 +79,24 @@ The monsters have no official English names. Names shared with the first game ar
 
    ![Super Game Boy border](images/08-super-game-boy.png)
 
+9. Hidden sound test
+
+   ![Sound test](images/09-sound-test.png)
+
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Monster Race Okawari (Japan) (SGB Enhanced), CRC32 `BD3039E5`, SHA-1 `a566012977dbcede8066c06e445b6a346d158e53`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `792033B0` (SHA-1 `467477f6af0e6cfb96360dbaf6a4dc395e4d3aad`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `0769233C` (SHA-1 `f03acfd0e6ac9573f10b3060c3c5a26dc613e273`).
 3. Start a new game (a save from the Japanese ROM does not work, see Known issues). Keep the `.gb` extension. The patched ROM is 1 MB with an MBC5 cartridge type (the original is 512 KB, MBC1).
 
-**Download:** `monster-race-okawari-en-v1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0).
+**Download:** `monster-race-okawari-en-v1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1).
 
 **Known issues**
 
 * **Start a new game.** A save made with the Japanese ROM does not work with the patch: its names show as wrong text and the game can crash. Use a new save file.
-* It hasn't been played start to finish by a person. Later towns, the cups, shops and most dialogue were shown on screen by forcing them in the emulator.
-* Link cable play (trading and a normal race) was tested on two linked emulators. It hasn't been tried on real hardware.
+* Not tested on real hardware.
+* Not played through by hand.
+* Later towns, the cups, shops and most dialogue were shown on screen by forcing them in the emulator. Link cable
+  play (trading, racing and mixing) was run on two linked emulators, and photo printing on an emulated Game Boy
+  Printer.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
