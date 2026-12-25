@@ -1,4 +1,4 @@
-# Sanrio Timenet: Kako Hen (Game Boy Color) - AI English translation patch v1.0
+# Sanrio Timenet: Kako Hen (Game Boy Color) - AI English translation patch v1.1
 
 **Sanrio Timenet: Kako Hen** (サンリオタイムネット 過去編, "Sanrio Timenet: Past Edition") is Imagineer's 1998 Game Boy Color monster-collecting RPG, released only in Japan. The Pillar of Time, which keeps past, present and future flowing in the computer world Timenet, has been smashed, and the world has split in two. The Old Man of Time e-mails you and sends you into the past to gather the Time Fragments. You catch monsters with Get Cards (and later a digital camera), raise your party, race a rival of the other gender, and meet Hello Kitty, My Melody, Keroppi, Pochacco, Badtz-Maru, Pekkle, Kiki and Lala and many more Sanrio characters along the way. The future half of the story is the separate Mirai Hen cartridge.
 
@@ -50,18 +50,20 @@ The whole ROM was searched for debug menus, cheat codes, sound tests and cut con
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Sanrio Timenet - Kako Hen (Japan), CRC32 `458B579D`, SHA-1 `8421e0d0fc356b25df62cde1967e7775a91983c2`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `BAF30CDC` and SHA-1 `ff805d51ecee77912ebe5c665e67c75585b219aa`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `D1C8ADAA` and SHA-1 `c5225202c015bb9aef20fc30332a754f66035366`.
 3. Keep the `.gbc` extension.
 
-The optional debug patch is the same English game plus a one-byte change (byte `0x0859CD`, 05 to 0F) that makes My Melody's flower-field sign the debug sign. Apply it to the original Japanese ROM instead of the main patch, not on top of it. Its patched ROM has CRC32 `41624952` and SHA-1 `8842aaa3c66ea75685762e50273a8eaca644713a`.
+The optional debug patch is the same English game plus a one-byte change (byte `0x0859CD`, 05 to 0F) that makes My Melody's flower-field sign the debug sign. Apply it to the original Japanese ROM instead of the main patch, not on top of it. Its patched ROM has CRC32 `D0E5D03F` and SHA-1 `857dee2a676624a95a24eebb719bd25e249ae83c`.
 
-**Download:** `sanrio-timenet-kako-en-1.0.bps` and the optional debug patch `sanrio-timenet-kako-en-debug-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0).
+**Download:** `sanrio-timenet-kako-en-1.1.bps` and the optional debug patch `sanrio-timenet-kako-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.1).
 
 **Known issues**
 
-* The game was not played to the end. The ending, the Mars finale and late-game maps were checked only through the text sweep (every string drawn by the game's own routines), not on screen in play.
-* Some screens were seen only through the sweep: level-up, the Get Card catch, defeat, and the Secret Photo viewer.
+* Not played through by hand. The ending, the staff roll and the Old Man of Time's closing speech were checked on screen beside the Japanese by starting the ending script directly; the final battle and the Mars finale maps were checked through the text sweep (every string drawn by the game's own routines).
+* Not tested on real hardware.
+* Level-up and defeat screens were seen only through the text sweep, not in play.
 * Link-cable play (trading and battling with a friend) was not tested with two consoles.
+* English lists and menus redraw more slowly than the Japanese ones. Very fast repeated presses can still land the cursor a row or two short of where the original would.
 
 **Technical notes (for the curious)**
 
@@ -71,6 +73,15 @@ The optional debug patch is the same English game plus a one-byte change (byte `
 
 **Changelog**
 
+* **v1.1**: fixes found by a re-check of v1.0 against the original.
+  * The slot machine's messages, its Quit Yes/No box and its POINTS / BITS labels showed garbage, and winning lines painted white blocks over the reels.
+  * The certificate for recording all 161 monsters, the "Sanrio Characters" line under every monster description, and the whole staff roll were unreadable. They are now in English (the staff names in given-name, family-name order).
+  * Hello Kitty and the shop counter were covered with leftover letters after closing a shop list, buying or selling, and with white strips and money digits while the Buy and Sell lists were drawn.
+  * Shop lists and menus redraw faster when you move the cursor, and quick presses are no longer lost while the English text is drawn.
+  * After the ending dialogue, the staff roll's role titles were garbled letters.
+  * In the race, the TIME counter and the Retire question showed leftover letters from the course menu.
+  * Monster descriptions ended in a small arrow where the original had its end mark; they now end with a full stop.
+  * The "remove all gear" question was partly hidden by its Yes/No box; two hints had a word alone on a line; one ending comment ran into the window border.
 * **v1.0**: first release.
 
 **Sources consulted**
