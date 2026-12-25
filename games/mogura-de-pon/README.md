@@ -1,4 +1,4 @@
-# Mogura de Pon! (Game Boy) - AI English translation patch v1.0
+# Mogura de Pon! (Game Boy) - AI English translation patch v1.0.1
 
 **Mogura de Pon!** (もぐらでポン!, "Bop! with the Mole") is Athena's 1994 whack-a-mole game for the Game Boy, released only in Japan. A young master and his aide Gramps go out to thrash bad guys: a mole, a penguin, a bear and an octopus. There is a story quest, a normal score-and-time mode, and a two-player showdown over the link cable.
 
@@ -36,10 +36,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Mogura de Pon! (Japan), CRC32 `E1E3629F`, SHA-1 `3c6586f3d591cee7415ed76d92355a27ad42e1e3`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `6D8794AE`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `C957D6DA`.
 3. Keep the `.gb` extension. The patched ROM is 64 KB (the original is 32 KB).
 
-**Download:** `mogura-de-pon-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0).
+**Download:** `mogura-de-pon-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0.1). Apply it to the original Japanese ROM, not to a v1.0 patched ROM.
 
 **Secrets**
 
@@ -48,8 +48,9 @@
 
 **Known issues**
 
-* The two-player mode was tested with two linked emulators, not two real Game Boys.
-* The patch has not been tried on real hardware.
+* Not tested on real hardware.
+* Not played through by hand.
+* Checks were run in an emulator: a script finished the quest on all three levels with button presses only, and two-player play used two linked emulators.
 
 **Technical notes (for the curious)**
 
@@ -57,6 +58,7 @@
 
 **Changelog**
 
+* **v1.0.1** moves NO and its arrow one space to the right in the AGAIN? prompt, making the two choices easier to tell apart.
 * **v1.0**: first release.
 
 **Sources consulted**
