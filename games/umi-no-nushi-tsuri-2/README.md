@@ -1,4 +1,4 @@
-# Legend of the Sea King 2 (Umi no Nushi Tsuri 2, Game Boy) - AI English translation patch v1.1
+# Legend of the Sea King 2 (Umi no Nushi Tsuri 2, Game Boy) - AI English translation patch v1.2
 
 **Umi no Nushi Tsuri 2** (海のぬし釣り2) is a 1998 fishing RPG for the Game Boy, with Super Game Boy support, released only in Japan. It belongs to the series that began as *Legend of the River King* in English. You set out to catch the Sea King and prove yourself to your dad: you walk the coast, choose your bait and tackle, fish, sell your catch, fend off animals, and raise fish in a tank in the separate Fish Watch mode.
 
@@ -30,17 +30,18 @@ Each picture shows the original game on the left and the patched game on the rig
 **How to patch**
 
 1. Get your own copy of the original. Japanese ROM: Umi no Nushi Tsuri 2 (Japan), CRC32 `19FF5B3E`, SHA-1 `8e533bea9ce1ce1f5a984e7cc4414f02bc98f1c1` (512 KB, Super Game Boy enhanced).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 1 MB, with CRC32 `F3475433` and SHA-1 `82804cffb428f262c248154e6fa8f084beadca7c`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 1 MB, with CRC32 `A262004C` and SHA-1 `4c25b6e92a8fe62689e60ad3e7840a7b25e1869d`.
 3. Keep the `.gb` extension.
 
-**Download:** `umi-no-nushi-tsuri-2-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.1).
+**Download:** `umi-no-nushi-tsuri-2-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.2).
 
 **Known issues**
 
 * **Saves made on the Japanese game load, but the names in them show as the wrong letters.** Start a new file for the English version.
 * The ending was checked by jumping to it in an emulator, not by playing the whole game.
 * A few place names in the status window sit slightly left of centre, as some do in the original.
-* Tested in emulators only, not on real hardware.
+* Tested in emulators only. Not tested on real hardware.
+* Not played through by hand.
 
 **Technical notes (for the curious)**
 
@@ -49,6 +50,7 @@ Each picture shows the original game on the left and the patched game on the rig
 
 **Changelog**
 
+* **v1.2**: fixes the Fishing Log and the Fish Watch memo, where four long fish names ran past their column (a size of 30 cm could read 3 cm and the name on the facing page was garbled). Young Yellowtail is now written Yng. Yellowtail and Big-Eye Flathead is now Big-Eye Flathd. The troll rig's menu label Squid Jig is now Jigs, because it spilled onto the window border. Saves from v1.1 carry over.
 * **v1.1**: a few lines read better (the boy now says it is his own dad catching the sardines, and the canoe maker's name tag now reads Canoe Master, as in the dialogue), a rod named "30ft" in an unused message now reads 10ft, and the company in the staff credits reads Yuyu Ltd. Saves from v1.0 carry over; emulator save states made on v1.0 may show garbled text until the next screen change.
 * **v1.0**: first release.
 
