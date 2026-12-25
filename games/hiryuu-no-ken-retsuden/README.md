@@ -1,4 +1,4 @@
-# Hiryuu no Ken Retsuden GB (Game Boy Color) - AI English translation patch v1.0
+# Hiryuu no Ken Retsuden GB (Game Boy Color) - AI English translation patch v1.0.1
 
 **Hiryuu no Ken Retsuden GB** (飛龍の拳 烈伝GB) is Culture Brain's 2000 Game Boy Color entry in the Flying Dragon series, released only in Japan. Ryuhi, heir to the Hiryu-no-Ken fighting art, sets out to stop the Tusk Soldiers before the red star falls and the Demon God returns. It mixes a side-scrolling action mode with one-on-one tournament fights. This is the first English patch for it.
 
@@ -6,7 +6,8 @@
 
 **What's translated**
 
-* **Story:** every dialogue box of the action mode (115 messages), the attract intro and the action-mode mission prompts.
+* **Story:** every dialogue box of the action mode and the attract intro.
+* **Mission cards:** the five Secret File cards that appear before a mission fight when you hold three gems (FINISH IT WITH HIRYU-NO-KEN!, LAND 2 THROWS!, HIT HIGH THEN MID THEN LOW 3 TIMES!, LAND 5 LOW KICKS!, ATTACK ONLY WITH HIRYU-NO-KEN!).
 * **Menus:** mode select, controls (ATHLETIC / MASTER), game level, fighting style, number of matches and the pause screen (WATER, GEMS, SEAL, MORPH).
 * **Staff roll:** all names romanized.
 * **Title logo** redrawn as FLYING DRAGON with RETSUDEN GB below it, in the original's colours.
@@ -28,11 +29,12 @@ Official Flying Dragon names are used where they exist: Ryuhi, Gengai, Suzaku, t
 
 * Claude did the reverse engineering and the hacking. The game draws text two tiles tall from a kana font; the patch adds lowercase letters and punctuation in the kana tiles, switches the text engine to one row per character, re-packs all text and the word dictionary into the same bank and widens the style menu.
 * The translation was drafted, then reviewed twice by separate Claude passes against the Japanese.
-* On screen: the intro, menus, every story message in its box, the pause screen and the staff roll were captured in the emulator (PyBoy) on both the Japanese and the English ROM and compared screen by screen. OCR and glyph scans of those screens found no Japanese text left.
+* On screen: the intro, menus, every story message in its box, the five mission cards, the 1P and 2P battle screens, the pause screen and the staff roll were captured in the emulator (PyBoy) on both the Japanese and the English ROM and compared screen by screen. OCR and glyph scans of those screens found no Japanese text left.
 * The judgement calls (title logo, names, pause labels) were decided by hand.
 
 **Changelog**
 
+* **v1.0.1**: the five mission cards are now in English (v1.0 left them in Japanese). The attract intro pages stay on screen as long as in the original, and the lowercase g is clearer.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -65,24 +67,26 @@ Official Flying Dragon names are used where they exist: Ryuhi, Gengai, Suzaku, t
 
    ![Staff roll](images/07-staff-roll.png)
 
+8. Mission cards (all five)
+
+   ![Mission cards](images/08-mission-cards.png)
+
 **How to patch**
 
 Japanese ROM: Hiryuu no Ken - Retsuden GB (Japan), CRC32 `BDAE91E8`, SHA-1 75db7acdfa206e539c385b928da07c6b0c776308.
 
-Apply the BPS file with Floating IPS, beat or ROM Patcher JS: `hiryuu-no-ken-retsuden-en-1.0.bps`. The result should be CRC32 A58A6450 (SHA-1 4d04e7eebdc1ff12954334df76202bd133c4d245).
+Apply the BPS file with Floating IPS, beat or ROM Patcher JS: `hiryuu-no-ken-retsuden-en-1.0.1.bps`. The result should be CRC32 6B4AEFF7 (SHA-1 663d9c534e14044cfbbb1fb331c7476f48ee73dc).
 
 The ROM keeps its size (1 MB). It's a Game Boy Color game, so keep the .gbc extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `hiryuu-no-ken-retsuden-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0).
+**Download:** `hiryuu-no-ken-retsuden-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0.1).
 
 **Known issues**
 
 * It hasn't been played start to finish by a person. The screens were captured in the emulator, and late scenes were reached through a test copy with the debug select switched on.
-* Five action-mode mission prompts were checked in the ROM data but not seen on screen.
 * Longer messages fill the box with four or five single-spaced lines; that's the most the box holds.
-* 2P battle needs a link cable and was only checked as far as the menus.
 
 **Technical notes (for the curious)**
 
