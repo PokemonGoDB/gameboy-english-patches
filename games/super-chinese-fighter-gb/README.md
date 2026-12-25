@@ -1,4 +1,4 @@
-# Super Chinese Fighter GB (Game Boy) - AI English translation patch v1.0
+# Super Chinese Fighter GB (Game Boy) - AI English translation patch v1.1
 
 **Super Chinese Fighter GB** (スーパーチャイニーズファイターGB) is Culture Brain's 1996 one-on-one fighting game for the Game Boy, released only in Japan. You pick Jack, Ryu or one of ten rivals, choose three of five special moves, and fight through the circuit to your character's ending. This is the first English patch for it.
 
@@ -12,7 +12,8 @@
 * **Endings:** all 12 characters' endings, with their speaker tags.
 * **Staff roll:** all nine screens. Nicknames are romanized, except the two word jokes, which are translated: DOODLING TAKUCHAN and CATS IN HEAT.
 * **Roulette:** the "DORE GA DERUKANA?" line now reads "WHICH WILL IT BE?".
-* **Graphics:** the title logo redrawn as SUPER CHINESE FIGHTER GB, the mode menu (CIRCUIT / VS / OPTION), "Continue?", the game-over "SIGH", the MISS roulette icon, the "(C) CULTURE BRAIN" line, and the Super Game Boy border logos.
+* **VS results:** the win and loss counts under the VS result screen.
+* **Graphics:** GENZIRO's ending curtain (ODEN), the title logo redrawn as SUPER CHINESE FIGHTER GB, the mode menu (CIRCUIT / VS / OPTION), "Continue?", the game-over "SIGH", the MISS roulette icon, the "(C) CULTURE BRAIN" line, and the Super Game Boy border logos.
 * Already in English in the original and left alone: the character names, the player select, the options screen, the round and battle banners and most other menus.
 
 **Names**
@@ -29,10 +30,12 @@ The English names in the ROM are kept as they are: Jack, Ryu, Syuba, Kamanchyai,
 * Claude did the reverse engineering and the hacking. The text is in two tile encodings over the game's kana font; the patch swaps in a Latin font drawn to match, re-packs the endings and staff roll into free space and redraws the graphics that held Japanese.
 * The translation was drafted, then reviewed by separate Claude passes against the Japanese.
 * On screen: the move select of all 12 characters, every ending, the staff roll, the menus, roulette, continue and game over were captured in the emulator (PyBoy) on both the Japanese and the English ROM and compared screen by screen. A runtime scan found no Japanese text left on those screens.
+* For 1.1, scripted runs went through all 12 circuits to their endings on both ROMs, VS matches to the result screen (link cable and Super Game Boy), and scans of the captured screens for leftover Japanese (text recognition and picture matching).
 * The judgement calls (move-name wording, command letters, the staff-roll jokes, the logo) were decided by hand.
 
 **Changelog**
 
+* **v1.1**: fixes the VS result screen, where the win and loss line was garbled and CONTINUE read "ONTINUE". The curtain in GENZIRO's ending, still in Japanese in 1.0, now reads ODEN.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -93,23 +96,31 @@ The English names in the ROM are kept as they are: Jack, Ryu, Syuba, Kamanchyai,
 
    ![Super Game Boy border](images/14-sgb-border.png)
 
+15. VS result
+
+   ![VS result](images/15-vs-result.png)
+
+16. GENZIRO's ending
+
+   ![GENZIRO's ending](images/16-ending-genziro.png)
+
 **How to patch**
 
-Apply the BPS file to the Japanese ROM "Super Chinese Fighter GB (Japan) (SGB Enhanced)" (CRC32 B526A116, SHA-1 081a6f607c4a07fc0bab2f86cf0d1adff1173239) with Floating IPS, beat or ROM Patcher JS: `super-chinese-fighter-gb-en-1.0.bps`. The result should be CRC32 2B949068 (SHA-1 0b29e2e86ca71dcf735d5c010b5006c51686edda).
+Apply the BPS file to the Japanese ROM "Super Chinese Fighter GB (Japan) (SGB Enhanced)" (CRC32 B526A116, SHA-1 081a6f607c4a07fc0bab2f86cf0d1adff1173239) with Floating IPS, beat or ROM Patcher JS: `super-chinese-fighter-gb-en-1.1.bps`. The result should be CRC32 87026C91 (SHA-1 6536954a163ee0843cc8bdaf8453b38a5599a1a7). Apply it to the original Japanese ROM, not to a ROM already patched with 1.0.
 
 The ROM keeps its size (1 MB). It's a Game Boy game (Super Game Boy enhanced), so keep the .gb extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `super-chinese-fighter-gb-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0).
+**Download:** `super-chinese-fighter-gb-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. The screens were captured in the emulator and the endings were reached by a script. If you find leftover Japanese or anything broken, please tell me where it happened.
-* VS mode needs two players (Super Game Boy or link cable), so the two-player path was only checked as far as the player select.
+* Not tested on real hardware.
+* Not played through by hand. The screens were captured in an emulator and the endings were reached by script. If you find leftover Japanese or anything broken, please tell me where it happened.
+* VS mode works with a link cable between two Game Boys, or on a Super Game Boy with two controllers. Both were played to the result screen in an emulator (two linked emulated Game Boys; a simulated second controller).
 * Move names are abbreviated to fit their 2 x 6 tile boxes.
-* The Super Game Boy border was checked only by decoding the graphics, not in a real Super Game Boy emulator.
-* No OCR scan for leftover Japanese was run, only the emulator-side text checks above.
+* The Super Game Boy border was seen in an emulator's Super Game Boy mode, not on a real Super Game Boy.
 
 **Technical notes (for the curious)**
 
