@@ -1,4 +1,4 @@
-# Medarot 3: Kuwagata Version (Game Boy Color) - AI English translation patch v1.0.1
+# Medarot 3: Kuwagata Version (Game Boy Color) - AI English translation patch v1.0.2
 
 **Medarot 3: Kuwagata Version** (メダロット3 クワガタバージョン) is a 2000 *Medarot* (*Medabots*) RPG for the Game Boy Color, released only in Japan. Ikki (or whatever you name him) sets his sights on being the best Medafighter in the world. With his Medabot he enters the Medalympics, a Robattle tournament whose winners get to travel into space, while the Rubberrobo Gang gets up to its usual schemes. The Kabuto version is patched separately ([Kabuto page](../medarot-3-kabuto/README.md)).
 
@@ -22,7 +22,7 @@
 
 ![Attack message, original and English](images/08-attack.png)
 
-**Battle animations can be turned off.** On the title screen, open **Settings** and switch **Animations** to **Off**. Attack, support and Medaforce scenes are left out rather than sped up. Messages stay on screen as long as before and the rules and results do not change. It is **On** by default and is kept with your save. Link battles always play in full.
+**Battle animations can be turned off.** On the title screen, open **Settings** and switch **Animations** to **Off**. Attack, support and Medaforce scenes are left out rather than sped up. Messages print at the same speed. Attack and action announcements stay for two seconds after they finish (A or B moves on sooner), and result messages stay as long as in the Japanese game. The rules and results do not change. It is **On** by default and is kept with your save. Link battles always play in full.
 
 **Two editions**
 
@@ -51,10 +51,10 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot 3 - Kuwagata Version (Japan), CRC32 `BC617834`, SHA-1 `5207698702d206046dd105b07e0c0bbdbc6ed39c`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `B67BE082`. The Medarot names edition's has CRC32 `E800A41B`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `E70E4066`. The Medarot names edition's has CRC32 `109D4F40`.
 3. Keep the `.gbc` extension.
 
-**Download:** `medarot-3-kuwagata-en-1.0.1.bps` (Medabots names) or `medarot-3-kuwagata-en-medarot-names-1.0.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1).
+**Download:** `medarot-3-kuwagata-en-1.0.2.bps` (Medabots names) or `medarot-3-kuwagata-en-medarot-names-1.0.2.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.2).
 
 **Secrets and unused content**
 
@@ -65,13 +65,15 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 
 **Known issues**
 
-* The patch has not been tried on a real Game Boy. It was checked in emulators.
+* Not tested on real hardware. It was checked in emulators.
+* Not played through by hand.
 * The story was not played from start to finish. Messages were displayed one by one, and menus, shops, battles and other screens were checked in the emulator, many of them opened directly.
 * A save works in both the Japanese game and the patched game, but names typed in one show wrong letters in the other. Start a new game if that bothers you.
 * Link play was tested between two emulated consoles running Kabuto and Kuwagata: a Robattle, a Part trade, giving a Medal and closing the link. It has not been tried on real hardware.
 
 **Changelog**
 
+* **v1.0.2**: the Drive A, B and C labels of a transformed Medabot no longer show garbled letters; the right page arrow on the medal pages no longer covers the last letter of long medal names; with battle animations off, attack announcements stay on screen longer; the money label in the shop and paint shop no longer runs into its frame; a misspelled Medaforce short name and the map check label are corrected; the developer menu no longer wipes its own window. Saves from earlier versions carry over; apply the new patch to the original ROM.
 * **v1.0.1**: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Saves from v1.0 carry over; apply the new patch to the original ROM.
 * **v1.0**: first release.
 
