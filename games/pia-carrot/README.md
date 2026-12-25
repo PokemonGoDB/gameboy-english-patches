@@ -1,4 +1,4 @@
-# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0
+# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0.1
 
 **Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.
 
@@ -48,15 +48,16 @@ The whole ROM was searched for debug menus, cheat codes, sound tests and cut con
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Pia Carrot e Youkoso!! 2.2 (Japan), CRC32 `2267360B`, SHA-1 `e18cd437c52ca37c6c13ba71e0bd50f1b517a8d6`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `7C4B929D` and SHA-1 `9b6ebc6d5c861411708ec258341db5d0f51fb736`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `92D25973` and SHA-1 `f60dbe0a9de2d34ddda2ed77d6c76a2fac19c002`.
 3. Keep the `.gbc` extension. The game only runs on a Game Boy Color.
 
-The optional Debug Edition is the same English game plus the debug menu on the title screen. Apply it to the original Japanese ROM instead of the main patch, not on top of it. Its patched ROM has CRC32 `0FFB1EA1` and SHA-1 `00c0c36948f580abb27c16272130d1c2ea215017`.
+The optional Debug Edition is the same English game plus the debug menu on the title screen. Apply it to the original Japanese ROM instead of the main patch, not on top of it. Its patched ROM has CRC32 `F18ABDD1` and SHA-1 `da0b9e9ac537029a07a1573837db15e6f2dfe6bb`.
 
-**Download:** `pia-carrot-en-1.0.bps` and the optional Debug Edition `pia-carrot-en-debug-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0).
+**Download:** `pia-carrot-en-1.0.1.bps` and the optional Debug Edition `pia-carrot-en-debug-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1).
 
 **Known issues**
 
+* Not tested on real hardware. It was tested in emulators only.
 * The game was not played to the end. The endings and epilogues were reached by jumping to them, and all of their text was checked through the text sweep.
 * On the shift schedule, the job names sit one row lower than in the original (there aren't enough free tiles to move them).
 * With the widest possible names (five hearts and five W's) the first and last names touch on the save screen.
@@ -70,6 +71,7 @@ The optional Debug Edition is the same English game plus the debug menu on the t
 
 **Changelog**
 
+* **v1.0.1**: the wavy dash (~) in dialogue was drawn as a small ring that looked like a degree sign; it is now a wave. The Yes/No buttons had partly white lettering on some screens, such as the uniform choice; the letters are now solid dark, as in the original.
 * **v1.0**: first release.
 
 **Sources consulted**
