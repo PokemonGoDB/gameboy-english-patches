@@ -1,4 +1,4 @@
-# Axe Legend: Kintaro RPG (Game Boy) - AI English translation patch v1.0
+# Axe Legend: Kintaro RPG (Game Boy) - AI English translation patch v1.1
 
 **Masakari Densetsu: Kintarou RPG Hen** (マサカリ伝説 金太郎RPG編) is a 1994 role-playing game from Tonkin House and Tomcat System for the Game Boy, with Super Game Boy borders. It takes the folk hero Kintaro, a very wild child, and has him grow up into the samurai Sakata no Kintoki in the service of Minamoto no Raiko. Then ogres carry off Princess Kaguya. It was released only in Japan, and I know of no earlier English patch.
 
@@ -8,6 +8,7 @@
 
 * **The title screen**, redrawn as "Axe Legend: Kintaro RPG".
 * **The Super Game Boy borders:** the logo in all three, and the publisher's name.
+* **The inn signs** on the town streets and porches, now reading INN.
 * **The whole story:** all dialogue, the ending and the staff roll.
 * **Menus, status screens, shops and battles**, with a new variable-width font.
 * **Items, spells, monsters, places and characters.**
@@ -33,6 +34,7 @@ The game's title means roughly "Legend of the Broad Axe", after the axe Kintaro 
 
 **Changelog**
 
+* **v1.1**: fixes garbled item names on the Equip screens with late-game gear, fixes several battle messages that read wrongly (such as Rika's kick and fang attacks), and translates the inn sign on the town maps.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -76,13 +78,14 @@ The game's title means roughly "Legend of the Broad Axe", after the axe Kintaro 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Masakari Densetsu - Kintarou RPG Hen (Japan), CRC32 `D8BAB8E0`, SHA-1 `a9bcb90df5b19a372ceed81c614bb7eb295ec74c`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `813D4BF4` (SHA-1 `e978e60be3810bf7931416973d88239b8dd2b26e`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `D6A943DA` (SHA-1 `e21e4254b551b77ea6df6dcb537733af40fc0ac0`). Apply it to the original ROM, not to a v1.0 patched one. Saves from v1.0 carry over.
 
-**Download:** `kintarou-rpg-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.0).
+**Download:** `kintarou-rpg-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. Late-game screens were checked by forcing them in an emulator.
-* It hasn't been tried on real hardware.
+* Not played through by hand.
+* The opening was replayed by script; later parts were checked by forcing them in an emulator.
+* Not tested on real hardware.
 * With a full party, the Status and Equip screens take up to two seconds to appear (about a quarter of a second in the original).
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
