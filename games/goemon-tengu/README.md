@@ -1,4 +1,4 @@
-# Ganbare Goemon: Tengutou no Gyakushuu (Game Boy Color) - AI English translation patch v1.3
+# Ganbare Goemon: Tengutou no Gyakushuu (Game Boy Color) - AI English translation patch v1.4
 
 **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, "The Tengu Gang Strikes Back") is Konami's 1998 Game Boy Color RPG, released only in Japan. A boy staying at his grandparents' house in the countryside, a big fan of the Goemon TV show, visits the great tree in the Shrine Woods and is drawn into the Tengu Gang's schemes alongside Goemon, Ebisumaru, Yae and Sasuke. Explore towns, woods, mountains and mines, and fight turn-based battles with jutsu and specials.
 
@@ -32,10 +32,10 @@ Names use Konami's official English Goemon names (Goemon, Ebisumaru, Yae, Sasuke
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`, SHA-1 `337cbcbd185a74c6fd5b10823fda3dcf8dca30e4`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `BFEA37F2`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `02F7AEE4`.
 3. Keep the `.gbc` extension.
 
-**Download:** `goemon-tengu-en-1.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.3).
+**Download:** `goemon-tengu-en-1.4.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.4).
 
 **Debug leftovers and secrets**
 
@@ -43,7 +43,8 @@ The ROM holds an unused debug editor for story flags, treasure and money, plus t
 
 **Known issues**
 
-* Every message was drawn and checked in the emulator, but the later story, the last areas and the ending were not played through on screen. Please report anything odd there.
+* Not played through by hand. Every message and event was forced on screen in an emulator, but the later story, the last areas and the ending were not reached by play. Please report anything odd there.
+* Not tested on real hardware.
 * A few curtain signs in towns are stylised patterns and are left as drawn.
 
 **Technical notes (for the curious)**
@@ -54,6 +55,11 @@ The ROM holds an unused debug editor for story flags, treasure and money, plus t
 
 **Changelog**
 
+* **v1.4**:
+  * The present-day Shrine Woods name on the map popup and in the save box is now in English (it showed as garbled characters).
+  * The past-era "Where to go?" map prompt fits the save box.
+  * Stray tiles around the edge of one hideout room (out of view in normal play) are gone.
+  * Saves carry over; patch a clean original ROM again.
 * **v1.3**:
   * The signs in towns and buildings are now in English.
   * The capital O in menus no longer looks like a zero.
