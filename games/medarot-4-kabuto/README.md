@@ -1,4 +1,4 @@
-# Medarot 4: Kabuto Version (Game Boy Color) - AI English translation patch v1.0
+# Medarot 4: Kabuto Version (Game Boy Color) - AI English translation patch v1.0.1
 
 **Medarot 4: Kabuto Version** (メダロット4 カブトバージョン) is a 2001 *Medarot* (*Medabots*) RPG for the Game Boy Color, released only in Japan. Ikki (or whatever you name him) is back with his Medabot for another round of Robattles, contests and trouble from the Rubberrobo Gang. The Kuwagata version is patched separately ([Kuwagata page](../medarot-4-kuwagata/README.md)).
 
@@ -51,10 +51,10 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot 4 - Kabuto Version (Japan), CRC32 `C192A368`, SHA-1 `a62a00ee6095b3dcdf347fbb7c536b51976a109f`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `F51D0CB0`. The Medarot names edition's has CRC32 `A8B028C3`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `6062F88F`. The Medarot names edition's has CRC32 `E93B901B`.
 3. Keep the `.gbc` extension.
 
-**Download:** `medarot-4-kabuto-en-1.0.bps` (Medabots names) or `medarot-4-kabuto-en-medarot-names-1.0.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0).
+**Download:** `medarot-4-kabuto-en-1.0.1.bps` (Medabots names) or `medarot-4-kabuto-en-medarot-names-1.0.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.1).
 
 **Secrets and unused content**
 
@@ -64,13 +64,14 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 
 **Known issues**
 
-* The patch has not been tried on a real Game Boy. It was checked in emulators.
-* The story was not played from start to finish. Messages were displayed one by one, and menus, shops, battles and other screens were checked in the emulator, many of them opened directly.
+* Not tested on real hardware. It was checked in emulators.
+* Not played through by hand. Messages were displayed one by one, and menus, shops, battles and other screens were checked in the emulator, many of them opened directly.
 * A save made in the Japanese game works in the patched game, and names typed there still show in Japanese. Names typed in English may show wrong letters if you take the save back to the Japanese game.
-* Link play was tested between two emulated consoles running Kabuto and Kuwagata. Robattles were tested on this release; a part trade and giving a medal were tested on an earlier build of it. The Link Dark Robo mode was only started, not played to the end, and transfer from Medarot 3 was not tried.
+* Link play was tested between two emulated consoles running Kabuto and Kuwagata: Robattles, Link Dark Robo, a part trade and giving a medal. Transfer from Medarot 3 was not tried.
 
 **Changelog**
 
+* **v1.0.1**: fixes an empty text box after the "Guard" entry in Terms, blank keys the cursor could stop on in name entry (z now follows y, and & and é were added), long names running over the Road Race name plates, the money label on the paint screen, and & ' , : missing from your name in the ending. In Link Dark Robo and the Dark Robattle it restores the missing placement instruction and removes junk between messages and in the Armor view (the Dark Robattle status screen, garbled in 1.0, is now readable). Long names (such as names typed in Japanese) no longer push letters off the end of a line. The last Japanese lettering found (a fortune stall sign and two race words) is now English, and the artist card at the start is in black with the name in the same order as the staff roll. Patch a fresh copy of the Japanese ROM; saves carry over.
 * **v1.0**: first release.
 
 **Sources consulted**

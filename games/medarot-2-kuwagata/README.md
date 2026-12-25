@@ -1,4 +1,4 @@
-# Medarot 2: Kuwagata Version (Game Boy Color) - AI English translation patch v1.0
+# Medarot 2: Kuwagata Version (Game Boy Color) - AI English translation patch v1.0.1
 
 **Medarot 2: Kuwagata Version** (メダロット2 クワガタバージョン) is a 1999 *Medarot* (*Medabots*) RPG for the Game Boy Color, released only in Japan. Ikki (or whatever you name him) loves Medabots but doesn't own one, until an errand to buy curry ends with a Medal, a Medawatch and a Medabot of his own. From there you collect Parts and Medals, build your own Medabots and Robattle your way through the Rubberrobo Gang's schemes. The Kabuto version is patched separately ([Kabuto page](../medarot-2-kabuto/README.md)).
 
@@ -55,10 +55,10 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 **How to patch**
 
 1. Get your own copy of the original game. Japanese ROM: Medarot 2 - Kuwagata Version (Japan), CRC32 `5B8FFD37`, SHA-1 `48fc8c6e84c63ee47f5a2c5e99dc1666d6e9f496`.
-2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `777E102B`. The Medarot names edition's has CRC32 `20AAEF5B`.
+2. Apply one patch with Floating IPS, beat or ROM Patcher JS. The standard edition's patched ROM has CRC32 `6AD6E420`. The Medarot names edition's has CRC32 `82BB89A9`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB, twice the size of the original.
 
-**Download:** `medarot-2-kuwagata-en-1.0.bps` (Medabots names) or `medarot-2-kuwagata-en-medarot-names-1.0.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kuwagata-v1.0).
+**Download:** `medarot-2-kuwagata-en-1.0.1.bps` (Medabots names) or `medarot-2-kuwagata-en-medarot-names-1.0.1.bps` (Medarot names) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kuwagata-v1.0.1).
 
 **Secrets and unused content**
 
@@ -69,13 +69,23 @@ The two are otherwise the same translation. Pick one and apply it to the origina
 
 **Known issues**
 
-* The patch has not been tried on a real Game Boy. It was checked in emulators.
-* The story was not played from start to finish. Messages were displayed one by one, and menus, shops, battles and other screens were checked in the emulator, many of them opened directly.
+* Not tested on real hardware.
+* Not played through by hand.
+* Messages were displayed one by one, and menus, shops, battles and other screens were checked in the emulator, many of them opened directly.
 * Start a new game if you are coming from the Japanese game. A save made on the Japanese game stores names in Japanese, and they can show up scrambled in English.
-* Link play was tested between two emulated consoles running the same patched version: a casual Robattle, a Part trade, a Medal trade and closing the link. A serious Robattle and linking Kabuto with Kuwagata were not tested.
+* Link play was tested between two emulated consoles: casual and serious Robattles, a Part trade, a Medal trade, closing the link, and linking Kabuto with Kuwagata.
+* The data transfer from *Medarot* (1) or *Parts Collection* was not tried with those games. Its screens and help are translated.
 
 **Changelog**
 
+* **v1.0.1**: fixes to text that did not fit or was left behind. Your v1.0 save works; apply the new patch to the original ROM.
+    * Leg Part stats no longer leave letters behind when you scroll the list.
+    * On the Medaforce page, "Berserk" and "Support" no longer cover the slash and the number beside it.
+    * "Destruction" and "Hot-Blooded" now fit inside their boxes, and a stray mark in the Medal list is gone.
+    * The shop's Head, R. Arm, L. Arm and Legs headings no longer show leftover Japanese marks.
+    * The Part-grab screen after a serious link Robattle is now in English.
+    * A hint that read "Abutton" now reads "A button".
+    * In the Medabots names edition, dialogue now calls the games "Medabots 1" and "Medabots 2", as the title screen does.
 * **v1.0**: first release.
 
 **Sources consulted**
