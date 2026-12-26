@@ -1,4 +1,4 @@
-# Robot Poncots: Sun Version - Comic Bom Bom Special Version (Game Boy) - AI English translation patch v1.0.2
+# Robot Poncots: Sun Version - Comic Bom Bom Special Version (Game Boy) - AI English translation patch v1.0.3
 
 **Robot Poncots: Sun Version - Comic Bom Bom Special Version** (ロボットポンコッツ コミックボンボンスペシャルバージョン) is the Comic BomBom magazine's special edition of Red and Hudson Soft's robot-collecting RPG. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is built on the game released in the US as *Robopon Sun Version*, with its own story lines and robots, and it stayed in Japan.
 
@@ -43,19 +43,23 @@ The staff credits also hold three pages (Total Coordinator, Super Advisor and Sp
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), CRC32 `857B4019`, SHA-1 `aa59c7852897fb612dd20fc65aba64d1785fe5d2` (1 MB).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `94615099` and SHA-1 `60fb53f8c4c397194590229d890af5ed4aa6726d`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `D297DB31` and SHA-1 `a6a111aae1219b8dc25d7fcc823525af657b8bc9`.
 3. Keep the `.gb` extension.
 
 The game uses Hudson's HuC1 cartridge chip, so use an emulator that supports HuC1, such as mGBA. It is a Game Boy game with a Super Game Boy border; it has no Game Boy Color palette of its own.
 
-**Download:** `robopon-bombom-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2).
+**Download:** `robopon-bombom-en-1.0.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.3).
 
 **Known issues**
 
-* The story messages were checked one by one, not by playing the whole game from start to finish.
-* In battle, running away was not seen on screen, and catching was checked only by forcing the result.
-* GB KISS transfers, infrared and link battles need a second device and were not tested.
-* Tested in mGBA only, not on real hardware.
+* Names typed in the Japanese game show as other letters if you carry that save over to the patch.
+* Not tested on real hardware.
+* Not played through by hand.
+* Link play could not be tested. This edition's reception offers no link menu, and the debug menu's link battle waits forever in the Japanese original too.
+* GB KISS transfers and infrared were not tested.
+* In battle, we opened Run and the item target list. Level-up, a successful escape and using an item through to its result were not tested. We checked catching by forcing the result.
+* We could not open floors above B1, most reception options, the schedule panel, the job return report or the Lab 2 robot shop. We checked Set Time, the GB KISS menu, all three Sell lists, both name pages and all 12 star signs using emulator tests.
+* The story messages were checked one by one. The automated new-game playthrough reaches the lab in the first town.
 
 **Technical notes (for the curious)**
 
@@ -63,6 +67,18 @@ The game uses Hudson's HuC1 cartridge chip, so use an emulator that supports HuC
 * Some menu boxes are wider than in the original to fit English words.
 
 **Changelog**
+
+* **v1.0.3**: if you patched with an earlier version, apply v1.0.3 to a fresh copy of the original ROM. In-game saves still work.
+  * In battle, the "Which Robopon?" question is now split over two rows so it fits its box.
+  * The lab's upgrade question and upgrade message were garbled. Both now read correctly.
+  * Six-letter names now fit inside the lab's party list after an upgrade.
+  * The upgrade preview shows a colon after the new name. If the robot lacks energy, the panel says “Energy too low!”
+  * Five-letter software names keep the "v" before the version number (for example "WATERv2", not "WATER2").
+  * On the robot status page, the Move list no longer leaves old letters behind when it scrolls.
+  * The "Lv" mark on the Robopon list and in battle reads more clearly.
+  * A few debug menu messages and labels no longer show as stray letters.
+  * Trying to store your only Robopon now says "Can't store it!" (it said "Keep it!", which read like the Keep command).
+  * A few words reworded ("Def", "Dodge"), and one job report no longer loses its last period.
 
 * **v1.0.2**: fixes from a second review. If you patched with v1.0 or v1.0.1, apply v1.0.2 to a fresh copy of the original ROM. In-game saves still work.
   * The five badges and the Participation Certificate are announced by name instead of "Got Lamp!".

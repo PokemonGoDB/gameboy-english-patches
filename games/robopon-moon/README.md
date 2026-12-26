@@ -1,4 +1,4 @@
-# Robopon: Moon Version (Game Boy Color) - AI English translation patch v1.0.1
+# Robopon: Moon Version (Game Boy Color) - AI English translation patch v1.0.2
 
 **Robopon: Moon Version** (ロボットポンコッツ ムーンバージョン) is a 1999 robot-collecting RPG by Hudson Soft and Red. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is the third version of the game whose **Sun Version** was released in the US as *Robopon Sun Version*. Moon Version itself stayed in Japan.
 
@@ -39,18 +39,21 @@ The retail game has a button code for the developers' debug menu. On the title s
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Robot Ponkottsu - Moon Version (Japan), CRC32 `87A29030`, SHA-1 `7d6424bfecfeb17aee9f779dcb9bac47114730cd` (1 MB).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `CE27844A` and SHA-1 `386fb9854d8730c68db6e004ab6369901656789b`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `A8E00225` and SHA-1 `5530e7ce8c5e4f76432017c9033fad244ee00f6a`.
 3. Keep the `.gbc` extension.
 
 The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emulator that supports HuC3, such as mGBA.
 
-**Download:** `robopon-moon-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1).
+**Download:** `robopon-moon-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.2).
 
 **Known issues**
 
-* The story messages were checked one by one, not by playing the whole game from start to finish.
-* GB KISS transfers, infrared and link battles need a second device and were not tested.
-* Tested in mGBA and Gearboy only, not on real hardware.
+* Names typed in the Japanese game show as other letters if you carry that save over to the patch.
+* Not tested on real hardware.
+* Not played through by hand.
+* Link battles, trades and the link mode menus were tested on two emulated consoles. A GB KISS transfer over infrared was not tested.
+* We did not reach the single-player battle menus, magnet capture, level-up, Volt and gold messages in battle, the full elevator list, job dispatch and its area names, the job report or the status page with other software sets. Link battles were tested only partway through.
+* The story messages were checked one by one. The automated new-game test covers the opening and field menus. We also loaded a save from the previous patch.
 
 **Technical notes (for the curious)**
 
@@ -58,6 +61,20 @@ The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emula
 * Some menu boxes are wider than in the original to fit English words.
 
 **Changelog**
+
+* **v1.0.2**: if you patched with an earlier version, apply v1.0.2 to a fresh copy of the original ROM. In-game saves still work.
+  * In battle, the "Which Robopon?" question is now split over two rows so it fits its box.
+  * At the lab, the upgrade question is no longer hidden behind Yes and No, and the upgrade message is readable inside its box.
+  * Six-letter names now fit inside the lab's party list after an upgrade.
+  * The upgrade preview shows a colon after the new name. If the robot lacks energy, the panel says “Energy too low!”
+  * Five-letter software names keep the "v" before the version number (for example "WATERv2", not "WATER2").
+  * On the robot status page, the Move list no longer leaves old letters behind when it scrolls.
+  * The "Lv" mark on the Robopon list and in battle reads more clearly.
+  * The return time on the job screen no longer ends with a stray period.
+  * In the link battle stage menu, the names and descriptions now fit their boxes.
+  * The GB KISS menu says "Swap" so that the word fits its box.
+  * Link refusal messages and one job report no longer lose their last period, and one GB KISS line is reworded.
+  * The description of the REGULAR item no longer runs over the list below it.
 
 * **v1.0.1**: fixes from a second review. If you patched with v1.0, apply v1.0.1 to a fresh copy of the original ROM. In-game saves still work.
   * The level-up box in battle fits its frame (ATK, DEF and SPD).

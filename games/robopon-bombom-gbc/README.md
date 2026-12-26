@@ -1,4 +1,4 @@
-# Robot Poncots: Comic Bom Bom Special Version (Game Boy Color) - AI English translation patch v1.0.3
+# Robot Poncots: Comic Bom Bom Special Version (Game Boy Color) - AI English translation patch v1.0.4
 
 **Robot Poncots: Comic Bom Bom Special Version** (ロボットポンコッツ コミックボンボンスペシャルバージョン) is the Comic BomBom magazine's Game Boy Color edition of Hudson Soft and Red's robot-collecting RPG. You take over your grandfather's company, collect and upgrade Robopon, and battle your way up the island. It is built on **Moon Version**, with its own story lines, guests and place names, and it stayed in Japan.
 
@@ -46,18 +46,21 @@ The ROM also holds a Kodansha copyright line that the game loads but never shows
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 `4AA209CD`, SHA-1 `79d1eda07e792497506ff1494e5222db2a52702f` (1 MB).
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `2AAB438B` and SHA-1 `c9f54456e79eb6fa578fcfd7d5ed0c12379e0725`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, with CRC32 `EFB9D121` and SHA-1 `9f499a01c18e635f890d7c26c430a72a007fe3d0`.
 3. Keep the `.gbc` extension.
 
 The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emulator that supports HuC3, such as mGBA.
 
-**Download:** `robopon-bombom-gbc-en-1.0.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3).
+**Download:** `robopon-bombom-gbc-en-1.0.4.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.4).
 
 **Known issues**
 
-* The game was not played from start to finish.
-* GB KISS transfers with a partner, infrared and link battles need a second device and were not tested.
-* Tested in mGBA and Gearboy only, not on real hardware.
+* Names typed in the Japanese game show as other letters if you carry that save over to the patch.
+* Not tested on real hardware.
+* Not played through by hand.
+* Link battles, trades and the link mode menus were tested on two emulated consoles. A GB KISS transfer over infrared was not tested.
+* We did not reach the single-player battle menus, magnet capture, level-up, Volt and gold messages in battle, the full elevator list, job dispatch and its area names, the job report or the status page with other software sets. Link battles were tested only partway through.
+* The story messages were checked one by one. The automated new-game test covers the opening and field menus. We also loaded a save from the previous patch.
 
 **Technical notes (for the curious)**
 
@@ -65,6 +68,21 @@ The game uses Hudson's HuC3 cartridge chip (clock and infrared), so use an emula
 * Some menu boxes are wider than in the original to fit English words.
 
 **Changelog**
+
+* **v1.0.4**: if you patched with an earlier version, apply v1.0.4 to a fresh copy of the original ROM. In-game saves still work.
+  * The lab's upgrade question and upgrade message were garbled. Both now read correctly.
+  * In battle, the "Which Robopon?" question is now split over two rows so it fits its box.
+  * Six-letter names now fit inside the lab's party list after an upgrade.
+  * The upgrade preview shows a colon after the new name. If the robot lacks energy, the panel says “Energy too low!”
+  * Five-letter software names keep the "v" before the version number (for example "WATERv2", not "WATER2").
+  * On the robot status page, the Move list no longer leaves old letters behind when it scrolls.
+  * The "Lv" mark on the Robopon list and in battle reads more clearly.
+  * The return time on the job screen no longer ends with a stray period.
+  * In the link battle stage menu, the names and descriptions now fit their boxes.
+  * The GB KISS menu says "Swap" so that the word fits its box.
+  * Link refusal messages and one job report no longer lose their last period, and one GB KISS line is reworded.
+  * The description of the REGULAR item no longer runs over the list below it.
+  * A "Just a sec" message and a "Student" label no longer show as stray letters.
 
 * **v1.0.3**: matches the wording of the other Robopon patches. If you patched with an earlier version, apply v1.0.3 to a fresh copy of the original ROM. In-game saves still work.
   * Battle lines read more naturally ("NORI used / ELCMAGNET!", "Defiant now!", "Berserk").
