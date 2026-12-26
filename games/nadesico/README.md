@@ -1,8 +1,8 @@
-# Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color) - AI English translation patch v1.1
+# Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color) - AI English translation patch v1.2
 
 **Martian Successor Nadesico: Ruri Ruri Mahjong** (機動戦艦ナデシコ ルリルリ麻雀, *Kidou Senkan Nadesico - Ruri Ruri Mahjong*) is King Records' 1999 Game Boy Color mahjong game based on the anime, released only in Japan. A New Captain Contest turns into a shipwide mahjong tournament, and Captain Yurika Misumaru has to tour the Nadesico, chat with the crew and win enough stars to keep her seat. It also has free and link play, a trading card corner and the Naze Nani Nadesico mahjong lessons.
 
-> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+> **Please read:** this translation was made **with AI** (Claude and Codex), as a hobby project. I make the release decisions. Nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
 Each picture shows the original game on the left and the patched game on the right.
 
@@ -25,12 +25,15 @@ Each picture shows the original game on the left and the patched game on the rig
 
 Names follow the official English release of the anime (Yurika Misumaru, Ruri Hoshino, Inez Fressange and so on).
 
+Seven staff names in the credits have unconfirmed readings. We used Kaita Hamamoto (浜本塊太), Ryo Nakaji (中路亮), Shinji Tachikawa (立川伸治), Jin Murakami (村神仁), Masayasu Hirotomi (広富正康), Satoru Higashida (東田悟) and Toshinobu Kondo (近藤敏信).
+
 **How it was made: AI translation, independent checks, human decisions**
 
 * Claude wrote the English from the Japanese in the ROM, built the variable-width font and redrew the artwork.
+* Codex also fixed layout, the Game Over sprite and an unused diagnostic for v1.2.
 * The English title lettering was drawn with OpenAI's Codex, following the Japanese original.
 * Independent reviewers checked the text against the Japanese and the screens side by side, and their fixes were applied.
-* Automatic checks ran every line and every choice option in the game's own script engine, checked that every line fits its box, and played the story from a new game to the ending.
+* Automatic checks ran every line and every choice option in the game's own script engine, checked that every line fits its box, and played the tournament from a new game. Separate scripts checked both endings.
 * The judgement calls were put on a decision page with screenshots, and I decided each one.
 
 **Secrets and unused content**
@@ -38,7 +41,7 @@ Names follow the official English release of the anime (Yurika Misumaru, Ruri Ho
 The whole ROM was searched for debug menus, cheat codes, sound tests and cut content. The text in all of them is translated.
 
 * **Developer menu.** Under "Stars", a developer menu can view every character's stars and luck and change their luck. The retail game keeps it switched off.
-* **Test Mode.** A hidden ninth title menu item that nothing in the game turns on. It plays the staff credits.
+* **Test Mode.** A hidden eighth title menu item that nothing in the game turns on. It plays the staff credits.
 * **Match skipper.** A developers' switch that asks before each story match whether to count it as a win, loss or draw.
 * The optional **Debug Edition** below turns on all three. After the opening it asks whether to play mahjong; choose "Don't play mahjong" to skip the story matches.
 * **Unused content:** a sound test screen with a grumbling note from a developer, a debug status screen, and a strip mahjong joke that no path in the game reaches. All are left unreachable.
@@ -46,21 +49,32 @@ The whole ROM was searched for debug menus, cheat codes, sound tests and cut con
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Kidou Senkan Nadesico - Ruri Ruri Mahjong (Japan), CRC32 `6427CD7A`, SHA-1 `7f3f408f3835bc8aa9312ba76374436bfbe136fe`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `AC7C5E38` and SHA-1 `dd82837737ad7ec37bf3bea0d6f6f863ec4a4c3e`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `43A0FCC6` and SHA-1 `5e64acf05a440e85ea70112a75de78ce32dd4a54`.
 3. Keep the `.gbc` extension. The game only runs on a Game Boy Color.
 
-The optional Debug Edition is the same English game with the developers' menus and match skipper switched on. Apply it to the original Japanese ROM instead of the main patch, not on top of it. Its patched ROM has CRC32 `2A0B2EC7` and SHA-1 `4306265403ed5f6f360e615bd6a89892734d0b70`.
+The optional Debug Edition is the same English game with the developers' menus and match skipper switched on. Apply it to the original Japanese ROM instead of the main patch, not on top of it. Its patched ROM has CRC32 `E5E5DADD` and SHA-1 `86f885cffc12aa1e0a4d1cd61e38a913534206b6`.
 
-**Download:** `nadesico-en-1.1.bps` and the optional Debug Edition `nadesico-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1).
+**[Download the v1.2 patches](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2)**
 
-**Known issues**
+* Standard edition `nadesico-en-1.2.bps`
+* Debug Edition `nadesico-en-debug-1.2.bps`
 
-* The automated runs to the ending counted the story matches as wins. Matches were played in separate checks, not a whole tournament from start to finish.
-* Link play was checked only up to the screens before two consoles connect.
-* The sound test screen, the Big Bath sign, one sob effect and the lesson's grade stamps were not seen on screen.
-* The patch has not been tried on real hardware.
+**Testing**
+
+* Scripted matches covered free play and the tournament. The ending checks used the developers' match shortcut or started directly at the ending.
+* Emulated cable matches paired English with both English and Japanese. All six Pocket Printer cards matched the Japanese printouts.
+* Not played through by hand.
+* Not tested on real hardware.
 
 **Changelog**
+
+* **v1.2** for both editions
+  * In Debug Edition, the subtitle stays visible when Continue and Test Mode appear together.
+  * Restored spaces after button prompts in 24 conversations.
+  * One button press now advances Harumi’s challenge after you tell her “Not really...”.
+  * The developer menu now shows event progress in three pages of 20 values each.
+  * “The End” appears below the Game Over lettering. The original Japanese sprites used to cover it.
+  * Translated the missing module message and put long place names on their own line in an unused developer script.
 
 * **v1.1**: both editions.
   * The row of red "T"s along the bottom of every winning-hand panel is gone.
