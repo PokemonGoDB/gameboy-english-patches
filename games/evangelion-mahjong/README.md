@@ -1,4 +1,4 @@
-# Evangelion: Mahjong Instrumentality Project (Game Boy Color) - AI English translation patch v1.0.2
+# Evangelion: Mahjong Instrumentality Project (Game Boy Color) - AI English translation patch v1.0.3
 
 **Neon Genesis Evangelion: Mahjong Instrumentality Project** (新世紀エヴァンゲリオン 麻雀補完計画, *Shinseiki Evangelion: Mahjong Hokan Keikaku*) is a Game Boy Color mahjong game released only in Japan. Shinji wants Gendo to come to class observation day, Gendo is too busy playing mahjong, and Asuka drags Shinji off to train and beat him. It has a story mode, free matches, link matches, a 13-Angel Gauntlet and a trading card album. I know of no earlier English patch.
 
@@ -25,6 +25,7 @@ The codes are GameShark codes.
 * **Debug menu:** `0100F2D5`, then pick 13-Angel Gauntlet and a character. It can view and change the hidden luck values, open the CG viewer (openings, faces, endings, stills and the card album) and turn on text skip.
 * **Test Mode (sound test):** `01011BD5` adds it to the main menu. A plays the next music track, B the next sound effect, Select the next voice sample, and all four buttons reset.
 * **Soft reset:** A + B + Start + Select.
+* **Stars** is hidden in Adventure. At the command menu, set RAM address `D513` to 1 and refresh the menu by setting `C021–C023` to `00 09 00`. Selecting Stars displays “Module not found.” The original game lacks the script it tries to load.
 * **Unused:** one palindrome line for every character (*shinbunshi*, "newspaper", now "kayak") that the game never asks for, and System and Debug entries for the story menu that no code uses.
 
 **How it was made: AI translation, independent checks, human decisions**
@@ -33,9 +34,11 @@ The codes are GameShark codes.
 * The English title lettering was drawn with OpenAI's Codex, asked to stay close to the Japanese art.
 * An independent Claude reviewer checked the screens and the English, and its findings were fixed.
 * The judgement calls were shown with screenshots and decided by hand.
+* Codex tested and fixed display issues for v1.0.3. A separate Codex review checked the English and alignment across 979 pairs of screenshots.
 
 **Changelog**
 
+* **v1.0.3** fixes the monochrome Game Boy warning, translates the studio name at startup and keeps the entire heading visible when Continue and Test Mode appear together. The Gauntlet finale now reads “Air / My Purest Heart for You”, and equal-length numbers line up in the debug luck tables. All three Pocket Printer cards have English copyright lines. The hidden Stars command displays its error in English.
 * **v1.0.2**: small polish from a second review. The capital Y in hand names no longer looks like a T, score ranks are one word (Mangan), staff roll lines are evenly spaced and clear of the pictures, the title screen copyright lines keep the original lettering, and several lines read better (Shinji now calls Gendo "Father" throughout).
 * **v1.0.1**: the "Chi" call menu was garbled, and the chombo (false win) result was still in Japanese. Both are fixed. Found by testing a link match between two emulated consoles.
 * **v1.0**: first release.
@@ -70,18 +73,33 @@ The codes are GameShark codes.
 
    ![Rule settings](images/07-rules.png)
 
+8. Main menu with Continue and Test Mode
+
+   ![All eight entries fit below the heading](images/08-full-menu.png)
+
+9. Monochrome Game Boy warning
+
+   ![Game Boy Color requirement](images/09-warning.png)
+
+10. Hidden Stars command
+
+    ![Missing module message](images/10-stars.png)
+
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan), CRC32 `5337FF55`, SHA-1 `f9b048c7c18148197ad82ec9dec65ce124d663e1`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `D50DA90D` (SHA-1 `9396a465b4a977fee06607a22748a0cb15a6a0c3`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `F74634D3` (SHA-1 `b36f48e323835722065b906575838710ca1acbde`).
 3. Keep the `.gbc` extension. The patched ROM is 4 MB (the original is 2 MB).
 
-**Download:** `evangelion-mahjong-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2). If you patched with an earlier version, patch your original ROM again with this one.
+**Download:** `evangelion-mahjong-en-1.0.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3). If you patched with an earlier version, patch your original ROM again with this one.
 
-**Known issues**
+**Testing and known issues**
 
-* It hasn't been played start to finish by a person. Many scenes were reached by forcing them in the emulator.
-* Link play was tested between two emulated consoles over several hands, not on real cables. One late hand stopped responding, and the Japanese game did the same at the same point.
-* Printing on a Pocket Printer wasn't tested.
-* It hasn't been tried on real hardware.
-* If you find leftover Japanese, cut-off text or a crash, please say where it happened.
+Not tested on real hardware.
+Not played through by hand.
+
+Scripted emulator runs covered all modes. Some late scenes, alternate branches and debug menus required forced game states. Both types of v1.0.2 save resumed in v1.0.3.
+
+SameBoy printed all three cards and ran link matches with two Japanese copies, two English copies and one of each. A late hand stalled in both languages during earlier testing. That stall did not recur in these runs.
+
+If you find leftover Japanese, cut-off text or a crash, please say where it happened.
