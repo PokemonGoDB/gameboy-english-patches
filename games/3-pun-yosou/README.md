@@ -1,8 +1,14 @@
-# 3-pun Yosou: Umaban Club (Game Boy) - AI English translation patch v1.1
+# 3-pun Yosou: Umaban Club (Game Boy) - AI English translation patch v1.2
 
 **3-pun Yosou: Umaban Club** (3分予想 馬番倶楽部, "three-minute forecast: horse number club") is a 1992 Game Boy horse-racing tool by Hect, released only in Japan. You enter a race's popularity index or win odds, say which horses you want to bet on or leave out, and it lists the quinella combinations to back. It is a betting helper, not a racing game.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to use it. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+**New in v1.2**
+
+The hand cursor now leaves two pixels of space before the selected text. When you open **Results / Finish**, the previous question disappears completely.
+
+**Warning** — Pressing A+B+Start+Select together erases all saved races in both the Japanese game and the English patch.
 
 ![Title screen, original and English](images/01-title.png)
 
@@ -12,7 +18,7 @@
 
 ![Number of horses and popularity index entry, original and English](images/04-entry.png)
 
-![Forecast and your picks, original and English](images/05-results.png)
+![Results menu, forecast and your picks, original and English](images/05-results.png)
 
 ![Saved race list, original and English](images/06-saved.png)
 
@@ -37,21 +43,25 @@ Choose **Manage Data**, then **New Entry**, and pick **Popularity** (popularity 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM. Japanese ROM: 3-pun Yosou - Umaban Club (Japan), CRC32 `CAFE0D2B`, SHA-1 `76643f3f3481f7e515a24482779870862dd8b373`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `5FFB8137`.
+2. Apply the patch to the original Japanese ROM with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `FA9887D2`.
 3. Keep the `.gb` extension. The patched ROM is the same size as the original (64 KB) and uses the same MBC2 mapper with battery save.
 
-The save format is unchanged.
+The save format is unchanged. The v1.2 save check loaded all 12 races from a v1.1 save and verified the forecasts and picks.
 
-**Download:** `3-pun-yosou-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.1).
+**Download:** `3-pun-yosou-en-v1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.2).
 
 **Secrets**
 
-* No debug menu, sound test or cheat code was found. Pressing A, B, Start and Select together resets the game.
+* No debug menu, sound test or cheat code was found.
 * One unused prompt, "Which data?", is left in the game and never shown.
 
-**Known issues**
+**Testing**
 
-* The patch has not been tried on real hardware.
+Scripted PyBoy runs covered all 11 tracks, both entry modes, every saved race and erase prompt, and what happens when you add a 13th race. The oldest race drops off the list. A separate Codex review compared the Japanese game with both English versions.
+
+Not tested on real hardware.
+
+Not played through by hand.
 
 **Technical notes (for the curious)**
 
@@ -61,8 +71,9 @@ The save format is unchanged.
 
 **Changelog**
 
-* **v1.1**: the title of the popularity entry screen is now "Popularity" (it was "Popularity Index"), so it no longer runs into its frame. Saved data carries over.
-* **v1.0**: first release.
+* **v1.2** adds space after the cursor and clears the question behind the Results / Finish menu.
+* **v1.1** shortened "Popularity Index" to "Popularity" so the heading fits inside its frame.
+* **v1.0** was the first release.
 
 **Sources consulted**
 
