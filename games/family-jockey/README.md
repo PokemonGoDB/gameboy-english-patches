@@ -1,4 +1,4 @@
-# Family Jockey (Game Boy) - AI English translation patch v1.0
+# Family Jockey (Game Boy) - AI English translation patch v1.1
 
 **Family Jockey** (ファミリージョッキー) is Namcot's 1991 Game Boy horse racing game. You pick a horse and ride it race by race, or play the family game, where you also bet on the result. Two Game Boys can race each other over the link cable. It was released only in Japan. I know of no earlier English patch.
 
@@ -32,7 +32,8 @@ I found no debug menu, sound test or level select.
 
 **Changelog**
 
-* **v1.0**: first release.
+* **v1.1** fixes a missing row of pixels on the winner’s name in PyBoy. Codex made and tested this change.
+* **v1.0** was the first release.
 
 **Images** (original on the left, English on the right)
 
@@ -75,14 +76,16 @@ I found no debug menu, sound test or level select.
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Family Jockey (Japan), CRC32 `D6EF1450`, SHA-1 `e463999d178489e050504298f4a3ffe30b48494a`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `53CA4B03` (SHA-1 `2dfddfe2ca6b50c9ab566b7e3dfbb583990a209f`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `03F02655` (SHA-1 `fddfa460a569efea55e37cfad857711eeb8e03a5`).
 3. The patched ROM is 256 KB (the original is 128 KB).
 
-**Download:** `family-jockey-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.0).
+**Download** [`family-jockey-en-v1.1.bps`](https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/family-jockey-v1.1/family-jockey-en-v1.1.bps) from the [v1.1 release](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. The winner screen was reached by editing the game's memory.
-* It hasn't been tried on real hardware.
+* Not played through by hand.
+* Not tested on real hardware.
+* The scripted tests used memory edits for the winner screen and trophy combinations.
+* For matching bettor names, use the English patch on both Game Boys. The original Japanese game reads the same character numbers as kana.
 * In a two-player race, the two Game Boys can show different names for the same computer horse. The Japanese game does the same.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
