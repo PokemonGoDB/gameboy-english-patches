@@ -1,4 +1,4 @@
-# Chibi Maruko-chan: Operation Allowance! (Game Boy) - AI English translation patch v1.0
+# Chibi Maruko-chan: Operation Allowance! (Game Boy) - AI English translation patch v1.0.1
 
 **Chibi Maruko-chan: Okozukai Daisakusen!** (ちびまる子ちゃん おこづかい大作戦！) is Takara's 1990 game based on Momoko Sakura's manga and anime, released only in Japan. Maruko has a long list of things she wants and not nearly enough allowance. Walk around town, beat family and friends at rock-paper-scissors and mini games, try the lottery, and save up enough to buy everything on the list. Two players can link up.
 
@@ -8,7 +8,7 @@
 
 ![A game with Grandpa, rock-paper-scissors and the menus](images/01-play.png)
 
-![Things on Maruko's wish list, and the department store](images/02-town.png)
+![The first deposit, a two-player savings notice and the price of the Laughing Bag](images/02-town.png)
 
 **What's translated**
 
@@ -30,14 +30,17 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Chibi Maruko-chan - Okozukai Daisakusen! (Japan), CRC32 `EAB175FF`, SHA-1 `1b6838b9711ecbc6c09606da53d53309593103b2`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `ADE5121A`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `81150A87`.
 
-**Download:** `chibi-maruko-okozukai-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chibi-maruko-okozukai-v1.0).
+**Download:** `chibi-maruko-okozukai-en-v1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chibi-maruko-okozukai-v1.0.1).
 
-**Known issues**
+**Testing**
 
-* The game has not been played from start to finish with the patch. Screens and the script were checked in an emulator, partly by jumping to them.
-* Two-player mode was tested between two emulated Game Boys, not on real hardware.
+Scripted runs in PyBoy covered all 118 messages and all six ending paths. The first deposit was tested from power-on using only button presses. Some purchases, rare events and endings used preset funds or game states. Two linked SameBoy emulators tested the two-player mode. A separate Codex review confirmed all three fixes.
+
+Not tested on real hardware.
+
+Not played through by hand.
 
 **Technical notes (for the curious)**
 
@@ -46,4 +49,5 @@
 
 **Changelog**
 
-* **v1.0**: first release.
+* **v1.0.1** fixes the savings total on the first deposit before opening Status, keeps townspeople from covering messages and lines up prices with “yen” in the department store.
+* **v1.0** was the first release.
