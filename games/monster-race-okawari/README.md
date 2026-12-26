@@ -1,8 +1,21 @@
-# Monster Race Okawari (Game Boy) - AI English translation patch v1.0.1
+# Monster Race Okawari (Game Boy) - AI English translation patch v1.0.2
 
 **Monster Race Okawari** (もんすたあ★レース おかわり) is Koei's 1998 sequel to Monster Race, a monster-raising racing game for the Game Boy, with Super Game Boy support, released only in Japan. You collect monsters, level them up, mix them into new kinds and race them in cups. I know of no earlier English patch.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+
+**New in v1.0.2**
+
+* Messages keep the letters behind them intact when you confirm a name or use an item.
+* Changing case and paging through Stats and Species clear the old letters before drawing the new ones.
+  This also protects the Start menu when you return from the item list.
+* Using one of several copies of an item no longer scrambles the bag while it reappears.
+* The name cursor skips empty rows. The open box after Z enters a space. Press Select to change case,
+  B to delete a letter and Start to jump to ED. B now deletes letters correctly on monsters you receive
+  during the story. If a default name is longer than six letters, the first letter you type
+  replaces it. Press B on an empty field to restore the original name.
+
+Saves from the v1.0 and v1.0.1 English patches still work.
 
 **New in v1.0.1**
 
@@ -14,8 +27,6 @@
 * Three messages that drew as garbled characters are fixed.
 * The garbled Start menu, the town name on the map label and the habitat box that read over its edge are fixed.
 * The hidden sound test is now listed under Secrets.
-
-A save from v1.0 carries on working.
 
 **What's translated**
 
@@ -40,7 +51,7 @@ The monsters have no official English names. Names shared with the first game ar
 
 **How it was made: AI translation, independent checks, human decisions**
 
-* Claude did the reverse engineering and the hacking, and wrote the script from the Japanese in the ROM. The patch adds a variable-width text renderer and moves the text into new space.
+* Claude did the reverse engineering and the hacking, and wrote the script from the Japanese in the ROM. Codex fixed menu rendering and name entry in v1.0.2. The patch adds a variable-width text renderer and moves the text into new space.
 * The title logo and the border logo were redrawn with OpenAI's Codex, asked to stay close to the Japanese logo.
 * Independent Claude reviewers checked the translation and the screens against the Japanese, and their findings were fixed.
 * The judgement calls (names and the logos) were shown with screenshots and decided by hand.
@@ -86,17 +97,18 @@ The monsters have no official English names. Names shared with the first game ar
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Monster Race Okawari (Japan) (SGB Enhanced), CRC32 `BD3039E5`, SHA-1 `a566012977dbcede8066c06e445b6a346d158e53`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `0769233C` (SHA-1 `f03acfd0e6ac9573f10b3060c3c5a26dc613e273`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `4FE62D81` (SHA-1 `c386c192d6f47b54604641b7e01f7d353a1a58e6`).
 3. Start a new game (a save from the Japanese ROM does not work, see Known issues). Keep the `.gb` extension. The patched ROM is 1 MB with an MBC5 cartridge type (the original is 512 KB, MBC1).
 
-**Download:** `monster-race-okawari-en-v1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1).
+**Download:** `monster-race-okawari-en-v1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.2).
 
 **Known issues**
 
 * **Start a new game.** A save made with the Japanese ROM does not work with the patch: its names show as wrong text and the game can crash. Use a new save file.
 * Not tested on real hardware.
 * Not played through by hand.
-* Later towns, the cups, shops and most dialogue were shown on screen by forcing them in the emulator. Link cable
-  play (trading, racing and mixing) was run on two linked emulators, and photo printing on an emulated Game Boy
-  Printer.
+* Scripted play from a new game covered the first 90 minutes in both languages, through the Morrison Cup
+  and into Su Town. Separate emulator tests opened later scenes, races, menus, dialogue and the ending
+  directly. Trading, racing and mixing ran on two linked emulators. Photo printing used an emulated
+  Game Boy Printer.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
