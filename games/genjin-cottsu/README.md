@@ -1,4 +1,4 @@
-# Genjin Cottu (Game Boy) - AI English translation patch v1.0
+# Genjin Cottu (Game Boy) - AI English translation patch v1.0.1
 
 **Genjin Cottu** (原人コッツ, *Genjin Cottsu*) is B-AI's 1995 Game Boy platformer about a young caveman who sets out to bring rhythm back to his island by winning six legendary instruments. It was released only in Japan and supports the Super Game Boy. I know of no earlier English patch.
 
@@ -21,6 +21,7 @@ The staff roll, status bar and stage screens were already in English.
 
 **Secrets**
 
+* **Note shot.** With at least ten notes, roll from Down through Down-Right to Right and press A. Reverse the direction to fire left. Each shot costs ten notes.
 * **Soft reset:** hold A+B+SELECT+START.
 * **Two players:** on a Super Game Boy, START on the title screen opens a one or two player choice.
 * The ROM holds text for an unused password screen and an unused character select.
@@ -31,9 +32,11 @@ The staff roll, status bar and stage screens were already in English.
 * Claude did the reverse engineering, the hacking and the translation. Codex drew the English logos and the contest banner.
 * An independent Claude reviewer checked the screens, the English and the patch in an emulator and debugger.
 * The judgement calls were shown with screenshots and decided by hand.
+* Codex fixed two spacing issues in v1.0.1. A separate Codex review checked the patch and compared 310 pairs of Japanese and English screenshots.
 
 **Changelog**
 
+* **v1.0.1** adds a one-pixel gap between © and B-AI on both title screen lines and between the musical note and the counter in boss contests.
 * **v1.0**: first release.
 
 **Images** (original on the left, English on the right)
@@ -73,13 +76,18 @@ The staff roll, status bar and stage screens were already in English.
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM. Japanese ROM: Genjin Cottsu (Japan), CRC32 `95E8FCB1`, SHA-1 `70e3cd1df16fbff644c32f588bf80a116b043bb2`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `3F6FA2FA` (SHA-1 `e97318e4177c3ebee6088a979139ae64cc0db652`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `F2C08684` (SHA-1 `98a44820b0d0d5cb49dd795b873195640ebd1df9`).
 
-**Download:** `genjin-cottsu-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0).
+**Download:** `genjin-cottsu-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0.1).
 
-**Known issues**
+**Testing and timing**
 
-* It hasn't been played start to finish by a person. Later stages and the ending were reached with save states and by setting memory in the emulator.
-* It hasn't been tried on real hardware, and the sound wasn't checked by ear.
-* Three of the longer intro pages take under half a second more to appear than in Japanese.
-* If you find leftover Japanese, broken graphics or a crash, please say where it happened.
+Scripted emulator runs cleared all 24 stages, six bosses and 12 Skill Contest levels with button inputs. Additional tests used memory settings to check rare outcomes and score thresholds. Super Game Boy tests covered both player modes and Contest. Digital audio matched v1.0 in all three runs. There was no listening test.
+
+Two intro pages and one elder dialogue page take up to 25 frames longer to appear than in Japanese. The last intro page stays up for 55 frames after the last letter appears, compared with 100 frames in Japanese.
+
+Not tested on real hardware.
+
+Not played through by hand.
+
+If you find leftover Japanese, broken graphics or a crash, please say where it happened.
