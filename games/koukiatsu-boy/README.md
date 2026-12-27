@@ -1,4 +1,4 @@
-# Koukiatsu Boy (Game Boy) - AI English translation patch v1.0
+# Koukiatsu Boy (Game Boy) - AI English translation patch v1.1
 
 **High Pressure Boy** (高気圧ボーイ, Koukiatsu Boy) is Konami's 1998 monster-battling game for the Game Boy, with Super Game Boy support, released only in Japan. The Low Pressure Army has covered the land in clouds, and High Pressure Boy sets out with a team of weather monsters to clear them away.
 
@@ -18,6 +18,12 @@
 
 ![Super Game Boy border, original and English](images/07-super-game-boy.png)
 
+![Third battle lesson, original and English](images/08-tutorial.png)
+
+**Changes in v1.1**
+
+The third battle lesson could leave a second arrow beside “loses!” when you pressed A. The line now breaks after “Under 1000,” so the arrow clears as the explanation continues. The wording, button prompts, artwork and save format are unchanged.
+
 **What's translated**
 
 * The title screen, the Super Game Boy border logo and the "The End" card.
@@ -31,16 +37,18 @@ There is no official English release of this game, so the English names are new.
 
 * Claude translated the game. The title screen and border logo were redrawn from the originals by a second AI model (Codex).
 * An independent reviewer checked the English against the Japanese and the screens against the originals.
-* Every dialogue message was rendered in the game's text box. Some screens were reached by forcing the game into them. Nobody has played it through from start to finish, and real hardware is untested.
+* Codex fixed the tutorial layout and verified the result at all 40 points in the arrow’s blink cycle. Scripted emulator runs reached the ending and credits in both languages. Separate checks used forced selections to display every dialogue entry, all seven party pages and every monster and card description.
+* Not tested on real hardware.
+* Not played through by hand.
 * The title screen, border logo, "The End" card and names were put on a decision page with screenshots, and I approved them by hand.
 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM. Japanese ROM: Koukiatsu Boy (Japan), CRC32 `53FF8041`, SHA-1 `f7f5b71a8d3b393b0507eee75fbdaea7006f945f`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `67FC4D52`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `DC1F7E45` and its SHA-1 is `40d20741dda0814253880392a9c95d9b2be5e5dd`.
 3. Keep the `.gb` extension. The patched ROM is larger (1 MB instead of 512 KB) and uses the same MBC1 mapper.
 
-**Download:** `koukiatsu-boy-en-v1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.0).
+**Download:** `koukiatsu-boy-en-v1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.1).
 
 **Secrets**
 
