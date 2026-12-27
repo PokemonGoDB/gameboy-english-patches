@@ -1,4 +1,4 @@
-# Soul Getter: After-School Adventure RPG (Game Boy Color) - AI English translation patch v1.0
+# Soul Getter: After-School Adventure RPG (Game Boy Color) - AI English translation patch v1.1
 
 **Soul Getter** (ソウルゲッター 放課後冒険RPG) is Microcabin's 2000 Game Boy Color RPG, released only in Japan. A school child finds a magic pendant, collects Souls to make spells for it, and is drawn into the return of the Dark King. It also runs on the original Game Boy. An earlier fan patch (MageCraft, v0.10, 2000) was never finished; nothing was taken from it.
 
@@ -13,6 +13,7 @@
 
 **Good to know**
 
+* **Upgrading from v1.0?** You can keep your Adventure Log. Back up your battery save, apply v1.1 to a clean Japanese ROM and give the new ROM the same filename as your old English ROM. Start the game normally and choose **Continue**. Avoid loading an emulator save state taken during the crash.
 * Saves from the Japanese version load, and keep their Japanese names.
 * Hero names can be up to 5 letters.
 
@@ -24,7 +25,7 @@
 
 * Claude did the reverse engineering, the translation and the hacking.
 * Independent Claude reviewers checked the English against the Japanese and tested the patch in an emulator. Their findings were fixed.
-* The title logo was drawn by OpenAI's Codex from the original.
+* OpenAI's Codex redrew the title logo from the original and fixed the pendant crash in v1.1.
 
 **Images** (Japanese on the left, English on the right)
 
@@ -56,11 +57,11 @@
 
 Japanese ROM: Soul Getter - Houkago Bouken RPG (Japan), CRC32 `3FFCD45B` (SHA-1 `ded83fde342a5dc9e56cdbb91acad2cd5f4ac754`), 2097152 bytes.
 
-Apply the BPS file to it with Floating IPS, beat or [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). The result should be CRC32 `A43F23C3` (SHA-1 `2c213bab1a2bf1de95f0deffbc781c232f3dc728`) and 4 MB. Keep the .gbc extension.
+Apply the BPS file to it with Floating IPS, beat or [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). The result should be CRC32 `56BD480B` (SHA-1 `3f4aa2bbf5e3fb346f7d23cc88d7dacb385fe75a`) and 4 MB. Keep the .gbc extension.
 
 You must provide your own copy of the original Japanese game.
 
-**Download:** `soul-getter-en-v1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.0).
+**Download:** `soul-getter-en-v1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.1).
 
 **Known issues**
 
@@ -69,4 +70,5 @@ You must provide your own copy of the original Japanese game.
 
 **Changelog**
 
-* **v1.0**: first release.
+* **v1.1** fixes a crash when the game displays a completed spell, first encountered after setting both Water Souls in the Water Dragon pendant. The save format is unchanged.
+* **v1.0** was the first English release.
