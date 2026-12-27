@@ -1,8 +1,8 @@
-# Game Boy Wars Turbo (Game Boy) - AI English translation patch v1.1
+# Game Boy Wars Turbo (Game Boy) - AI English translation patch v1.2
 
 **Game Boy Wars Turbo** (ゲームボーイウォーズTURBO) is Hudson's 1997 turn-based war game for the Game Boy, with Super Game Boy support, released only in Japan. The Red Star and White Moon armies build units from their factories and fight over cities, airports and ports, with the computer or another player in charge of either side.
 
-> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+> **Please read:** this translation was made **with AI** (Claude and Codex), as a hobby project. I chose the names, wording and title art for the original release. Nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
 ![Title screen, original and English](images/title.png)
 
@@ -12,7 +12,7 @@
 
 ![Building a unit and checking a factory, original and English](images/03-build.png)
 
-![A battle message and the command menu, original and English](images/04-battle.png)
+![A battle message, command menu and selected unit, original and English](images/04-battle.png)
 
 ![The battle report, original and English](images/05-report.png)
 
@@ -29,6 +29,7 @@
 
 **How it was made: AI translation, independent checks, human decisions**
 
+* Codex rechecked the screens and adjusted the save prompts, menu lettering and unit selector for v1.2.
 * Claude wrote the English from the Japanese in the ROM and drew the new title logo and artwork.
 * The Japanese and English screens were captured side by side, and an independent reviewer checked them. Its fixes were applied.
 * The judgement calls (the logo, names, abbreviations and wording) were put on a decision page with screenshots, and I decided each one.
@@ -36,10 +37,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Game Boy Wars Turbo (Japan), CRC32 `94563424`, SHA-1 `27121450bee04790e7a0d8a08086ad42302f17e9`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `23C885BF`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `F51A5DD5`.
 3. Keep the `.gb` extension. The patched ROM is the same size as the original (512 KB).
 
-**Download:** `game-boy-wars-turbo-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.1).
+[Download the v1.2 patch](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.2) (`game-boy-wars-turbo-en-1.2.bps`).
 
 **Secrets**
 
@@ -48,14 +49,16 @@
 * The game has "this record will be erased" warnings that normal saving never seems to show. They are translated anyway.
 * No debug menu, sound test or other cheat code turned up.
 
-**Known issues**
+**Testing**
 
-* The two campaign endings were checked by starting them directly, not by playing a whole campaign through.
-* Super Game Boy mode was checked in an emulator from the title to a victory and through both endings, but not on the battle report.
-* The patch has not been tried on real hardware.
+* Automated emulator runs covered all 102 campaign map entries, every unit and weapon, and both endings. The tests set campaign progress in memory to reach late maps and results.
+* Super Game Boy emulator checks included the unit list, saving and the battle report.
+* Not tested on real hardware.
+* Not played through by hand.
 
 **Changelog**
 
+* **v1.2** moves the animated markers below the selected unit so they no longer hide its name or numbers. It removes a gray square after BACK on the victory screen, centers the save prompts and evens out the borders around REFILL, SUPPLY and ATTACK.
 * **v1.1**: the sound effect in the Red Star campaign ending, which v1.0 left in Japanese, now reads CLANG!
 * **v1.0**: first release.
 
