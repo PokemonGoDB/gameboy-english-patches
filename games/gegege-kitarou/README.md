@@ -1,4 +1,4 @@
-# GeGeGe no Kitaro: The Yokai Creator Appears! (Game Boy) - AI English translation patch v1.0.1
+# GeGeGe no Kitaro: The Yokai Creator Appears! (Game Boy) - AI English translation patch v1.0.2
 
 **GeGeGe no Kitaro: The Yokai Creator Appears!** (ゲゲゲの鬼太郎 妖怪創造主現る!) is a 1996 Game Boy role-playing game by Bandai, based on Shigeru Mizuki's manga and Toei's anime. Kitaro battles other yokai and recruits them to fight beside him. It was released only in Japan. I know of no earlier English patch.
 
@@ -29,11 +29,13 @@
 **How it was made: AI translation, independent checks, human decisions**
 
 * Claude did the reverse engineering and the hacking, and wrote the script from the Japanese in the ROM.
-* An independent Claude reviewer checked the screens, the English and the patch in an emulator and debugger.
+* For the original release, an independent Claude reviewer checked the screens, the English and the patch in an emulator and debugger.
+* Codex rechecked v1.0.1 in PyBoy and made the v1.0.2 fixes.
 * The judgement calls were shown with screenshots and decided by hand.
 
 **Changelog**
 
+* **v1.0.2** restores the full menu after you leave Settings and fixes the picture book in the field and on the title menu. Names and descriptions stay intact when you switch pages. Item counts, levels and HP bars now move with their names as you scroll. The reserve question stays readable when you change pages or open and close the action menu. Using or tossing an item clears the previous prompt. Suiko’s fourth move now reads “Judo Throw” in Stats and battle. Switching skills clears the entire previous type label.
 * **v1.0.1**: the travel destination box at map exits and the Yes/No box for the roof stairs showed garbled characters in v1.0. Both are now in English. v1.0 saves carry over.
 * **v1.0**: first release.
 
@@ -66,15 +68,15 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM. Japanese ROM: Gegege no Kitarou - Youkai Souzoushu Arawaru! (Japan) (SGB Enhanced), CRC32 `28E507B0`, SHA-1 `fa52c8f0bb31e25be829c7d4f52a7f4db1d5ef5b`.
-2. Apply the patch (to the original ROM, not to a v1.0 one) with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `58617BBB` (SHA-1 `51a40ca87ffc05b604c2aa04129d8babc6f5c302`).
+2. Apply the patch to the original Japanese ROM with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `3F5901F5` (SHA-1 `437a6ce9e23cf239128b8a51d3a3da0665c81aa3`).
 3. The patched ROM is 512 KB (the original is 256 KB) and uses a different cartridge type (MBC5 with battery save).
 
-**Download:** `gegege-kitarou-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.1).
+**Download:** `gegege-kitarou-en-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.2).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. Later chapters, bosses and the ending were checked by forcing them in the emulator.
-* It hasn't been tried on real hardware.
-* A list redrawn after a message can show a letter blank for a moment.
-* Start a new game. A save made with the Japanese cartridge hasn't been tried.
+* Not played through by hand.
+* Not tested on real hardware.
+* Scripted emulator play covered the opening through the first cave. Later screens, including the ending and high-level skills, were checked with forced game states.
+* Test saves from the Japanese game, v1.0.1 and v1.0.2 loaded in PyBoy. Back up your save before patching.
 * If you find leftover Japanese, cut-off text or a crash, please say where it happened.
