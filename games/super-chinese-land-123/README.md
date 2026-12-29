@@ -1,4 +1,4 @@
-# Super Chinese Land 1-2-3' (Game Boy) - AI English translation patch v1.0.2
+# Super Chinese Land 1-2-3' (Game Boy) - AI English translation patch v1.0.3
 
 **Super Chinese Land 1-2-3'** (スーパーチャイニーズランド1・2・3') is Culture Brain's 1996 cartridge of three Super Chinese games, released only in Japan. The first game is an action game that came out in English as *Ninja Boy*. Games 2 and 3' are action RPGs, where Jack and Ryu walk a world map and fight in real time, alone or with a second player over a link cable.
 
@@ -44,14 +44,14 @@ Jack, Ryu and Chinaland follow the official English releases of the first two ga
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Super Chinese Land 1-2-3' (Japan), CRC32 `7D1D8FDC`, SHA-1 `2c2a1c2de0c2a88bc0a73b44f04f2ca434573d68`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `06027EE7` (SHA-1 `0df03ff5bb03cb19a3200065d549ead1fc7d67a9`).
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `2B18A8FE` (SHA-1 `fba77029f6cc4bde5a9cab4b6c2d48ef0e68d4c0`).
 3. Keep the `.gb` extension. The ROM stays 1 MB.
 
-**Download:** `super-chinese-land-123-en-1.0.2.bps` and `super-chinese-land-123-en-compatibility-edition-1.0.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2).
+**Download:** `super-chinese-land-123-en-1.0.3.bps` and `super-chinese-land-123-en-compatibility-edition-1.0.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3).
 
-**Which one?** Use the standard patch first. It was tested in mGBA and SameBoy.
+**Which one?** Use the standard patch first. We tested v1.0.3 in mGBA. Earlier testing also covered SameBoy.
 
-This cartridge holds four programs in one (an "MBC1 multicart"), which many emulators don't support, with the Japanese original too. If picking a game starts the wrong one or sends you back to the title screen (Ares does this), apply the **Compatibility Edition** patch to the original ROM instead. It is the same translation in a 2 MB file that an ordinary MBC1 emulator reads correctly. Its patched ROM's CRC32 is `3169F741`. It was tested in mGBA, SameBoy and PyBoy.
+This cartridge holds four programs in one (an "MBC1 multicart"), which many emulators don't support, with the Japanese original too. If picking a game starts the wrong one or sends you back to the title screen (Ares does this), apply the **Compatibility Edition** patch to the original ROM instead. It is the same translation in a 2 MB file that an ordinary MBC1 emulator reads correctly. Its patched ROM's CRC32 is `AD3B1F9A`. We tested this update in mGBA. Earlier testing also covered SameBoy and PyBoy.
 
 The Compatibility Edition does not help Gambatte. If your desktop Gambatte has a "Multicart compatibility" setting, turn it on and use the standard patch. The RetroArch Gambatte core has no such setting, so use the SameBoy or mGBA core there.
 
@@ -94,7 +94,13 @@ The Compatibility Edition does not help Gambatte. If your desktop Gambatte has a
 * Two-player mode was checked through the opening, the map, the menus and the first battles, not a whole game.
 * The patch has not been tried on real hardware.
 
+* Testing covered selected routes and menus in all three games. Campaign and menu coverage is incomplete.
+* Not tested on real hardware.
+* Not played through by hand.
+
 **Changelog**
+
+* **v1.0.3** — Shop and inn signs now read SHOP and INN in games 2 and 3′. The Red Sword has the same name in the shop and pickup message. Both the standard and Compatibility Edition patches include these changes. Apply only one patch.
 
 * **v1.0.2, Compatibility Edition added**: a second patch for emulators that can't start the games. The standard patch is unchanged.
 * **v1.0.2**: in game 2, the station sign in the town of Gunmecha read "GJ" and now reads "Stn". One line in game 3' calls the heroes' techniques Ki Arts, as its menu does. Apply it to the original ROM, not to an earlier patched build. Saves and passwords are unaffected.
