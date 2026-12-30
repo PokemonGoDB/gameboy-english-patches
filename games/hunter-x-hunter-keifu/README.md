@@ -1,14 +1,14 @@
-# Hunter x Hunter: Hunter no Keifu (Game Boy Color) - AI English translation patch v1.0
+# Hunter x Hunter: Hunter no Keifu (Game Boy Color) - AI English translation patch v1.0.1
 
 **Hunter x Hunter: Hunter no Keifu** (ハンター×ハンター ハンターの系譜, "Hunter's Genealogy") is Konami's 2000 story and raising game for the Game Boy Color, released only in Japan. You register for the Hunter Exam as a new applicant, pick a training master, and make your way through the exam alongside Gon, Killua, Kurapika and Leorio. You collect items and cards, and two players can trade or battle over the link cable.
 
-> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+> **Please read:** this translation was made **with AI** (Claude), as a hobby project. The original release included human decisions about names and art. Nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
 ![Title screen, original and English](images/title.png)
 
-![Story scenes, a training master and the application card](images/01-story.png)
+![Story scenes and application card](images/01-story.png)
 
-![Title menu, item list, item card and a battle](images/02-menus.png)
+![Title menu, item list, item card and field commands](images/02-menus.png)
 
 **What's translated**
 
@@ -51,28 +51,39 @@
 | 63592000 | Quill Pen | 91147722 | Ink Bottle |
 
 * **Unused content.** A Jump Festa 2000 splash screen that the released game never shows, three test hunters that nothing loads, and a few developer test lines.
-* I found no debug menu or sound test. A + B + Select + Start restarts the game.
+* The developer menu has a minigame selector and a 128-page background gallery. Both work in an emulator by redirecting the story script. No ordinary button shortcut or sound test has been found. A + B + Select + Start restarts the game.
 
 **How it was made: AI translation, independent checks, human decisions**
 
 * Claude did the reverse engineering and the hacking, and translated the script from the Japanese in the game.
 * Codex drew the English title art and menu lettering.
-* An independent Claude reviewer checked the English against the Japanese and the patch in an emulator, and its findings were fixed.
+* For v1.0 an independent Claude reviewer checked the English against the Japanese and the patch in an emulator, and its findings were fixed.
+* Codex checked the update in emulation and fixed pause timing, timed answers, field cursor spacing and the gallery return.
 * The title screens, the made-up Hunter alphabet and new names were put on a decision page with screenshots, and I approved them.
 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Hunter x Hunter - Hunter no Keifu (Japan), CRC32 `A1361642`, SHA-1 `cf31b713b6039ba18675fa5d4caa83934ae1f216`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `13FF0F23`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `8C2549F1`.
 3. Keep the `.gbc` extension.
 
-**Download:** `hunter-x-hunter-keifu-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0).
+**Download:** `hunter-x-hunter-keifu-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0.1).
 
-**Known issues**
+**Save compatibility and testing**
 
-* Start a new save. A name saved by the Japanese game shows as the wrong letters.
-* Infrared trading has not been tested between two consoles.
-* The patch has been play-tested mostly in the early story, the exam field mode and link play; later story scenes were checked in the script.
+* If you played the Japanese game, start a new save. The English patch uses different letters for saved names. We verified that a v1.0 English save resumed with its name intact.
+* We tested cable and infrared trades between emulated consoles on an earlier build.
+* Not tested on real hardware.
+* Not played through by hand.
+
+**What we replayed for v1.0.1**
+
+The paired Japanese and English new-game run covered about 14 minutes, through Search and Wait in the first exam field. Separate tests covered the item database, all 317 cards, the developer gallery and the three minigame modes. We checked story text separately in the game engine. On the release build we replayed all four timed choices in both languages through the last accepted input and first timeout. Two quiz scenes used a forced starting point. We selected every field item with test quantities, checked all eight dishes in a cooking exam test and scrolled a six-item list in both directions.
+
+* We did not play continuously through the first 90 minutes, every tutorial or the later exams. We started the farewell and credits separately, so we did not see the normal transition between them.
+* The story sweep covered all 1,690 units in isolation. We used test saves or forced game states for some lists, popups, battles and name checks. We checked the lists and popups separately.
+* We did not repeat cable, infrared or disconnect tests on this build. We did not replay every battle outcome, hunter cards with valid equipment or every combination of battle messages.
+* We checked pauses and paging in representative windows. We did not wait through and page back and forth in every window of every mode.
 
 **Technical notes (for the curious)**
 
@@ -80,4 +91,17 @@
 
 **Changelog**
 
-* **v1.0**: first release.
+### v1.0.1
+
+* Restores names after scrolling the hunter list and keeps the numbers on Trap 1 through Trap 5.
+* Keeps dialogue clear of the wait arrow and restores the original pauses and the full five or six seconds for timed choices.
+* Fixes the Height highlight, six-symbol names and blank cursor stops on the number page.
+* Translates the opening credit card and restores the gray artwork on the item card.
+* Corrects Toolbox, Deodorizer, Softshell Turtle, Preventive Meds and the last four dish names.
+* Repairs field unit names, the first applicant’s line and the attack message. The turn penalty now fits its window.
+* Leaves a gap between the pointing hand and the first letter of field commands, items and dishes.
+* Clears old captions after leaving the developer gallery or minigames.
+
+### v1.0
+
+First release.
