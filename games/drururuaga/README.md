@@ -1,4 +1,4 @@
-# Seme COM Dungeon: Drururuaga (Game Boy Color) - AI English translation patch v1.0
+# Seme COM Dungeon: Drururuaga (Game Boy Color) - AI English translation patch v1.0.1
 
 **Seme COM Dungeon: Drururuaga** (攻めCOMダンジョン ドルルルアーガ) is Namco's 2000 card battle game set in the world of The Tower of Druaga, released only in Japan. Gils, a prince of Babylim and heir of the hero Gilgamesh, builds a deck of spell cards and fights through dungeons to take the enemy's Jewel.
 
@@ -18,6 +18,14 @@
 
 ![Deck editing, original and English](images/06-deck.png)
 
+![Player name entry, original and English](images/07-name.png)
+
+![Hidden battle menu with Fast selected, original and English](images/08-debug.png)
+
+![World 1 caption on monochrome Game Boy, original and English](images/09-world.png)
+
+![Gallery slot 024 on Game Boy Color, original and English](images/10-gallery.png)
+
 **What's translated**
 
 * The story, tutorials and dialogue, battle messages, menus, and the names and descriptions of the cards.
@@ -31,28 +39,46 @@
 * Claude wrote the script from the Japanese in the ROM. The title logo was redrawn with OpenAI's Codex.
 * The screens were captured in an emulator and an independent AI reviewer checked the script and screens. Its fixes were applied.
 * The title logo and the short map signs were put on a decision page with screenshots, and I decided each one.
+* Codex made the v1.0.1 fixes. A separate Codex review checked the rebuilt patch against the Japanese game and v1.0.
 
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Seme COM Dungeon - Drururuaga (Japan), CRC32 `0B1B928C`, SHA-1 `24b9bea003a5653ff592d3d63f5ac116c1de2d60`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `E3C8BF97`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `1AFC7DCA`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB, twice the size of the original.
 
-**Download:** `drururuaga-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0). Apply it to the original Japanese ROM, not to an already patched one.
+**Download:** `drururuaga-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0.1). Apply it to the original Japanese ROM, not to an already patched one.
 
 **Secrets**
 
 * The ROM holds a battle debug menu (movement speed, instant win, enemy AI off and more). No button route to it was found in the released game. It reads in English.
 * It also holds developer screens: an ID-check sound test, a save data copy tool and card drop counters.
 * Nine picture slots were never filled. They hold a "now in production" placeholder, which reads "Under Construction" in English.
-* Japanese sources mention a hard mode after clearing the game, a CG gallery filled by winning link battles, and a special Excalibur after 50 link wins. These have not been checked.
+* Japanese sources mention a hard mode after clearing the game, a CG gallery filled by winning link battles, and a special Excalibur after 50 link wins. Test flags opened the Staff Roll and Event Gallery. The unlock conditions still need confirmation in play.
 
-**Known issues**
+## What changed in v1.0.1
 
-* The patch has not been tried on a real Game Boy. It was checked in an emulator, mainly in Game Boy Color mode.
-* Worlds 5 to 8 and the ending have not been played. Their text was checked from the ROM.
-* Link battles and trading were only lightly checked, with two linked emulators.
-* "World" is shortened to "Wrld" on the small map signs.
+- Both the player and deck keyboards skip empty cells. Backspace now removes the final “s” of the default name Gils first.
+- Names with slashes fit in dialogue, even with eight slashes in a row.
+- The hidden battle menu uses “Std.” so the Fast cursor leaves the other setting readable.
+- The eight World captions have clean backgrounds on monochrome Game Boy. The nine “Under Construction” gallery images retain their white background on Game Boy Color.
+
+## Testing and limits
+
+Emulator checks included all 218 Card List entries and 440 detail pages, both keyboards in color and monochrome, the 108 gallery pictures, and the staff roll. Some screens were opened with test flags. The dialogue window was checked separately for every story record.
+
+The following parts were not replayed in full for this update.
+
+- A continuous first 90 minutes, every tutorial and story branch, all world maps, the later campaign including Worlds 5–8, hard mode, unlock conditions and the narrative ending.
+- Linked VS and Trade after connection, including rules, wagers, opponent data, transfers, results, rewards and failures.
+- Every battle inspection, hand and equipment action, variable message, result and reward. Training positions were opened with flags. Full Training battles and wagers remain outside the replay.
+- All preset decks, Swap Jewel and jewel variants, eligibility, overwrite and error paths.
+- Save erasure and recovery, all numeric sound selections, hidden entry paths, developer save copying, unused content in context and rare error messages.
+
+Not tested on real hardware.
+Not played through by hand.
+
+On the small map signs, “Wrld” stands for “World”.
 
 **Technical notes (for the curious)**
 
@@ -61,7 +87,8 @@
 
 **Changelog**
 
-* **v1.0**: first release.
+* **v1.0.1** fixes name entry, dialogue spacing, the hidden battle menu and gallery backgrounds.
+* **v1.0** was the first release.
 
 **Sources consulted**
 
