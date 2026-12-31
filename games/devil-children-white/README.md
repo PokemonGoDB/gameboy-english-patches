@@ -1,8 +1,8 @@
-# Shin Megami Tensei: Devil Children - White Book (Game Boy Color) - AI English translation patch v1.2
+# Shin Megami Tensei: Devil Children - White Book (Game Boy Color) - AI English translation patch v1.3
 
-**Devil Children: White Book** (真・女神転生デビルチルドレン 白の書, *Shin Megami Tensei: Devil Children - Shiro no Sho*) is Atlus's 2000 monster-collecting RPG for the Game Boy Color, released only in Japan. Red Book and White Book tell different sides of the story and have their own patches. The two can link for battles, trades and fusion.
+**Devil Children: White Book** (真・女神転生デビルチルドレン 白の書, *Shin Megami Tensei: Devil Children - Shiro no Sho*) is Atlus's 2001 monster-collecting RPG for the Game Boy Color, released only in Japan. Red Book and White Book tell different sides of the story and have their own patches. The two can link for battles, trades and fusion.
 
-> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
+> **Please read:** this translation was made **with AI** (Claude and Codex), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
 Each picture shows the original game on the left and the patched game on the right.
 
@@ -11,7 +11,7 @@ Each picture shows the original game on the left and the patched game on the rig
 ![Opening](images/01-opening.png) ![Battle](images/02-battle.png)
 ![Battle menu](images/03-battle-menu.png) ![Demon encyclopedia](images/04-devidas.png)
 ![Status](images/05-status.png) ![Field menu](images/06-field-menu.png)
-![Shop](images/07-shop.png)
+![Shop](images/07-shop.png) ![Devidas Combo list](images/08-combos.png)
 
 **What's translated**
 
@@ -30,7 +30,7 @@ Each picture shows the original game on the left and the patched game on the rig
 
 **Secrets**
 
-* **Debug menu.** A full developers' menu is in the ROM. The retail game has no way to open it.
+* **Debug menu.** A full developers' menu is in the ROM. It includes a sound test and monster viewer. We found no way to open it in normal play.
 * **Music player and maps.** Music and map items open a track player and a map viewer.
 * **Hidden demons.** A few demons are tied to hidden spots. The locations come from Japanese fan pages and were not tried. When asked to guess a name, type it as the game shows it (Mame-danuki, Black Baron, Shadow, Shroom Monk); spaces, hyphens and capitals do not matter.
 * **Infrared fusion.** The game explains fusion through the infrared port. It was not tested.
@@ -38,21 +38,35 @@ Each picture shows the original game on the left and the patched game on the rig
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Shin Megami Tensei Devil Children - Shiro no Sho (Japan), CRC32 `39A10855`, SHA-1 `0ad803e30cd4653855a0c878e4c7a63f1183e369`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `5EFA838D` and SHA-1 `c0fcacad5d24d53807b702b2855ad86c32a75397`.
+2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM has CRC32 `AE43B46E` and SHA-1 `1378723c529b694c694bc12a8067026057ac7e00`.
 3. Keep the `.gbc` extension. The patched ROM is 4 MB.
 
-**Download:** `devil-children-white-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2).
+**Download:** `devil-children-white-en-1.3.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.3).
 
 **Known issues**
 
 * **Saves made on the Japanese game would show the wrong letters for names**, because the English letters take the place of the kana. Start a new file.
-* The story has not been played from start to finish. The endings and credits that were checked were opened directly, not reached by playing.
+
+**What we checked for v1.3**
+
+We compared Japanese and English screens in an emulator. We opened all 35 Devidas combos and their partner lists, all 351 entries in the main encyclopedia and all 370 numbers in the hidden monster viewer. We called the game’s drawing routines directly to check all 190 skill names and the corrected battle message. We don’t know which of the twelve corrected skill names appear in normal play. We didn’t trigger that message in a real battle.
+
+* The new game run reached the first menu at home. We used saved states and direct calls for later screens and the staff roll. We didn’t replay the full first 90 minutes, all tutorials and modes, later story branches, chapter transitions, endings or postgame.
+* We checked dialogue separately from story events. We didn’t see every message, place name, profile or timed and scrolling window in context, or follow every choice.
+* We sampled combat, shops, items, party management, the D.Phone, magic, settings, saves and debug menus. We didn’t cover every boss, negotiation, battle outcome, popup, stock or price, inventory, item effect, party, bank transaction, contact, save slot, error or debug setting. We checked the sound test’s numbers without listening to the audio.
+* We checked both pages of the entry grids and all four password answers. We didn’t follow every typed name through later screens and reloads, test every older save or play to the password rewards.
+* We didn’t replay link battles, trading, fusion, infrared, disconnects or connection errors for this update. Earlier tests used two emulators for link battles, trading and fusion.
 * Some staff names are written only in kana in the game, so their romanised spellings are unconfirmed readings.
-* Link battle, trade and fusion were tested between two emulated consoles. Infrared was not tested.
-* The patch has not been tried on real hardware.
+* Not tested on real hardware.
+* Not played through by hand.
 
 **Changelog**
 
+* **v1.3**
+  * The Combo list in Devidas now says “Combos” where the heading used to show garbled letters.
+  * Removed stray question marks before twelve skill names, including Escape and Guard Up.
+  * Restored the space before a skill name in a battle message.
+  * Translated the “Dummy” graphic in the developers’ monster viewer. We found no way to open that viewer in normal play.
 * **v1.2**:
   * Fixed: the heading of some choice boxes ("What will you do?") was too wide and overwrote the digit 0. Menus, prices and the save screen then showed odd marks in its place until the game reloaded its symbols. The heading now reads "What now?".
 * **v1.1**:
@@ -62,7 +76,7 @@ Each picture shows the original game on the left and the patched game on the rig
   * Three paralysis messages and the spacing after "…" were tidied.
 * **v1.0**: first release.
 
-Saves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).
+The save format is unchanged from v1.2. Use an in-game save to carry your progress over.
 
 **Sources consulted**
 
