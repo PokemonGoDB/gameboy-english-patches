@@ -16,12 +16,14 @@ The name grid now skips empty cells. Zero is square and capital O is round. The 
 
 ## How to patch
 
-Start with your own copy of Yakouchuu GB (Japan), CRC32 `AA05DAF1`, SHA-1 `f40a651c7d21e37d4f9fa0cbe8460ec674c4a6d0`. Apply **one** BPS file to that original ROM with Floating IPS, beat or ROM Patcher JS. Save the 4 MiB result with the `.gbc` extension.
+Start with your own copy of the original game. Japanese ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`, SHA-1 `f40a651c7d21e37d4f9fa0cbe8460ec674c4a6d0`. Apply **one** BPS file to that original ROM with Floating IPS, beat or ROM Patcher JS. Save the 4 MiB result with the `.gbc` extension.
 
 | Edition | Patch | Patched CRC32 |
 | --- | --- | --- |
 | Standard | [yakouchuu-en-1.1.bps](https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/yakouchuu-v1.1/yakouchuu-en-1.1.bps) | `146608EB` |
 | Debug Edition | [yakouchuu-en-debug-1.1.bps](https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/yakouchuu-v1.1/yakouchuu-en-debug-1.1.bps) | `F2B7DB41` |
+
+**Download:** `yakouchuu-en-1.1.bps` (and the optional `yakouchuu-en-debug-1.1.bps`) on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.1).
 
 ## Playing
 

@@ -31,8 +31,8 @@ No button codes were found. The developers' own menus are still in the game, but
 
 ## How to patch
 
-Start with your own copy of *Gyouten Ningen Batseelor - Doctor Guy no Yabou (Japan)*.
-The original ROM has CRC32 `B17DC263` and SHA-1 `B72E885BAEEB27CB32DE5B5DCEDB632537898C33`.
+Start with your own copy of the original game.
+Japanese ROM: Gyouten Ningen Batseelor - Doctor Guy no Yabou (Japan), CRC32 `B17DC263`, SHA-1 `B72E885BAEEB27CB32DE5B5DCEDB632537898C33`.
 
 Download **one** patch from the [v1.0.1 release](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0.1).
 Apply it directly to the Japanese ROM with Floating IPS, beat or ROM Patcher JS.
