@@ -1,4 +1,4 @@
-# Money Idol Exchanger (Game Boy) - AI English translation patch v1.0
+# Money Idol Exchanger (Game Boy) - AI English translation patch v1.1
 
 **Money Idol Exchanger** (マネーアイドルエクスチェンジャー) is a 1997 Game Boy coin-matching puzzle game by FACE and Athena, the handheld version of the arcade game known in English as *Money Puzzle Exchanger*. It was released for Game Boy only in Japan. I know of no earlier English patch.
 
@@ -32,10 +32,22 @@ The fighters' invented names use the English Wikipedia spellings: Exchanger, Coq
 * Codex drew the English title art.
 * Independent Claude reviewers checked the screens, the English and the patch in an emulator and debugger, and their findings were fixed.
 * The judgement calls were shown with screenshots and decided by hand.
+* Codex made the v1.1 fixes. A separate Codex review checked them against the Japanese game and v1.0.
 
-**Changelog**
+**Changes in v1.1**
 
-* **v1.0**: first release.
+* Resuming a link match no longer flashes part of PAUSE on the second Game Boy.
+* The staff roll clears each page before the next one appears.
+* Rank Exam leaves a gap between END and the grade when you confirm your initials.
+* MAX CHAIN now leaves a one-pixel margin at the right edge of the screen.
+
+**Testing**
+
+Scripted emulator tests covered all four modes, the full Easy campaign through the credits, two-player link matches and Super Game Boy. The tests used forced results to check losses, ranking positions and all 16 grades.
+
+Not tested on real hardware.
+
+Not played through by hand.
 
 **Images** (original on the left, English on the right)
 
@@ -67,17 +79,15 @@ The fighters' invented names use the English Wikipedia spellings: Exchanger, Coq
 
    ![Ranking](images/07-ranking.png)
 
+8. Confirming initials in Rank Exam
+
+   ![END beside the MASTER grade](images/08-initials.png)
+
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Money Idol Exchanger (Japan), CRC32 `800226A9`, SHA-1 `a52cc4167316683c7ddc0b6fb5370a05ab49dbbe`.
-2. Apply the patch with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `7220F1B0` (SHA-1 `ba42340c63cb381e802629f2d49664fe95103667`).
+2. Apply v1.1 directly to the original Japanese ROM with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `028746AD` (SHA-1 `7e95adca8739b56a8bf1134f275821c3940ea18e`).
 
-**Download:** `money-idol-exchanger-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.0).
+**Download:** `money-idol-exchanger-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.1).
 
-**Known issues**
-
-* It hasn't been played start to finish by a person. Some screens were reached by forcing them in the emulator.
-* It hasn't been tried on real hardware. Two-player mode was tested in an emulator only.
-* While a new staff roll page types out, letters can briefly overlap the previous page.
-* In two-player link play, the second console can flash a few stray letters for one frame on unpausing.
-* If you find leftover Japanese, cut-off text or a crash, please say where it happened.
+If you find leftover Japanese, cut-off text or a crash, please say where it happened.
